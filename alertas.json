@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:31:16.301Z",
+ "actualizado": "2026-12-07T23:34:29.744Z",
  "lugar": "Córdoba",
  "oficiales": [
   {
@@ -29,6 +29,19 @@
    "enlace": "https://www.smn.gob.ar/alertas"
   },
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.26.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-07T23:26:00-03:00",
+   "vence": "2026-12-08T00:26:00-03:00",
+   "zonas": "CRUZ DEL EJE, ISCHILIN, MINAS, PUNILLA",
+   "aqui": false,
+   "enlace": "https://www.smn.gob.ar/alertas"
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.07.21.36.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -38,19 +51,6 @@
    "emitido": "2026-12-07T21:36:00-03:00",
    "vence": "2026-12-07T23:36:00-03:00",
    "zonas": "CALAMUCHITA, GRAL SAN MARTIN, PUNILLA, RIO CUARTO, RIO SEGUNDO, SANTA MARIA, TERCERO ARRIBA",
-   "aqui": false,
-   "enlace": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.22.30.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-07T22:30:00-03:00",
-   "vence": "2026-12-07T23:30:00-03:00",
-   "zonas": "CRUZ DEL EJE, MINAS",
    "aqui": false,
    "enlace": "https://www.smn.gob.ar/alertas"
   }
@@ -79,7 +79,7 @@
  "notificaciones": {
   "dispositivos": 0,
   "clave": false,
-  "silencio": false
+  "registrados": []
  },
  "diagnostico": {
   "smnAvisos": "ok",
