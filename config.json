@@ -15,5 +15,6 @@
  "alertasUrl": "https://raw.githubusercontent.com/abporporattoabogado-crypto/clima-30-dias/main/alertas.json",
  "sinNotificar": [
   "uv"
- ]
+ ],
+ "version": 2
 }
