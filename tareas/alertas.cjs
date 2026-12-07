@@ -119,12 +119,13 @@ async function enviar(mensajes) {
 
   /* qué notificar: avisos oficiales que tocan la ubicación y avisos propios, una sola vez cada uno */
   const silencio = enSilencio(), mensajes = [];
-  if (!silencio) {
-    oficiales.filter(a => a.aqui && !estado.notificados[a.id]).forEach(a => {
+  const grave = (cfg.silencio && cfg.silencio.exceptoOficialesDesdeNivel) || 99; /* en silencio solo suenan las oficiales de este nivel o más (2 = naranja, 3 = roja) */
+  {
+    oficiales.filter(a => a.aqui && !estado.notificados[a.id] && (!silencio || a.nivel >= grave)).forEach(a => {
       mensajes.push({ title: 'SMN: ' + a.titular.charAt(0) + a.titular.slice(1).toLowerCase(), body: (a.zonas ? 'Zonas: ' + a.zonas.toLowerCase() + '. ' : '') + (a.vence ? 'Vence a las ' + hhmm(a.vence) + '.' : ''), tag: a.id });
       estado.notificados[a.id] = new Date().toISOString();
     });
-    propias.filter(a => !estado.notificados[a.id]).forEach(a => {
+    if (!silencio) propias.filter(a => !(cfg.sinNotificar || []).includes(a.tipo) && !estado.notificados[a.id]).forEach(a => {
       mensajes.push({ title: 'Aviso propio: ' + a.titulo, body: a.detalle, tag: a.id });
       estado.notificados[a.id] = new Date().toISOString();
     });

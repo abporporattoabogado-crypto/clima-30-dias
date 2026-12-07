@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "endpoint": "https://fcm.googleapis.com/fcm/send/fTpBAfqZ-jA:APA91bGaFtOtDcLPD2MbqyzFrrn5j7p0aOOFDG08qxdjaDojeN2aUBPhqX0xFlf1u6B-QfUhWV2yGqfnCZLxXeyTCOrnl112A0dOIyrefukgVOJVsgXbxPVjqsLcrUF3bVJquZ-bOYdx",
+  "expirationTime": null,
+  "keys": {
+   "p256dh": "BPlKzxLw45I5swA9-vooItXIJUAVIf4wltmo_PTbfcfcF8bso3ik_xPn4ifhXPJcUth-2dpI9qF9fmSvtjNR8eo",
+   "auth": "EoGlczrBtWsSNRc1wC0bfA"
+  }
+ }
+]

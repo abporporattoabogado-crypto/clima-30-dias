@@ -5,8 +5,15 @@
  "lat": -31.4065,
  "lon": -64.1885,
  "zona": "America/Argentina/Cordoba",
- "silencio": { "desde": "23:45", "hasta": "07:00" },
+ "silencio": {
+  "desde": "23:45",
+  "hasta": "07:00",
+  "exceptoOficialesDesdeNivel": 2
+ },
  "vapidPublica": "BJKtmKCXnC-_ulgvo8gPzB-gmfEQqO_zqjuudXOaHEX3VyBpdsuPbezki789FDMG7IGcwxL9t9chWl5Pr3zZbnA",
  "contacto": "https://abporporattoabogado-crypto.github.io/clima-30-dias/",
- "alertasUrl": "https://raw.githubusercontent.com/abporporattoabogado-crypto/clima-30-dias/main/alertas.json"
+ "alertasUrl": "https://raw.githubusercontent.com/abporporattoabogado-crypto/clima-30-dias/main/alertas.json",
+ "sinNotificar": [
+  "uv"
+ ]
 }

@@ -612,7 +612,7 @@ function traerAlertas(){if(!AL.cfg)return;const u=AL.cfg.alertasUrl||'alertas.js
     .then(j=>{AL.datos=j;if(hay())alertas();notifEstado()}).catch(()=>{})}
 const b64=s=>{const p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0))};
 function notifEstado(){
-  if(!AL.cfg)return;const txt=$('#notif-txt'),btn=$('#b-notif'),sil=' Silencio de '+AL.cfg.silencio.desde+' a '+AL.cfg.silencio.hasta+' h.';
+  if(!AL.cfg)return;const txt=$('#notif-txt'),btn=$('#b-notif'),sil=' Silencio de '+AL.cfg.silencio.desde+' a '+AL.cfg.silencio.hasta+' h, salvo alertas naranjas o rojas del SMN en su zona.';
   if(!AL.sub){btn.textContent='Activar notificaciones';txt.textContent='Reciba en este dispositivo las alertas del SMN para '+AL.cfg.lugar+' y los avisos propios, aun con la app cerrada.'+sil;return}
   $('#t-cod').value=JSON.stringify(AL.sub);
   const n=AL.datos&&AL.datos.notificaciones,alta=n&&(n.registrados||[]).indexOf(AL.sub.endpoint.slice(-24))>=0;
