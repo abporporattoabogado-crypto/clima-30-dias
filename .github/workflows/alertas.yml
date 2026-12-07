@@ -1,0 +1,43 @@
+name: Alertas
+on:
+  schedule:
+    - cron: '3,18,33,48 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - suscripciones.json
+      - config.json
+      - reglas.js
+      - tareas/**
+      - .github/workflows/alertas.yml
+permissions:
+  contents: write
+concurrency:
+  group: alertas
+  cancel-in-progress: false
+jobs:
+  alertas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar biblioteca de notificaciones
+        run: npm install --no-save --no-audit --no-fund web-push@3.6.7
+      - name: Consultar alertas y notificar
+        run: node tareas/alertas.cjs
+        env:
+          VAPID_PRIVADA: ${{ secrets.VAPID_PRIVADA }}
+      - name: Guardar cambios
+        run: |
+          git config user.name "clima-bot"
+          git config user.email "clima-bot@users.noreply.github.com"
+          git add alertas.json estado.json suscripciones.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar alertas"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

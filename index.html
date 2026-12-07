@@ -88,6 +88,21 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 .chips dd small{font:400 12px var(--txt);opacity:.9;margin-left:2px}
 @media (min-width:700px){.chips{grid-template-columns:repeat(6,1fr)}.gran{font-size:124px}}
 
+/* Alertas y notificaciones */
+.alertas{display:flex;flex-direction:column;gap:10px;margin:8px 0}
+.alerta{border-radius:14px;padding:10px 12px;background:var(--zona);border-left:5px solid var(--c,var(--suave))}
+.alerta small{color:var(--suave);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase}
+.alerta b{display:block;font:600 16px/1.25 var(--tit)}
+.alerta p{margin:4px 0 0;font-size:13.5px}
+.alerta details{font-size:13px;margin-top:6px}
+.alerta summary{cursor:pointer;color:var(--lluvia);font-weight:500}
+.otras{font-size:14px}
+.otras>summary{cursor:pointer;font-weight:500;padding:6px 0;color:var(--tinta)}
+.otras .alerta{margin-top:8px}
+.notif{display:flex;flex-direction:column;gap:8px;margin-top:12px;align-items:flex-start;border-top:1px solid var(--linea);padding-top:12px}
+.notif textarea{width:100%;font:12px ui-monospace,Menlo,monospace;border:1px solid var(--linea);border-radius:10px;padding:8px;background:var(--bg);color:var(--tinta)}
+#notif-cod{width:100%;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+
 /* Píldoras y niveles */
 .pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font:600 12.5px/1.5 var(--txt);color:#fff;background:var(--c,var(--suave));white-space:nowrap}
 .n0{--c:var(--ok)}.n1{--c:var(--aviso)}.n2{--c:var(--alerta)}.n3{--c:var(--peligro)}.nx{--c:var(--suave)}
@@ -231,6 +246,19 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   </div>
 </section>
 
+<section class="tarj oculto" id="sec-alertas">
+  <div class="sec-cab"><h2>Alertas y avisos</h2><span class="nota" id="al-estado"></span></div>
+  <div class="alertas" id="al-lista"></div>
+  <div class="notif oculto" id="notif">
+    <button class="btn pri" id="b-notif" type="button">Activar notificaciones</button>
+    <p class="nota" id="notif-txt"></p>
+    <div class="oculto" id="notif-cod">
+      <textarea id="t-cod" readonly rows="5" aria-label="Código de este dispositivo"></textarea>
+      <button class="btn" id="b-copiar" type="button">Copiar código</button>
+    </div>
+  </div>
+</section>
+
 <section class="tarj" id="sec-horas">
   <div class="sec-cab"><h2>Próximas 72 horas</h2><span class="nota">Deslice hacia la derecha</span></div>
   <p class="nota">Temperatura · probabilidad de lluvia y milímetros · viento y ráfagas en km/h · índice UV</p>
@@ -310,6 +338,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   <p><b>Datos.</b> Gráficos a 30 días: <a href="https://open-meteo.com/en/docs/ensemble-api" target="_blank" rel="noopener">API de ensambles de Open-Meteo</a>, modelo GFS Ensemble de NOAA (<span id="p-n">varias corridas</span> del mismo modelo; grilla de unos 25 km hasta el día 10 y de unos 50 km después). Clima actual, 72 horas, actividades y UV: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener">API de pronóstico de Open-Meteo</a>, que usa modelos de mayor resolución. Por ser fuentes distintas, los primeros días pueden diferir un poco entre la tira horaria y los gráficos.</p>
   <p><b>Gráficos a 30 días.</b> Las líneas muestran el valor central de las corridas y las franjas, el rango entre los percentiles 10 y 90. La probabilidad de lluvia es el porcentaje de corridas con 1 mm o más. Desde el día 16 los valores son una tendencia y no un pronóstico día por día.</p>
   <p><b>Granizo.</b> El modelo no pronostica granizo en forma directa para esta región. El índice es una estimación propia: porcentaje de corridas con inestabilidad alta (CAPE máximo de 1500 J/kg o más) y lluvia de 2 mm o más en el día. No reemplaza las <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">alertas del Servicio Meteorológico Nacional</a>.</p>
+  <p><b>Alertas.</b> Las alertas y avisos a corto plazo son los que publica el <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Servicio Meteorológico Nacional</a> (licencia CC BY 4.0); la app los consulta cada 15 minutos para la provincia de la ubicación configurada y marca los que alcanzan su zona. Los «avisos propios» no son oficiales: se calculan sobre el pronóstico por hora (tormenta eléctrica, lluvia de 15 mm/h o más, viento de 50 km/h o ráfagas de 60 km/h o más, índice de calor de 41 °C o más, UV de 11 o más).</p>
   <p><b>Aire libre.</b> No existe una norma oficial que califique el clima por deporte. Cada factor se mide con una escala reconocida: viento con la <a href="https://www.meteoswiss.admin.ch/dam/jcr:c1064242-4a6e-4df2-8d21-96e68d1def7a/Beaufort_Tabelle_en.pdf" target="_blank" rel="noopener">escala de Beaufort</a> (OMM), calor con el <a href="https://www.weather.gov/safety/heat-index" target="_blank" rel="noopener">índice de calor del NWS</a> (calculado a la sombra; al sol es mayor), lluvia con las <a href="https://www.divulgameteo.es/uploads/L%C3%A9xico-glosario-AEMET.pdf" target="_blank" rel="noopener">categorías de AEMET</a> y tormentas con la <a href="https://www.weather.gov/safety/lightning-sports" target="_blank" rel="noopener">pauta de esperar 30 minutos tras el último trueno</a>. Cuánto tolera cada deporte es un criterio propio de esta app; se detalla en «Ver criterios». Golf, caminar y bicicleta se evalúan solo con luz de día; fútbol y pádel, de 7 a 23 h.</p>
   <p><b>UV.</b> Categorías del <a href="https://www.comunidad.madrid/sites/default/files/doc/sanidad/epid/iuv_solar_mundial_oms.pdf" target="_blank" rel="noopener">Índice UV solar mundial de la OMS</a>: bajo (0 a 2), moderado (3 a 5), alto (6 y 7), muy alto (8 a 10) y extremo (11 o más). Se sugiere protección solar desde el valor 3. El pronóstico de UV llega a 16 días.</p>
 </footer>
@@ -317,6 +346,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 </main>
 </div>
 
+<script src="reglas.js"></script>
 <script>
 (function(){
 'use strict';
@@ -526,7 +556,7 @@ function pintar(){
   if(st.sel>=vista().length)st.sel=0;
   ['#sec-barra','#claves','#sec-graf','#sec-dias'].forEach(s=>mostrar(s,ens));
   ['#sec-horas','#sec-act'].forEach(s=>mostrar(s,fo));mostrar('#sec-uv',fo||st.uvd.length>0);
-  hoy();cielo.poner(escena());
+  hoy();cielo.poner(escena());alertas();
   if(fo){horas();actividades()}
   uv();
   if(ens){claves();graficos();lista();lecturas();$('#p-n').textContent=st.days[0].n+' corridas'}
@@ -550,6 +580,58 @@ function hoy(){
   const ra=c&&c.wind_gusts_10m!=null?c.wind_gusts_10m:h0?h0.gust:D&&D.gust?D.gust.p50:null;dd('#h-ra',r0(ra),' km/h');
   const u=$('#h-uv');u.textContent='';if(h0&&h0.uv!=null){const k=uvCat(h0.uv);u.textContent=r0(h0.uv)+' ';E('small','',k.t,u)}else u.textContent='–';
   const g=$('#h-gr');g.textContent=D?nivel(D.hail).t:'–'}
+
+/* ----- alertas y notificaciones (solo en la versión publicada) ----- */
+const AL={cfg:null,datos:null,sub:null};
+const cerca=()=>AL.cfg&&Math.abs(st.place.lat-AL.cfg.lat)<.35&&Math.abs(st.place.lon-AL.cfg.lon)<.35;
+const hm=iso=>{try{return new Date(iso).toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})}catch(e){return''}};
+const oracion=t=>{t=(t||'').toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1)};
+function alertas(){
+  const box=$('#al-lista');box.textContent='';
+  const propias=window.Reglas&&st.h.length?Reglas.alertasPropias(st.h):[];
+  const of=AL.datos&&cerca()?(AL.datos.oficiales||[]).filter(a=>!a.vence||new Date(a.vence)>new Date()):[];
+  mostrar('#sec-alertas',!!AL.cfg||propias.length>0);
+  let dest=box;const item=(cls,eti,tit,txt)=>{const d=E('div','alerta '+cls,'',dest);E('small','',eti,d);E('b','',tit,d);if(txt)E('p','',txt,d);return d};
+  const otras=of.filter(a=>!a.aqui).length;let grupo=null;
+  of.sort((a,b)=>(b.aqui-a.aqui)||(b.nivel-a.nivel)).forEach(a=>{
+    if(!a.aqui&&!grupo){grupo=E('details','otras','',box);E('summary','',otras+(otras===1?' aviso del SMN en otras zonas':' avisos del SMN en otras zonas')+' de la provincia',grupo)}
+    dest=a.aqui?box:grupo;
+    const d=item(['n1','n1','n2','n3'][a.nivel]||'n1',(a.tipo==='aviso'?'SMN · aviso a corto plazo':'SMN · alerta')+(a.aqui?' · en su zona':' · otras zonas de la provincia'),oracion(a.titular),
+      (a.zonas?'Departamentos: '+a.zonas.toLowerCase().replace(/(^|[\s,])\S/g,m=>m.toUpperCase())+'. ':'')+(a.vence?'Vence a las '+hm(a.vence)+'.':''));
+    if(a.instruccion){const det=E('details','','',d);E('summary','','Recomendaciones del SMN',det);E('p','',a.instruccion,det)}});
+  dest=box;propias.forEach(a=>item(a.nivel>=2?'n2':'n1','Aviso propio · no oficial',a.titulo,a.detalle));
+  if(AL.cfg&&cerca()&&AL.datos&&!of.some(a=>a.aqui))E('p','nota','Sin alertas del SMN para su zona en este momento.',box);
+  if(!propias.length)E('p','nota','Sin avisos propios para las próximas 24 horas.',box);
+  const e=$('#al-estado');
+  if(!AL.cfg)e.textContent='';
+  else if(!cerca())e.textContent='Alertas del SMN: solo para '+AL.cfg.lugar;
+  else if(!AL.datos)e.textContent='SMN: consultando…';
+  else e.textContent=(AL.datos.smnOk?'SMN consultado ':'SMN sin respuesta; último dato ')+hora(new Date(AL.datos.actualizado).getTime())}
+function traerAlertas(){if(!AL.cfg)return;const u=AL.cfg.alertasUrl||'alertas.json',q=(u.indexOf('?')<0?'?':'&')+'t='+Math.floor(Date.now()/120000);
+  fetch(u+q,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('alertas.json',{cache:'no-store'}).then(r=>r.json()))
+    .then(j=>{AL.datos=j;if(hay())alertas();notifEstado()}).catch(()=>{})}
+const b64=s=>{const p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0))};
+function notifEstado(){
+  if(!AL.cfg)return;const txt=$('#notif-txt'),btn=$('#b-notif'),sil=' Silencio de '+AL.cfg.silencio.desde+' a '+AL.cfg.silencio.hasta+' h.';
+  if(!AL.sub){btn.textContent='Activar notificaciones';txt.textContent='Reciba en este dispositivo las alertas del SMN para '+AL.cfg.lugar+' y los avisos propios, aun con la app cerrada.'+sil;return}
+  $('#t-cod').value=JSON.stringify(AL.sub);
+  const n=AL.datos&&AL.datos.notificaciones,alta=n&&(n.registrados||[]).indexOf(AL.sub.endpoint.slice(-24))>=0;
+  btn.textContent='Ver código de este dispositivo';
+  txt.textContent=alta?'Notificaciones activas en este dispositivo.'+sil:'Permiso concedido. Falta un paso: copie el código y péguelo en el chat con Claude (una sola vez por dispositivo).';
+  if(!alta)$('#notif-cod').classList.remove('oculto')}
+function notifIni(){
+  const txt=$('#notif-txt'),btn=$('#b-notif');$('#notif').classList.remove('oculto');
+  if(!('serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window)){btn.classList.add('oculto');txt.textContent='Este navegador no admite notificaciones. En el celular, abra la app con Chrome.';return}
+  navigator.serviceWorker.ready.then(reg=>reg.pushManager.getSubscription()).then(s=>{AL.sub=s;notifEstado()}).catch(()=>notifEstado());
+  btn.addEventListener('click',()=>{
+    if(AL.sub){$('#notif-cod').classList.toggle('oculto');return}
+    txt.textContent='Pidiendo permiso…';
+    Notification.requestPermission().then(p=>{if(p!=='granted')throw new Error('permiso');return navigator.serviceWorker.ready})
+      .then(reg=>reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(AL.cfg.vapidPublica)}))
+      .then(s=>{AL.sub=s;notifEstado()})
+      .catch(e=>{txt.textContent=e.message==='permiso'?'El permiso de notificaciones fue rechazado. Se habilita en los ajustes del sitio, en Chrome.':'No se pudieron activar las notificaciones: '+e.message})});
+  $('#b-copiar').addEventListener('click',()=>{const t=$('#t-cod'),ok=()=>{$('#b-copiar').textContent='Código copiado'};t.focus();t.select();
+    (navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(ok).catch(()=>{try{if(document.execCommand('copy'))ok()}catch(e){}})})}
 
 /* ----- 72 horas ----- */
 function curva(p,sigue){
@@ -773,7 +855,8 @@ function tic(){if(document.hidden||!st.stamp||ocupado)return;
   if(Date.now()-st.stamp>=FRESCO){if(Date.now()-ultInt>=5*60*1000)cargar(true);return}
   if(new Date().getHours()!==horaPint&&st.raw){aplicar(st.raw.ens,st.raw.fo);if(hay())pintar()}}
 setInterval(tic,60*1000);document.addEventListener('visibilitychange',tic);window.addEventListener('online',tic);
-if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+if(location.protocol!=='file:')fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{if(!c)return;AL.cfg=c;traerAlertas();setInterval(traerAlertas,5*60*1000);notifIni();if(hay())alertas()}).catch(()=>{});
 
 const c0=leer();if(c0)st.place=c0.place;
 cargar(false);
