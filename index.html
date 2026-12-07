@@ -86,6 +86,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 .chips dt{font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chips dd{margin:0;font:500 19px/1.2 var(--tit);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chips dd small{font:400 12px var(--txt);opacity:.9;margin-left:2px}
+@media (max-width:400px){.chips{grid-template-columns:1fr 1fr}}
 @media (min-width:700px){.chips{grid-template-columns:repeat(6,1fr)}.gran{font-size:124px}}
 
 /* Alertas y notificaciones */
@@ -177,22 +178,35 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 .selx{fill:var(--tinta);opacity:.08}
 .bar{transform-box:fill-box;transform-origin:50% 100%}
 
-/* Día por día */
+/* Día por día: dos renglones en el celular, una fila en pantallas anchas */
 .dias{display:flex;flex-direction:column}
-.dia,.enc{display:grid;grid-template-columns:44px 26px minmax(0,1fr) 50px 66px 10px;align-items:center;gap:5px}
-.dia{padding:9px 4px;border:0;border-top:1px solid var(--linea);background:none;text-align:left;width:100%;border-radius:0}
+.dia{display:grid;grid-template-columns:46px 28px minmax(0,1fr) 12px;grid-template-areas:"f i t d" "f i x d";column-gap:8px;row-gap:4px;align-items:center;
+  padding:10px 4px;border:0;border-top:1px solid var(--linea);background:none;text-align:left;width:100%;border-radius:0}
 .dia:first-child{border-top:0}
 .dia[aria-current="true"]{background:var(--zona);border-radius:12px;border-top-color:transparent}
+.dia .f{grid-area:f;min-width:0}
 .dia .f b{display:block;font:600 16px/1.1 var(--tit);text-transform:capitalize}
-.dia small{color:var(--suave);font-size:12px}
-.dia svg{width:26px;height:26px;display:block}
-.tr{display:flex;align-items:center;gap:5px;font-weight:500;min-width:0;white-space:nowrap}
-.tr .riel{flex:1;height:6px;border-radius:3px;background:var(--zona);position:relative;min-width:16px}
+.dia small{color:var(--suave);font-size:12.5px}
+.dia .ic{grid-area:i}
+.dia .ic svg{width:26px;height:26px;display:block}
+.tr{grid-area:t;display:flex;align-items:center;gap:8px;font-weight:500;min-width:0;white-space:nowrap}
+.tr .riel{flex:1;height:6px;border-radius:3px;background:var(--zona);position:relative;min-width:12px}
+.dia[aria-current="true"] .riel{background:var(--linea)}
 .tr .riel i{position:absolute;top:0;bottom:0;border-radius:3px;background:linear-gradient(90deg,var(--frio),var(--calor))}
 .tr .mn{color:var(--suave)}
-.c2{line-height:1.2}.c2 b{font-weight:600}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
-.enc{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--suave);padding:0 4px 6px}
+.det{grid-area:x;display:flex;flex-wrap:wrap;gap:2px 14px;font-size:13.5px;min-width:0}
+.c2{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.c2 b{font-weight:600}
+.c2 svg{width:11px;height:11px;flex:none}
+.dot{grid-area:d;justify-self:end;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.enc{display:none;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--suave);padding:0 4px 6px}
+@media (min-width:600px){
+  .dia,.enc{grid-template-columns:64px 30px minmax(0,1fr) 130px 150px 12px;column-gap:10px}
+  .dia{grid-template-areas:"f i t l v d"}
+  .enc{display:grid}
+  .det{display:contents}
+  .ll{grid-area:l}.vi{grid-area:v}
+}
 .pie{color:var(--suave);font-size:13px;padding:0 4px}
 .pie p{margin:0 0 8px;max-width:72ch}
 .pie a{color:var(--lluvia)}
@@ -816,17 +830,19 @@ function lecturas(){
   set('#l-lluvia',r0(d.rain.prob)+' % de probabilidad · ≈ '+mm(d.rain.mean)+' mm (hasta '+mm(d.rain.p90)+' mm)');
   set('#l-viento','viento '+r0(d.wind.p50)+' km/h del '+card(d.dir)+(d.gust?' · ráfagas '+r0(d.gust.p50)+' km/h (hasta '+r0(d.gust.p90)+')':''));
   set('#l-gran',d.hail==null?'sin dato':nivel(d.hail).t+' · '+r0(d.hail)+' % de las corridas'+(d.cape?' · CAPE ≈ '+r0(d.cape.p50)+' J/kg':''))}
+const GOTA='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1C6 1 2.4 5 2.4 7.6a3.6 3.6 0 0 0 7.2 0C9.6 5 6 1 6 1z" fill="var(--lluvia)"/></svg>';
+const AIRE='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 4h6.2a1.7 1.7 0 1 0-1.7-1.7M1 6.6h9M1 9.2h5.2a1.5 1.5 0 1 1-1.5 1.5" fill="none" stroke="var(--viento)" stroke-width="1.3" stroke-linecap="round"/></svg>';
 function lista(){
   const v=vista(),box=$('#dias');box.textContent='';
   const lo=Math.min(...v.map(d=>d.tn.p50)),hi=Math.max(...v.map(d=>d.tx.p50)),sp=(hi-lo)||1;
   v.forEach((d,i)=>{
     const b=E('button','dia','',box);b.type='button';b.setAttribute('aria-current',i===st.sel?'true':'false');
     const f=E('span','f','',b);E('b','',d.esHoy?'Hoy':dow(d.d),f);E('small','',dm(d.d),f);
-    const ic=E('span','','',b);ic.innerHTML=ico(tipo(d));ic.title=TXT[tipo(d)];
+    const ic=E('span','ic','',b);ic.innerHTML=ico(tipo(d));ic.title=TXT[tipo(d)];
     const t=E('span','tr','',b);E('span','mn',r0(d.tn.p50)+'°',t);const bar=E('i','','',E('span','riel','',t));
     bar.style.left=(100*(d.tn.p50-lo)/sp).toFixed(1)+'%';bar.style.right=(100*(hi-d.tx.p50)/sp).toFixed(1)+'%';E('span','',r0(d.tx.p50)+'°',t);
-    const l=E('span','c2','',b);E('b','',r0(d.rain.prob)+' %',l);E('br','',null,l);E('small','',mm(d.rain.mean)+' mm',l);
-    const w=E('span','c2','',b);E('b','',r0(d.gust?d.gust.p50:d.wind.p50),w);w.appendChild(document.createTextNode(' km/h'));E('br','',null,w);E('small','',(d.gust?'ráf. ':'')+card(d.dir),w);
+    const det=E('span','det','',b),l=E('span','c2 ll','',det);l.innerHTML=GOTA;l.title='Lluvia';E('b','',r0(d.rain.prob)+' %',l);E('small','',mm(d.rain.mean)+' mm',l);
+    const w=E('span','c2 vi','',det);w.innerHTML=AIRE;w.title='Viento';E('b','',r0(d.gust?d.gust.p50:d.wind.p50)+' km/h',w);E('small','',(d.gust?'ráf. ':'')+card(d.dir),w);
     const nv=nivel(d.hail),dot=E('span','dot '+nv.c,'',b);dot.title='Granizo: '+nv.t;dot.setAttribute('aria-label','Riesgo de granizo '+nv.t);
     b.addEventListener('click',()=>elegir(i))})}
 function elegir(i){st.sel=i;selFns.forEach(fn=>fn(i));lecturas();
