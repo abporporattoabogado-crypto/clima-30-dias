@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:43:49.791Z",
+ "actualizado": "2026-12-07T23:50:52.339Z",
  "lugar": "Córdoba",
  "oficiales": [
   {
@@ -74,7 +74,7 @@
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
-  "envios": 1,
+  "envios": 2,
   "erroresEnvio": []
  }
 }
