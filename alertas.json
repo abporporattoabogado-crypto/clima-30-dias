@@ -1,10 +1,36 @@
 {
- "actualizado": "2026-12-08T16:52:16.451Z",
+ "actualizado": "2026-12-08T17:44:10.235Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.17.02.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T17:02:00.000Z",
+   "vence": "2026-12-08T20:02:00.000Z",
+   "areas": "FORMOSA: BERMEJO - PATINO. CHACO: GRAL GUEMES.",
+   "poligonos": [
+    "-25.77,-59.92 -24.41,-61.71 -24.32,-61.54 -23.75,-61.05 -24.07,-60.30 -24.03,-60.01 -24.57,-59.17 -24.83,-59.40 -25.31,-59.40 -25.77,-59.92"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.17.11.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T17:11:00.000Z",
+   "vence": "2026-12-08T19:11:00.000Z",
+   "areas": "MENDOZA: LUJAN DE CUYO - RIVADAVIA - SAN CARLOS - SAN RAFAEL - SANTA ROSA - TUNUYAN - TUPUNGATO.",
+   "poligonos": [
+    "-34.41,-68.50 -34.34,-68.12 -33.86,-68.01 -32.97,-69.18 -33.28,-69.50 -33.80,-69.20 -34.41,-68.50"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.08.16.08.00",
    "tipo": "aviso",
@@ -42,19 +68,6 @@
    "areas": "FORMOSA: FORMOSA - PATINO - PILAGAS - PILCOMAYO - PIRANE.",
    "poligonos": [
     "-26.10,-59.59 -25.75,-59.91 -25.28,-59.41 -24.80,-59.35 -24.58,-59.16 -24.93,-58.37 -25.38,-58.33 -25.81,-58.61 -26.18,-59.06 -26.10,-59.59"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.14.53.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-08T14:53:00.000Z",
-   "vence": "2026-12-08T16:53:00.000Z",
-   "areas": "FORMOSA: BERMEJO - PATINO.",
-   "poligonos": [
-    "-25.04,-60.68 -24.21,-61.81 -23.72,-61.09 -24.02,-60.38 -24.01,-59.99 -24.21,-59.75 -25.04,-60.68"
    ]
   }
  ],
