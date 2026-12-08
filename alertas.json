@@ -1,10 +1,36 @@
 {
- "actualizado": "2026-12-08T03:42:55.672Z",
+ "actualizado": "2026-12-08T04:46:50.328Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.04.16.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T04:16:00.000Z",
+   "vence": "2026-12-08T06:16:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: ATAMISQUI - AVELLANEDA - CHOYA - GUASAYAN - LORETO - SALAVINA - SAN MARTIN - SGO DEL ESTERO - SILIPICA. CATAMARCA: EL ALTO - PACLIN - SANTA ROSA - VALLE VIEJO.",
+   "poligonos": [
+    "-28.48,-65.68 -28.54,-65.56 -28.32,-64.81 -28.59,-63.56 -28.97,-63.51 -28.48,-63.04 -28.10,-63.99 -27.96,-64.62 -28.17,-65.47 -28.22,-65.59 -28.48,-65.68"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.03.58.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T03:58:00.000Z",
+   "vence": "2026-12-08T05:58:00.000Z",
+   "areas": "SANTA FE: CASEROS - CONSTITUCION - GRAL LOPEZ - ROSARIO - SAN LORENZO.",
+   "poligonos": [
+    "-32.86,-60.97 -33.05,-61.29 -33.15,-61.83 -33.27,-61.99 -33.37,-62.02 -33.55,-61.87 -33.95,-62.11 -34.26,-62.27 -34.35,-61.84 -33.40,-60.72 -33.17,-60.72 -32.86,-60.97"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.08.02.46.00",
    "tipo": "aviso",
@@ -29,32 +55,6 @@
    "areas": "SANTIAGO DEL ESTERO: ATAMISQUI - CHOYA - LORETO - OJO DE AGUA - QUEBRACHOS - SALAVINA. CATAMARCA: LA PAZ.",
    "poligonos": [
     "-28.35,-64.76 -29.01,-65.14 -29.04,-63.85 -29.36,-63.89 -29.15,-63.53 -28.61,-63.62 -28.35,-64.76"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.03.05.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-08T03:05:00.000Z",
-   "vence": "2026-12-08T04:05:00.000Z",
-   "areas": "CATAMARCA: ANCASTI - CAPAYAN - LA PAZ - VALLE VIEJO. LA RIOJA: LA RIOJA.",
-   "poligonos": [
-    "-28.50,-65.99 -29.28,-66.15 -29.37,-65.75 -28.99,-65.77 -29.01,-65.35 -28.75,-65.38 -28.50,-65.99"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.02.02.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-08T02:02:00.000Z",
-   "vence": "2026-12-08T04:02:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: CHOYA - OJO DE AGUA. CATAMARCA: ANCASTI - CAPAYAN - LA PAZ. CORDOBA: SOBREMONTE - TULUMBA.",
-   "poligonos": [
-    "-29.93,-64.01 -29.07,-63.88 -29.03,-65.76 -29.79,-65.68 -29.93,-64.01"
    ]
   }
  ],
