@@ -1,10 +1,23 @@
 {
- "actualizado": "2026-12-08T06:45:58.452Z",
+ "actualizado": "2026-12-08T08:12:48.476Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.07.53.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T07:53:00.000Z",
+   "vence": "2026-12-08T08:53:00.000Z",
+   "areas": "CHACO: 12 DE OCTUBRE - 2 DE ABRIL - CHACABUCO - MAYOR L. J. FONTANA. SANTIAGO DEL ESTERO: MORENO.",
+   "poligonos": [
+    "-26.91,-62.62 -27.47,-62.48 -27.41,-62.32 -27.77,-62.07 -27.54,-60.86 -26.79,-61.48 -26.91,-62.62"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.08.06.37.00",
    "tipo": "aviso",
@@ -30,19 +43,6 @@
    "poligonos": [
     "-26.95,-63.68 -27.95,-65.16 -28.20,-65.07 -28.08,-64.42 -27.98,-64.22 -27.49,-62.52 -26.89,-62.65 -26.95,-63.68"
    ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.06.05.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-08T06:05:00.000Z",
-   "vence": "2026-12-08T07:05:00.000Z",
-   "areas": "SANTA FE: CASEROS - CONSTITUCION - GRAL LOPEZ. BUENOS AIRES: CARLOS TEJEDOR - COLON - FLORENTINO AMEGHINO - GRAL ARENALES - GRAL PINTO - GRAL VILLEGAS - JUNIN - L. N. ALEM - LINCOLN.",
-   "poligonos": [
-    "-33.47,-62.04 -35.11,-62.59 -35.32,-62.86 -35.55,-62.40 -34.62,-61.12 -33.45,-61.16 -33.47,-62.04"
-   ]
   }
  ],
  "smnOk": true,
@@ -55,29 +55,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-08T05:00:00.000Z",
+   "hora": "2026-12-08T07:00:00.000Z",
    "estado": "Cubierto",
    "visibilidad": "15 km",
-   "temp": 19.4,
+   "temp": 18.7,
    "sensacion": null,
-   "humedad": 94,
-   "viento": 11,
+   "humedad": 95,
+   "viento": 13,
    "direccion": "Norte",
-   "presion": 954
+   "presion": 955.3
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-08T06:00:00.000Z",
+   "hora": "2026-12-08T07:00:00.000Z",
    "estado": "Cubierto",
    "visibilidad": "10 km",
-   "temp": 19.4,
+   "temp": 18.8,
    "sensacion": null,
-   "humedad": 83,
-   "viento": 3,
-   "direccion": "Noreste",
-   "presion": 962.6
+   "humedad": 86,
+   "viento": 9,
+   "direccion": "Norte",
+   "presion": 963.6
   }
  ],
  "notificaciones": {
