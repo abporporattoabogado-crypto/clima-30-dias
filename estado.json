@@ -6,7 +6,8 @@
   "viento-2026-12-07@Córdoba": "2026-12-07T23:50:52.191Z",
   "tormenta-2026-12-07@Río Ceballos": "2026-12-08T00:12:53.945Z",
   "tormenta-2026-12-08@Córdoba": "2026-12-08T01:08:43.694Z",
-  "tormenta-2026-12-09@Córdoba": "2026-12-08T11:30:41.927Z"
+  "tormenta-2026-12-09@Córdoba": "2026-12-08T11:30:41.927Z",
+  "tormenta-2026-12-09@Río Ceballos": "2026-12-08T20:35:18.261Z"
  },
  "dispositivos": [
   "xPVjqsLcrUF3bVJquZ-bOYdx",
@@ -91,6 +92,10 @@
   ],
   [
    "2026-12-08T19:44:11.080Z",
+   "schedule"
+  ],
+  [
+   "2026-12-08T20:35:19.149Z",
    "schedule"
   ]
  ]
