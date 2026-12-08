@@ -372,9 +372,9 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 </section>
 
 <footer class="pie">
-  <p><b>Datos.</b> Gráficos a 30 días: <a href="https://open-meteo.com/en/docs/ensemble-api" target="_blank" rel="noopener">API de ensambles de Open-Meteo</a> (<span id="p-n">varias corridas</span>). Los días 1 a 15 reúnen las corridas de dos modelos independientes, el europeo (ECMWF) y el estadounidense (GFS de NOAA). Los días 16 a 30 dependen solo del estadounidense, con grilla de unos 50 km; por eso puede verse un salto entre el día 15 y el 16. Clima actual, 72 horas y actividades: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener">API de pronóstico de Open-Meteo</a>, combinando tres modelos (europeo ECMWF, alemán ICON y canadiense GEM). Se eligieron tras comparar 11 modelos contra lo observado en el aeropuerto de Córdoba durante 120 días; el índice UV sale del modelo que selecciona Open-Meteo. Por ser fuentes distintas, los primeros días pueden diferir un poco entre la tira horaria y los gráficos.</p>
+  <p><b>Datos.</b> Gráficos a 30 días: <a href="https://open-meteo.com/en/docs/ensemble-api" target="_blank" rel="noopener">API de ensambles de Open-Meteo</a> (<span id="p-n">varias corridas</span>). Los días 1 a 15 reúnen las corridas de dos modelos independientes, el europeo (ECMWF) y el estadounidense (GFS de NOAA). Los días 16 a 30 salen del <a href="https://open-meteo.com/en/docs/seasonal-forecast-api" target="_blank" rel="noopener">pronóstico extendido europeo (EC46)</a>, de 51 corridas y grilla de 36 km. En la prueba del 7/12/2026 el EC46 marcó, para los mismos días, máximas unos 3 °C más bajas y viento más flojo que los días 1 a 15; por eso se lo corre por la diferencia media que muestra en cada actualización contra esos días (temperatura, viento, ráfagas y nubosidad; la lluvia va sin ajuste).<span id="p-aj"></span> Ese ajuste es un criterio propio de esta app y no pudo verificarse contra mediciones. Clima actual, 72 horas y actividades: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener">API de pronóstico de Open-Meteo</a>, combinando tres modelos (europeo ECMWF, alemán ICON y canadiense GEM). Se eligieron tras comparar 11 modelos contra lo observado en el aeropuerto de Córdoba durante 120 días; el índice UV sale del modelo que selecciona Open-Meteo. Por ser fuentes distintas, los primeros días pueden diferir un poco entre la tira horaria y los gráficos.</p>
   <p><b>Gráficos a 30 días.</b> Las líneas muestran el valor central de las corridas y las franjas, el rango entre los percentiles 10 y 90. La probabilidad de lluvia es el porcentaje de corridas con 1 mm o más. Desde el día 16 los valores son una tendencia y no un pronóstico día por día.</p>
-  <p><b>Granizo.</b> El modelo no pronostica granizo en forma directa para esta región. El índice es una estimación propia: porcentaje de corridas con inestabilidad alta (CAPE máximo de 1500 J/kg o más) y lluvia de 2 mm o más en el día. No reemplaza las <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">alertas del Servicio Meteorológico Nacional</a>.</p>
+  <p><b>Granizo.</b> El modelo no pronostica granizo en forma directa para esta región. El índice es una estimación propia: porcentaje de corridas con inestabilidad alta (CAPE máximo de 1500 J/kg o más) y lluvia de 2 mm o más en el día. Desde el día 16 se calcula solo con las corridas del modelo estadounidense, porque el extendido europeo no informa CAPE. No reemplaza las <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">alertas del Servicio Meteorológico Nacional</a>.</p>
   <p><b>Alertas.</b> Las alertas y avisos a corto plazo son los que publica el <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Servicio Meteorológico Nacional</a> (licencia CC BY 4.0). Una tarea automática los consulta cada 15 minutos para todo el país y la app marca los que alcanzan la ubicación que se está mirando, según la zona que delimita el propio SMN. Los «avisos propios» no son oficiales: se calculan sobre el pronóstico por hora (tormenta eléctrica, lluvia de 15 mm/h o más, viento de 50 km/h o ráfagas de 60 km/h o más, índice de calor de 41 °C o más, UV de 11 o más). Las notificaciones con la app cerrada cubren solo los lugares fijos configurados.</p>
   <p><b>Ubicación.</b> La ubicación del dispositivo se usa solo en el propio dispositivo, para pedir el pronóstico a Open-Meteo y el nombre de la localidad a <a href="https://www.bigdatacloud.com/docs/api/free-reverse-geocode-to-city-api" target="_blank" rel="noopener">BigDataCloud</a>. No se guarda ni se publica en ningún otro lado.</p>
   <p><b>Aire libre.</b> No existe una norma oficial que califique el clima por deporte. Cada factor se mide con una escala reconocida: viento con la <a href="https://www.meteoswiss.admin.ch/dam/jcr:c1064242-4a6e-4df2-8d21-96e68d1def7a/Beaufort_Tabelle_en.pdf" target="_blank" rel="noopener">escala de Beaufort</a> (OMM), calor con el <a href="https://www.weather.gov/safety/heat-index" target="_blank" rel="noopener">índice de calor del NWS</a> (calculado a la sombra; al sol es mayor), lluvia con las <a href="https://www.divulgameteo.es/uploads/L%C3%A9xico-glosario-AEMET.pdf" target="_blank" rel="noopener">categorías de AEMET</a> y tormentas con la <a href="https://www.weather.gov/safety/lightning-sports" target="_blank" rel="noopener">pauta de esperar 30 minutos tras el último trueno</a>. Cuánto tolera cada deporte es un criterio propio de esta app; se detalla en «Ver criterios». Golf, caminar y bicicleta se evalúan solo con luz de día; fútbol y pádel, de 7 a 23 h.</p>
@@ -390,7 +390,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 'use strict';
 const $=s=>document.querySelector(s), NS='http://www.w3.org/2000/svg', LS='clima30.v2';
 const DEF={name:'Río Ceballos',sub:'Córdoba, Argentina',lat:-31.1697,lon:-64.3175}, CBA={name:'Córdoba',sub:'Córdoba, Argentina',lat:-31.4065,lon:-64.1885};
-const ENS='https://ensemble-api.open-meteo.com/v1/ensemble', FOR='https://api.open-meteo.com/v1/forecast', GEO='https://geocoding-api.open-meteo.com/v1/search';
+const ENS='https://ensemble-api.open-meteo.com/v1/ensemble', EXT='https://seasonal-api.open-meteo.com/v1/seasonal', FOR='https://api.open-meteo.com/v1/forecast', GEO='https://geocoding-api.open-meteo.com/v1/search';
 const CORE=['temperature_2m_max','temperature_2m_min','precipitation_sum','wind_speed_10m_max','wind_direction_10m_dominant'];
 const EXTRA=['wind_gusts_10m_max','cape_max','cloud_cover_mean'];
 const CAPE_MIN=1500, LLUVIA_MIN=2, FRESCO=60*60*1000;
@@ -449,10 +449,11 @@ function wmo(c,dia){ /* tabla de códigos WMO que usa Open-Meteo */
   if(c===96||c===99)return['storm','Tormenta con granizo'];if(c>=95)return['storm','Tormenta'];return['cloud','Nublado']}
 
 /* ---------- datos ---------- */
-function procesar(ens){
+const signo=x=>(x>=0?'+':'−')+Math.abs(x).toFixed(1).replace('.',',');
+function sufijos(d,base){const suf=[];for(const k in d){if(k===base)suf.push('');else if(k.indexOf(base+'_')===0)suf.push(k.slice(base.length))}return suf} /* sufijo = corrida y modelo */
+function procesar(ens,ext){
   if(!ens||!ens.daily||!ens.daily.time)return[];
-  const d=ens.daily, base='precipitation_sum', suf=[], hoy=horaLocal(ens.utc_offset_seconds).slice(0,10);
-  for(const k in d){if(k===base)suf.push('');else if(k.indexOf(base+'_')===0)suf.push(k.slice(base.length))} /* sufijo = corrida y modelo */
+  const d=ens.daily, base='precipitation_sum', suf=sufijos(d,base), hoy=horaLocal(ens.utc_offset_seconds).slice(0,10);
   const col=(name,i)=>suf.map(s=>{const a=d[name+s];return a?a[i]:null});
   const out=[];
   for(let i=0;i<d.time.length&&out.length<30;i++){
@@ -467,7 +468,34 @@ function procesar(ens){
     out.push({iso:d.time[i],d:fecha(d.time[i]),esHoy:d.time[i]===hoy,tx,tn,rain:{mean:ps.mean,p90:ps.p90,prob:100*llu/val.length},wind:ws,
       gust:stats(col('wind_gusts_10m_max',i)),dir:nd?((Math.atan2(sx,sy)*180/Math.PI)+360)%360:null,cape:stats(ca),hail:tot?100*ok/tot:null,cloud:cl?cl.mean:null,n:val.length,eur:eur});
   }
+  empalmar(out,ext);
   return out}
+/* Días sin ensamble europeo (16 a 30): extendido europeo EC46. Probado contra los días 1 a 15 marca temperaturas y viento más bajos,
+   así que se corre por la diferencia media con los días que comparte con la app (suma en temperatura y nubosidad, proporción en viento).
+   Lluvia y dirección van sin ajuste. El EC46 no trae CAPE: el índice de granizo de esos días sigue saliendo del modelo estadounidense. */
+const MIN_EMP=5;
+function empalmar(out,ext){
+  if(!ext||!ext.daily||!ext.daily.time)return;
+  const d=ext.daily,base='precipitation_sum',suf=sufijos(d,base);if(suf.length<10)return;
+  const col=(name,i)=>suf.map(s=>{const a=d[name+s];return a?a[i]:null}),idx={};d.time.forEach((t,i)=>{idx[t]=i});
+  const V=[['tx','temperature_2m_max',0],['tn','temperature_2m_min',0],['wind','wind_speed_10m_max',1],['gust','wind_gusts_10m_max',1],['cloud','cloud_cover_mean',0]];
+  const aj={};
+  V.forEach(v=>{let a=0,b=0,n=0;
+    out.forEach(day=>{const i=idx[day.iso];if(!day.eur||i==null)return;const e=stats(col(v[1],i)),r=day[v[0]];if(!e||r==null)return;
+      a+=v[0]==='cloud'?r:r.p50;b+=v[0]==='cloud'?e.mean:e.p50;n++});
+    if(n>=MIN_EMP)aj[v[0]]=v[2]?(b>0?a/b:1):(a-b)/n});
+  if(aj.tx==null||aj.tn==null||aj.wind==null)return;
+  const corr=(s,k,raz)=>{if(!s)return null;if(k==null)return s;const o={};for(const c in s)o[c]=c==='n'?s[c]:raz?s[c]*k:s[c]+k;return o};
+  out.forEach(day=>{const i=idx[day.iso];if(day.eur||i==null)return;
+    const tx=stats(col('temperature_2m_max',i)),tn=stats(col('temperature_2m_min',i)),pr=col(base,i),ps=stats(pr),ws=stats(col('wind_speed_10m_max',i));
+    if(!tx||!tn||!ps||!ws)return;
+    const val=pr.filter(x=>x!=null),llu=val.filter(x=>x>=1).length;if(val.length<10)return;
+    let sx=0,sy=0,nd=0;col('wind_direction_10m_dominant',i).forEach(a=>{if(a!=null){sx+=Math.sin(a*Math.PI/180);sy+=Math.cos(a*Math.PI/180);nd++}});
+    const gu=stats(col('wind_gusts_10m_max',i)),cl=stats(col('cloud_cover_mean',i));
+    day.tx=corr(tx,aj.tx);day.tn=corr(tn,aj.tn);day.rain={mean:ps.mean,p90:ps.p90,prob:100*llu/val.length};day.wind=corr(ws,aj.wind,1);
+    if(gu&&aj.gust!=null)day.gust=corr(gu,aj.gust,1);if(nd)day.dir=((Math.atan2(sx,sy)*180/Math.PI)+360)%360;
+    if(cl&&aj.cloud!=null)day.cloud=Math.max(0,Math.min(100,cl.mean+aj.cloud));
+    day.n=val.length;day.ext=true;day.aj=aj})}
 function procHoras(fo){
   const r={h:[],hoyH:[],uvd:[],cur:null};if(!fo)return r;
   const ahora=horaLocal(fo.utc_offset_seconds),hoy=ahora.slice(0,10),H=fo.hourly;
@@ -490,6 +518,9 @@ function ensamble(p){
   return pedir(ENS+c+'&models=gfs_seamless,ecmwf_ifs025&daily='+todo)
     .catch(e=>{if(e.status===400)return pedir(ENS+c+'&models=gfs_seamless&daily='+todo);throw e})
     .catch(e=>{if(e.status===400)return pedir(ENS+c+'&models=gfs_seamless&daily='+CORE.join(','));throw e})}
+function extendido(p){
+  const c='?latitude='+p.lat+'&longitude='+p.lon+'&timezone=auto&forecast_days=32&wind_speed_unit=kmh&models=ecmwf_ec46&daily=';
+  return pedir(EXT+c+CORE.join(',')+',wind_gusts_10m_max,cloud_cover_mean').catch(e=>{if(e.status===400)return pedir(EXT+c+CORE.join(','));throw e})}
 function pronostico(p){
   const c='?latitude='+p.lat+'&longitude='+p.lon+'&timezone=auto&wind_speed_unit=kmh&forecast_days=16',
     cur='temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day',
@@ -503,7 +534,7 @@ function pronostico(p){
 const clave=p=>'clima30.c:'+(+p.lat).toFixed(2)+','+(+p.lon).toFixed(2), igual=(a,b)=>!!a&&!!b&&clave(a)===clave(b);
 const FV={lista:[],principal:null}, MAXFAV=8;
 function limpiar(){try{const vivos=FV.lista.map(clave).concat(clave(st.place));Object.keys(localStorage).forEach(k=>{if(k.indexOf('clima30.c:')===0&&vivos.indexOf(k)<0)localStorage.removeItem(k)})}catch(e){}}
-function guardar(){const dato=JSON.stringify({ens:st.raw.ens,fo:st.raw.fo,stamp:st.stamp});
+function guardar(){const dato=JSON.stringify({ens:st.raw.ens,fo:st.raw.fo,ext:st.raw.ext,stamp:st.stamp});
   try{localStorage.setItem(clave(st.place),dato)}catch(e){try{limpiar();localStorage.setItem(clave(st.place),dato)}catch(x){}}
   try{localStorage.setItem('clima30.ult',JSON.stringify(st.place))}catch(e){}}
 function leer(){try{const j=JSON.parse(localStorage.getItem(clave(st.place)));return j&&(j.ens||j.fo)?j:null}catch(e){return null}}
@@ -551,21 +582,21 @@ function explicar(e){
   if(e&&e.status===429)return'El servicio gratuito de Open-Meteo alcanzó su límite de consultas para esta conexión. Vuelva a intentar más tarde.';
   if(e&&e.status)return'El servicio respondió con un error: '+e.message+'.';
   return'No hay conexión con el servicio meteorológico. Si está viendo esta página dentro de Claude, la vista previa bloquea las conexiones externas: descargue el archivo y ábralo en Chrome, Safari u otro navegador. Si ya está en un navegador, revise su conexión a internet.'}
-function aplicar(ens,fo){st.raw={ens,fo};st.days=procesar(ens);const r=procHoras(fo);st.h=r.h;st.hoyH=r.hoyH;st.uvd=r.uvd;st.cur=r.cur}
+function aplicar(ens,fo,ext){st.raw={ens,fo,ext};st.days=procesar(ens,ext);const r=procHoras(fo);st.h=r.h;st.hoyH=r.hoyH;st.uvd=r.uvd;st.cur=r.cur}
 const hay=()=>st.days.length>0||st.h.length>0;
 
 function cargar(forzar){
   const cache=leer(),mismo=!!cache;
-  if(mismo&&!hay()){st.stamp=cache.stamp;aplicar(cache.ens,cache.fo);if(hay()){pintar();estado('viejo','Datos guardados de '+hora(st.stamp))}}
+  if(mismo&&!hay()){st.stamp=cache.stamp;aplicar(cache.ens,cache.fo,cache.ext||null);if(hay()){pintar();estado('viejo','Datos guardados de '+hora(st.stamp))}}
   if(mismo&&!forzar&&hay()&&Date.now()-cache.stamp<FRESCO){estado('vivo','Actualizado '+hora(st.stamp)+proxima());return}
   if(ocupado)return;ocupado=true;ultInt=Date.now();
   if(!hay())estado('','Cargando el pronóstico…');
   $('#b-act').disabled=true;
   const ok=p=>p.then(v=>({v}),e=>({e}));
-  Promise.all([ok(ensamble(st.place)),ok(pronostico(st.place))]).then(r=>{
-    const ens=r[0].v||null,fo=r[1].v||null;
+  Promise.all([ok(ensamble(st.place)),ok(pronostico(st.place)),ok(extendido(st.place))]).then(r=>{
+    const ens=r[0].v||null,fo=r[1].v||null,ext=r[2].v||null; /* si el extendido falla, los días 16 a 30 quedan con el modelo estadounidense */
     if(!ens&&!fo)throw r[0].e||r[1].e;
-    st.stamp=Date.now();st.sel=0;aplicar(ens,fo);
+    st.stamp=Date.now();st.sel=0;aplicar(ens,fo,ext);
     if(!hay())throw new Error('el servicio no devolvió datos');
     guardar();$('#error').classList.add('oculto');pintar();
     estado(ens&&fo?'vivo':'viejo',(ens&&fo?'Actualizado ':'Actualizado en parte ')+hora(st.stamp)+proxima());
@@ -645,7 +676,7 @@ function pintar(){
   hoy();cielo.poner(escena());alertas();
   if(fo){horas();actividades()}
   uv();
-  if(ens){claves();graficos();lista();lecturas();const d0=st.days[0];$('#p-n').textContent=d0.eur?d0.n+' corridas el primer día: '+d0.eur+' del modelo europeo y '+(d0.n-d0.eur)+' del estadounidense':d0.n+' corridas del modelo estadounidense'}
+  if(ens){claves();graficos();lista();lecturas();const d0=st.days[0],dx=st.days.find(x=>x.ext);$('#p-n').textContent=(d0.eur?d0.n+' corridas el primer día: '+d0.eur+' del modelo europeo y '+(d0.n-d0.eur)+' del estadounidense':d0.n+' corridas del modelo estadounidense')+(dx?'; '+dx.n+' corridas del extendido europeo desde el día 16':'');const ae=$('#p-aj');if(ae)ae.textContent=dx?' Ajuste aplicado ahora: '+signo(dx.aj.tx)+' °C en máximas, '+signo(dx.aj.tn)+' °C en mínimas y viento multiplicado por '+dx.aj.wind.toFixed(2).replace('.',',')+'.':' En esta actualización el extendido no estuvo disponible y los días 16 a 30 salen del modelo estadounidense.'}
   st.animar=false;horaPint=new Date().getHours()}
 
 function hoy(){
@@ -951,7 +982,7 @@ let tr,ancho=window.innerWidth;window.addEventListener('resize',()=>{clearTimeou
 /* cada minuto: si pasó una hora desde la última actualización, vuelve a consultar; si cambió la hora del reloj, corre la tira de 72 horas */
 function tic(){if(document.hidden||!st.stamp||ocupado)return;
   if(Date.now()-st.stamp>=FRESCO){if(Date.now()-ultInt>=5*60*1000)cargar(true);return}
-  if(new Date().getHours()!==horaPint&&st.raw){aplicar(st.raw.ens,st.raw.fo);if(hay())pintar()}}
+  if(new Date().getHours()!==horaPint&&st.raw){aplicar(st.raw.ens,st.raw.fo,st.raw.ext);if(hay())pintar()}}
 setInterval(tic,60*1000);document.addEventListener('visibilitychange',tic);window.addEventListener('online',tic);
 if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 if(location.protocol!=='file:')fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{if(!c)return;AL.cfg=c;traerAlertas();setInterval(traerAlertas,2*60*1000);notifIni();if(hay())alertas()}).catch(()=>{});

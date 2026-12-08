@@ -1,0 +1,32 @@
+Paso 3 — Prueba del pronóstico extendido europeo (EC46) antes de usarlo en los días 16 a 30
+Fecha de la prueba: 7/12/2026. Fuente: Seasonal Forecast API de Open-Meteo, models=ecmwf_ec46 (51 series, grilla de 36 km).
+Comparación: mediana de las corridas del EC46 contra la mediana que la app muestra en los días 1 a 15
+(ensamble europeo ECMWF + ensamble estadounidense GFS), mismas fechas, 15 días.
+
+Río Ceballos (-31.1697, -64.3175)
+  Temperatura máxima   EC46 23,4  app 26,6  diferencia -3,3 °C (desvío 0,9)
+  Temperatura mínima   EC46 14,5  app 16,5  diferencia -2,0 °C (desvío 1,0)
+  Viento máximo        EC46 11,6  app 16,3  diferencia -4,7 km/h (desvío 2,3)
+  Ráfagas              EC46 30,4  app 34,6  diferencia -4,1 km/h (desvío 3,4)
+  Nubosidad            EC46 72,7  app 59,1  diferencia +13,6 puntos (desvío 8,4)
+  Lluvia media diaria  EC46  7,6  app  5,9  diferencia +1,7 mm (desvío 2,4)
+  Probabilidad lluvia  EC46 69,2  app 56,5  diferencia +12,6 puntos (desvío 20,6)
+Córdoba (-31.4065, -64.1885)
+  Temperatura máxima   EC46 25,1  app 28,6  diferencia -3,5 °C (desvío 0,7)
+  Temperatura mínima   EC46 16,0  app 18,6  diferencia -2,5 °C (desvío 0,9)
+  Viento máximo        EC46 12,1  app 16,8  diferencia -4,7 km/h (desvío 2,2)
+Contra el ensamble europeo solo: máxima -2,8 °C en Río Ceballos y -2,9 °C en Córdoba.
+
+Un solo día contra mediciones (aeropuerto de Córdoba, METAR SACO, 7/12/2026, hasta las 22 h): máxima observada 33,0 °C;
+EC46 29,3; ensamble europeo 32,2; ensamble estadounidense 33,7. Mínima observada 16,0 °C; EC46 16,7; ensamble europeo 19,4.
+
+Referencia climática (reanálisis ERA5 vía Open-Meteo, Río Ceballos, 22/12 al 6/1, 9 temporadas entre 2016 y 2025; falta 2021/22
+por un error de descarga): máxima media 27,4 °C, mínima media 16,9 °C. EC46 sin ajuste para esas fechas: máximas de 22 a 25 °C.
+
+Decisión (confirmada por el usuario): usar el EC46 en los días sin ensamble europeo, corrido por la diferencia media que muestre
+en cada actualización contra los días que comparte con la app: suma en temperatura y nubosidad, proporción en viento y ráfagas.
+Lluvia y dirección del viento, sin ajuste (la diferencia medida es chica frente a su dispersión).
+El EC46 no informa CAPE: el índice de granizo de los días 16 a 30 sigue saliendo del ensamble estadounidense.
+
+Límites: una sola corrida analizada; el ajuste supone que la diferencia no cambia con el plazo; no se pudo medir el acierto
+del EC46 en los días 16 a 30 contra observaciones (no hay archivo público de corridas anteriores en esta API).
