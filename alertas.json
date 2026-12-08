@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T01:08:02.236Z",
+ "actualizado": "2026-12-08T01:08:43.695Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -117,7 +117,7 @@
  },
  "notificaciones": {
   "dispositivos": 2,
-  "clave": false,
+  "clave": true,
   "registrados": [
    "xPVjqsLcrUF3bVJquZ-bOYdx",
    "h-XmfqipzxL8bZpB9RJ8qtHO"
@@ -132,9 +132,11 @@
    "Río Ceballos": [
     "tormenta-2026-12-07"
    ],
-   "Córdoba": []
+   "Córdoba": [
+    "tormenta-2026-12-08"
+   ]
   },
-  "envios": 0,
+  "envios": 2,
   "erroresEnvio": []
  }
 }
