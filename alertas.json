@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T00:12:53.946Z",
+ "actualizado": "2026-12-08T00:23:43.543Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -155,10 +155,11 @@
   "Córdoba": []
  },
  "notificaciones": {
-  "dispositivos": 1,
+  "dispositivos": 2,
   "clave": true,
   "registrados": [
-   "xPVjqsLcrUF3bVJquZ-bOYdx"
+   "xPVjqsLcrUF3bVJquZ-bOYdx",
+   "h-XmfqipzxL8bZpB9RJ8qtHO"
   ]
  },
  "diagnostico": {
