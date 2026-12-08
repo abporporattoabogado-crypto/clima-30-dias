@@ -1,0 +1,162 @@
+días con observación completa: 120 2026-08-09 a 2026-12-06
+días con lluvia observada: 48 | con tormenta: 27 | con granizo: 3 ['2026-09-19', '2026-09-28', '2026-11-13']
+modelos: ['best_match', 'cma_grapes_global', 'ecmwf_aifs025_single', 'ecmwf_ifs', 'ecmwf_ifs025', 'gem_seamless', 'gfs_seamless', 'icon_seamless', 'jma_seamless', 'meteofrance_seamless', 'ukmo_seamless']
+
+Tmáx: error medio absoluto (°C)
+modelo                        día1    día2    día3    día5    día7  
+COMBO todos                    1.23    1.34    1.36    1.65    2.22 
+ecmwf_aifs025_single           1.23    1.37    1.37    1.61    2.49 
+COMBO ecmwf+gfs+icon+gem       1.20    1.35    1.47    1.71    2.42 
+icon_seamless                  1.52    1.53    1.68    1.96     nan 
+ecmwf_ifs025                   1.44    1.66    1.74    2.08    2.86 
+ukmo_seamless                  1.47    1.64    1.76    2.42     nan 
+best_match                     1.43    1.73    1.79    2.13    2.86 
+ecmwf_ifs                      1.43    1.73    1.79    2.13    2.86 
+gem_seamless                   1.50    1.73    1.85    1.94    2.68 
+gfs_seamless                   1.57    1.76    2.17    2.88    3.25 
+meteofrance_seamless           1.83    1.91    1.92     nan     nan 
+cma_grapes_global              1.89    2.17    2.21     nan     nan 
+jma_seamless                   2.67    2.62    2.74    3.05    3.58 
+
+Tmáx: sesgo (°C; negativo = pronostica de menos)
+modelo                        día1    día2    día3    día5    día7  
+cma_grapes_global             -0.57   -0.61   -0.61    +nan    +nan 
+best_match                    -0.55   -0.50   -0.61   -0.58   -1.05 
+ecmwf_ifs                     -0.55   -0.50   -0.61   -0.58   -1.05 
+ecmwf_ifs025                  -0.35   -0.29   -0.42   -0.35   -0.66 
+ecmwf_aifs025_single          -0.22   -0.34   -0.31   -0.37   -0.59 
+ukmo_seamless                 -0.15   -0.23   -0.36   -0.14    +nan 
+icon_seamless                 -0.40   -0.11   -0.16   -0.02    +nan 
+gem_seamless                  +0.11   +0.19   +0.11   +0.06   -0.18 
+COMBO ecmwf+gfs+icon+gem      +0.06   +0.24   +0.23   +0.38   +0.26 
+COMBO todos                   +0.17   +0.24   +0.24   +0.36   +0.25 
+meteofrance_seamless          +0.85   +0.87   +0.97    +nan    +nan 
+gfs_seamless                  +0.87   +1.16   +1.38   +1.81   +1.62 
+jma_seamless                  +2.08   +2.21   +2.36   +2.44   +2.39 
+
+Tmín: error medio absoluto (°C)
+modelo                        día1    día2    día3    día5    día7  
+gem_seamless                   1.40    1.49    1.59    1.74    2.36 
+best_match                     1.66    1.64    1.77    2.10    2.65 
+ecmwf_ifs                      1.66    1.64    1.77    2.10    2.65 
+icon_seamless                  1.78    1.74    1.95    2.18     nan 
+COMBO ecmwf+gfs+icon+gem       2.00    2.03    2.11    2.24    2.65 
+ecmwf_ifs025                   2.10    2.05    2.10    2.29    2.87 
+ukmo_seamless                  1.85    2.09    2.37    2.74     nan 
+ecmwf_aifs025_single           2.41    2.34    2.38    2.52    2.65 
+COMBO todos                    2.41    2.47    2.58    2.49    2.85 
+cma_grapes_global              3.07    3.12    3.31     nan     nan 
+meteofrance_seamless           3.24    3.43    3.61     nan     nan 
+gfs_seamless                   3.97    4.11    4.33    4.33    4.30 
+jma_seamless                   4.47    4.58    4.68    4.57    4.53 
+
+Tmín: sesgo (°C)
+modelo                        día1    día2    día3    día5    día7  
+gem_seamless                  +0.04   +0.17   +0.25   +0.53   +0.42 
+icon_seamless                 +1.43   +1.41   +1.34   +1.36    +nan 
+best_match                    +1.47   +1.47   +1.42   +1.44   +2.22 
+ecmwf_ifs                     +1.47   +1.47   +1.42   +1.44   +2.22 
+COMBO ecmwf+gfs+icon+gem      +1.86   +1.91   +1.96   +2.02   +2.38 
+ukmo_seamless                 +1.62   +1.93   +2.24   +2.40    +nan 
+ecmwf_ifs025                  +2.02   +1.96   +1.92   +1.90   +2.52 
+ecmwf_aifs025_single          +2.33   +2.26   +2.30   +2.31   +2.29 
+COMBO todos                   +2.35   +2.42   +2.51   +2.35   +2.67 
+cma_grapes_global             +3.02   +3.02   +3.09    +nan    +nan 
+meteofrance_seamless          +3.16   +3.35   +3.58    +nan    +nan 
+gfs_seamless                  +3.96   +4.11   +4.32   +4.30   +4.18 
+jma_seamless                  +4.43   +4.58   +4.68   +4.53   +4.40 
+
+Viento máximo: error medio absoluto (km/h)
+modelo                        día1    día2    día3    día5    día7  
+cma_grapes_global              6.44    6.80    7.08     nan     nan 
+gem_seamless                   6.97    7.48    7.40    8.25    8.90 
+icon_seamless                  8.17    8.29    8.14    9.21     nan 
+COMBO ecmwf+gfs+icon+gem       8.95    9.14    9.15    9.49   10.42 
+gfs_seamless                   9.22    9.13    9.61    9.58   10.11 
+ukmo_seamless                  9.04    9.64   10.02    9.93     nan 
+COMBO todos                   10.31   10.57   10.65   11.00   12.26 
+ecmwf_ifs025                  11.78   12.01   12.28   11.78   13.30 
+best_match                    12.14   12.32   12.50   12.73   14.22 
+ecmwf_ifs                     12.14   12.32   12.50   12.73   14.22 
+meteofrance_seamless          12.72   12.89   12.90     nan     nan 
+jma_seamless                  13.54   13.39   13.37   12.93   13.28 
+ecmwf_aifs025_single          14.04   14.61   14.70   14.88   15.15 
+
+Viento máximo: sesgo (km/h)
+modelo                        día1    día2    día3    día5    día7  
+ecmwf_aifs025_single          -14.0   -14.6   -14.7   -14.9   -15.1 
+jma_seamless                  -13.5   -13.4   -13.4   -12.9   -13.2 
+meteofrance_seamless          -12.7   -12.9   -12.9    +nan    +nan 
+best_match                    -12.1   -12.3   -12.5   -12.7   -14.2 
+ecmwf_ifs                     -12.1   -12.3   -12.5   -12.7   -14.2 
+ecmwf_ifs025                  -11.8   -12.0   -12.3   -11.8   -13.3 
+COMBO todos                   -10.3   -10.6   -10.6   -11.0   -12.3 
+ukmo_seamless                  -8.9    -9.6   -10.0    -9.6    +nan 
+gfs_seamless                   -9.1    -9.1    -9.6    -9.1    -9.6 
+COMBO ecmwf+gfs+icon+gem       -9.0    -9.1    -9.1    -9.4   -10.4 
+icon_seamless                  -8.1    -8.2    -8.0    -8.8    +nan 
+gem_seamless                   -6.8    -7.2    -6.7    -7.9    -8.2 
+cma_grapes_global              -5.8    -6.2    -6.4    +nan    +nan 
+
+Lluvia (día con 1 mm o más pronosticado vs. lluvia observada): aciertos de días lluviosos / falsas alarmas / índice CSI
+modelo                         día1            día2            día3            día5            día7         
+COMBO todos                    88%/ 11%/0.79   81%/ 13%/0.72   75%/ 20%/0.63   75%/ 36%/0.53   77%/ 42%/0.49
+ecmwf_aifs025_single           94%/ 24%/0.73   90%/ 26%/0.68   96%/ 26%/0.72   94%/ 35%/0.62   79%/ 41%/0.51
+COMBO ecmwf+gfs+icon+gem       85%/ 11%/0.77   77%/ 14%/0.69   73%/ 17%/0.64   69%/ 33%/0.52   75%/ 41%/0.49
+ecmwf_ifs025                   88%/ 18%/0.74   81%/ 22%/0.66   71%/ 23%/0.59   73%/ 30%/0.56   69%/ 44%/0.45
+ukmo_seamless                  73%/ 10%/0.67   75%/  8%/0.71   69%/ 18%/0.60   62%/ 32%/0.48  nan%/nan%/nan
+best_match                     79%/ 16%/0.69   79%/ 21%/0.66   69%/ 18%/0.60   77%/ 29%/0.59   71%/ 42%/0.47
+ecmwf_ifs                      79%/ 16%/0.69   79%/ 21%/0.66   69%/ 18%/0.60   77%/ 29%/0.59   71%/ 42%/0.47
+gem_seamless                   75%/ 12%/0.68   71%/ 11%/0.65   65%/ 18%/0.56   58%/ 22%/0.50   50%/ 41%/0.37
+meteofrance_seamless           62%/ 12%/0.58   65%/  6%/0.62   60%/ 17%/0.54  nan%/nan%/nan  nan%/nan%/nan
+cma_grapes_global              60%/ 15%/0.55   64%/ 21%/0.55   51%/ 23%/0.44  nan%/nan%/nan  nan%/nan%/nan
+jma_seamless                   42%/ 13%/0.39   56%/  7%/0.54   58%/  7%/0.56   46%/ 31%/0.38   42%/ 47%/0.30
+icon_seamless                  58%/ 12%/0.54   54%/  0%/0.54   44%/ 19%/0.40   46%/ 27%/0.39  nan%/nan%/nan
+gfs_seamless                   50%/ 11%/0.47   54%/ 13%/0.50   50%/ 14%/0.46   52%/ 31%/0.42   50%/ 43%/0.36
+
+días usados por modelo (día 1): {'best_match': 120, 'cma_grapes_global': 119, 'ecmwf_aifs025_single': 120, 'ecmwf_ifs': 120, 'ecmwf_ifs025': 120, 'gem_seamless': 120, 'gfs_seamless': 120, 'icon_seamless': 120, 'jma_seamless': 120, 'meteofrance_seamless': 120, 'ukmo_seamless': 120, 'COMBO ecmwf+gfs+icon+gem': 120, 'COMBO todos': 120}
+
+Corrección de sesgo fuera de muestra, Tmáx (sesgo medido antes de 2026-10-08, evaluado después). Días 1, 2 y 3: sin corregir -> corregido
+best_match                    1.42-> 1.33   1.80-> 1.68   1.89-> 1.76
+cma_grapes_global             1.89-> 1.96   2.14-> 2.39   1.99-> 2.22
+ecmwf_aifs025_single          1.10-> 1.12   1.28-> 1.25   1.24-> 1.21
+ecmwf_ifs                     1.42-> 1.33   1.80-> 1.68   1.89-> 1.76
+ecmwf_ifs025                  1.46-> 1.43   1.70-> 1.63   1.84-> 1.74
+gem_seamless                  1.57-> 1.58   1.78-> 1.84   1.84-> 1.85
+gfs_seamless                  1.83-> 1.62   2.05-> 1.72   2.39-> 1.90
+icon_seamless                 1.55-> 1.58   1.53-> 1.54   1.69-> 1.68
+jma_seamless                  3.34-> 2.44   3.33-> 2.40   3.41-> 2.31
+meteofrance_seamless          1.67-> 1.90   1.62-> 1.73   1.72-> 1.56
+ukmo_seamless                 1.43-> 1.52   1.70-> 1.85   1.61-> 1.83
+COMBO ecmwf+gfs+icon+gem      1.24-> 1.24   1.38-> 1.36   1.54-> 1.52
+COMBO todos                   1.25-> 1.24   1.37-> 1.36   1.38-> 1.37
+
+Corrección de sesgo fuera de muestra, Tmín (sesgo medido antes de 2026-10-08, evaluado después). Días 1, 2 y 3: sin corregir -> corregido
+best_match                    1.58-> 1.03   1.44-> 1.08   1.50-> 1.17
+cma_grapes_global             3.06-> 1.30   3.07-> 1.25   3.45-> 1.62
+ecmwf_aifs025_single          2.25-> 1.20   2.21-> 1.10   2.26-> 1.17
+ecmwf_ifs                     1.58-> 1.03   1.44-> 1.08   1.50-> 1.17
+ecmwf_ifs025                  1.87-> 1.06   1.72-> 1.13   1.73-> 1.23
+gem_seamless                  1.25-> 1.25   1.36-> 1.41   1.50-> 1.49
+gfs_seamless                  3.40-> 1.63   3.57-> 1.66   3.79-> 1.81
+icon_seamless                 1.74-> 1.19   1.52-> 1.13   1.71-> 1.35
+jma_seamless                  5.13-> 1.82   5.12-> 1.77   5.19-> 1.75
+meteofrance_seamless          2.92-> 1.29   2.99-> 1.48   3.13-> 1.49
+ukmo_seamless                 1.76-> 1.10   1.89-> 1.05   1.95-> 1.32
+COMBO ecmwf+gfs+icon+gem      1.78-> 0.95   1.81-> 0.92   1.84-> 1.04
+COMBO todos                   2.32-> 0.92   2.34-> 0.85   2.41-> 0.93
+
+Corrección de sesgo fuera de muestra, Viento máx (sesgo medido antes de 2026-10-08, evaluado después). Días 1, 2 y 3: sin corregir -> corregido
+best_match                   12.07-> 5.00  12.39-> 5.18  12.24-> 5.09
+cma_grapes_global             6.58-> 5.51   6.68-> 5.49   7.19-> 6.13
+ecmwf_aifs025_single         14.52-> 4.66  14.82-> 5.17  14.81-> 5.32
+ecmwf_ifs                    12.07-> 5.00  12.39-> 5.18  12.24-> 5.09
+ecmwf_ifs025                 11.66-> 5.03  12.04-> 5.06  12.29-> 5.13
+gem_seamless                  7.35-> 4.16   7.73-> 5.01   7.18-> 5.40
+gfs_seamless                  9.41-> 4.23   9.03-> 4.44   9.64-> 5.54
+icon_seamless                 7.42-> 4.85   7.57-> 5.41   7.37-> 5.54
+jma_seamless                 13.61-> 5.41  13.67-> 5.25  13.46-> 5.73
+meteofrance_seamless         13.44-> 4.99  13.27-> 5.02  13.14-> 4.99
+ukmo_seamless                 9.15-> 4.96   9.84-> 5.05   9.83-> 5.35
+COMBO ecmwf+gfs+icon+gem      8.92-> 4.11   9.02-> 4.51   8.89-> 5.02
+COMBO todos                  10.41-> 4.38  10.62-> 4.60  10.55-> 4.96
