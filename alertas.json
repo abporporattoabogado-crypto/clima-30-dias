@@ -1,71 +1,149 @@
 {
- "actualizado": "2026-12-07T23:50:52.339Z",
- "lugar": "Córdoba",
+ "actualizado": "2026-12-08T00:10:05.696Z",
+ "lugares": [
+  "Río Ceballos",
+  "Córdoba"
+ ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.48.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-07T23:48:00-03:00",
+   "vence": "2026-12-08T01:48:00-03:00",
+   "areas": "SAN LUIS: AYACUCHO - BELGRANO - CNEL PRINGLES - JUAN M. DE PUEYRREDON - LDOR GRAL SAN MARTIN.",
+   "poligonos": [
+    "-33.56,-66.27 -32.80,-67.13 -32.48,-67.18 -32.45,-66.80 -32.43,-65.72 -32.82,-65.57 -33.48,-65.79 -33.56,-66.27"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.39.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-07T23:39:00-03:00",
+   "vence": "2026-12-08T01:39:00-03:00",
+   "areas": "MENDOZA: LUJAN DE CUYO - RIVADAVIA - SAN CARLOS - SAN RAFAEL - SANTA ROSA - TUNUYAN - TUPUNGATO.",
+   "poligonos": [
+    "-33.28,-69.17 -33.28,-68.71 -34.44,-68.03 -35.25,-67.94 -35.28,-68.54 -34.57,-69.05 -33.72,-69.24 -33.28,-69.17"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.24.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-07T23:24:00-03:00",
+   "vence": "2026-12-08T01:24:00-03:00",
+   "areas": "SANTIAGO DEL ESTERO: BANDA - GUASAYAN - JIMENEZ - RIO HONDO - SGO DEL ESTERO. TUCUMAN: BURRUYACU - CRUZ ALTA - FAMAILLA - GRANEROS - LEALES - LULES - MONTEROS - S. M. DE TUCUMAN - SIMOCA - TAFI VIEJO - YERBA BUENA.",
+   "poligonos": [
+    "-26.66,-65.26 -26.87,-65.31 -27.26,-65.51 -27.76,-65.15 -27.87,-64.43 -27.24,-64.57 -26.78,-64.79 -26.66,-64.94 -26.66,-65.26"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.04.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-07T23:04:00-03:00",
+   "vence": "2026-12-08T01:04:00-03:00",
+   "areas": "MENDOZA: GRAL ALVEAR - LA PAZ - LAVALLE - SAN RAFAEL. SAN LUIS: BELGRANO - GDOR DUPUY - GRAL PEDERNERA - JUAN M. DE PUEYRREDON.",
+   "poligonos": [
+    "-32.94,-67.60 -32.81,-67.00 -33.36,-66.39 -33.71,-66.06 -34.53,-65.55 -34.86,-65.41 -34.90,-66.56 -34.76,-67.00 -33.86,-67.08 -32.94,-67.60"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.07.22.56.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "emitido": "2026-12-07T22:56:00-03:00",
    "vence": "2026-12-08T00:56:00-03:00",
-   "zonas": "CRUZ DEL EJE, MINAS, POCHO, PUNILLA, SAN ALBERTO, SANTA MARIA",
-   "aqui": false,
-   "enlace": "https://www.smn.gob.ar/alertas"
+   "areas": "LA RIOJA: GRAL OCAMPO - GRAL SAN MARTIN - ROSARIO V. PENALOZA. CORDOBA: CRUZ DEL EJE - MINAS - POCHO - PUNILLA - SAN ALBERTO - SANTA MARIA.",
+   "poligonos": [
+    "-30.75,-66.05 -31.01,-66.15 -31.47,-66.62 -31.65,-66.08 -31.76,-64.56 -30.75,-64.60 -30.81,-64.79 -30.77,-64.85 -30.75,-66.05"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.55.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-07T23:55:00-03:00",
+   "vence": "2026-12-08T00:55:00-03:00",
+   "areas": "CORDOBA: ISCHILIN - PUNILLA - TOTORAL - TULUMBA.",
+   "poligonos": [
+    "-30.33,-64.58 -30.77,-64.51 -30.80,-64.59 -30.92,-64.51 -30.74,-64.10 -30.24,-64.37 -30.33,-64.58"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.22.51.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-07T22:51:00-03:00",
+   "vence": "2026-12-08T00:51:00-03:00",
+   "areas": "MENDOZA: GUAYMALLEN - JUNIN - LA PAZ - LAS HERAS - LAVALLE - MAIPU - RIVADAVIA - SAN CARLOS - SAN MARTIN - SANTA ROSA.",
+   "poligonos": [
+    "-32.51,-68.86 -32.92,-68.60 -33.81,-68.37 -33.82,-67.57 -33.67,-67.11 -33.43,-67.29 -33.18,-67.31 -32.75,-67.34 -32.50,-67.47 -32.24,-68.20 -32.51,-68.86"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.22.45.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-07T22:45:00-03:00",
+   "vence": "2026-12-08T00:45:00-03:00",
+   "areas": "SAN LUIS: GDOR DUPUY. LA PAMPA: CHALILEO - CONHELO - LOVENTUE - PARERA - REALICO - SANTA ROSA - TOAY - TRENEL.",
+   "poligonos": [
+    "-35.13,-66.24 -35.08,-65.08 -35.13,-64.11 -35.83,-64.17 -36.37,-64.35 -36.42,-64.69 -36.11,-66.45 -35.13,-66.24"
+   ]
   },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.07.22.37.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "emitido": "2026-12-07T22:37:00-03:00",
    "vence": "2026-12-08T00:37:00-03:00",
-   "zonas": "ISCHILIN, RIO SECO, TOTORAL, TULUMBA",
-   "aqui": false,
-   "enlace": "https://www.smn.gob.ar/alertas"
+   "areas": "CORDOBA: ISCHILIN - RIO SECO - TOTORAL - TULUMBA.",
+   "poligonos": [
+    "-30.22,-64.34 -30.62,-64.14 -30.19,-63.07 -29.94,-63.46 -30.22,-64.34"
+   ]
   },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.26.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "emitido": "2026-12-07T23:26:00-03:00",
    "vence": "2026-12-08T00:26:00-03:00",
-   "zonas": "CRUZ DEL EJE, ISCHILIN, MINAS, PUNILLA",
-   "aqui": false,
-   "enlace": "https://www.smn.gob.ar/alertas"
+   "areas": "LA RIOJA: GRAL BELGRANO. CORDOBA: CRUZ DEL EJE - ISCHILIN - MINAS - PUNILLA.",
+   "poligonos": [
+    "-30.44,-66.08 -30.73,-65.90 -30.76,-64.57 -30.34,-64.59 -30.44,-66.08"
+   ]
   }
  ],
  "smnOk": true,
- "propias": [
-  {
-   "id": "tormenta-2026-12-07",
-   "tipo": "tormenta",
-   "nivel": 2,
-   "titulo": "Tormentas fuertes, posible granizo",
-   "detalle": "Tormentas con ambiente favorable al granizo hoy entre las 21 y las 22 h.",
-   "desde": "2026-12-07T21:00",
-   "hasta": "2026-12-07T21:00"
-  },
-  {
-   "id": "viento-2026-12-07",
-   "tipo": "viento",
-   "nivel": 1,
-   "titulo": "Viento fuerte",
-   "detalle": "Ráfagas de hasta 67 km/h hoy entre las 21 y las 22 h.",
-   "desde": "2026-12-07T21:00",
-   "hasta": "2026-12-07T21:00"
-  }
- ],
+ "enLugares": {
+  "Río Ceballos": [],
+  "Córdoba": []
+ },
  "notificaciones": {
   "dispositivos": 1,
-  "clave": true,
+  "clave": false,
   "registrados": [
    "xPVjqsLcrUF3bVJquZ-bOYdx"
   ]
@@ -74,7 +152,16 @@
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
-  "envios": 2,
+  "avisosPropios": {
+   "Río Ceballos": [
+    "tormenta-2026-12-07"
+   ],
+   "Córdoba": [
+    "tormenta-2026-12-07",
+    "viento-2026-12-07"
+   ]
+  },
+  "envios": 0,
   "erroresEnvio": []
  }
 }

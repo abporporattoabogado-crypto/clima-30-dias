@@ -236,7 +236,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   <div class="cab-fila">
     <div>
       <div class="marca">Clima 30 días</div>
-      <h1 id="lugar">Córdoba</h1>
+      <h1 id="lugar">Río Ceballos</h1>
       <div class="lugar-sub" id="lugar-sub">Córdoba, Argentina</div>
     </div>
     <div class="cab-bot">
@@ -374,7 +374,8 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   <p><b>Datos.</b> Gráficos a 30 días: <a href="https://open-meteo.com/en/docs/ensemble-api" target="_blank" rel="noopener">API de ensambles de Open-Meteo</a>, modelo GFS Ensemble de NOAA (<span id="p-n">varias corridas</span> del mismo modelo; grilla de unos 25 km hasta el día 10 y de unos 50 km después). Clima actual, 72 horas, actividades y UV: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener">API de pronóstico de Open-Meteo</a>, que usa modelos de mayor resolución. Por ser fuentes distintas, los primeros días pueden diferir un poco entre la tira horaria y los gráficos.</p>
   <p><b>Gráficos a 30 días.</b> Las líneas muestran el valor central de las corridas y las franjas, el rango entre los percentiles 10 y 90. La probabilidad de lluvia es el porcentaje de corridas con 1 mm o más. Desde el día 16 los valores son una tendencia y no un pronóstico día por día.</p>
   <p><b>Granizo.</b> El modelo no pronostica granizo en forma directa para esta región. El índice es una estimación propia: porcentaje de corridas con inestabilidad alta (CAPE máximo de 1500 J/kg o más) y lluvia de 2 mm o más en el día. No reemplaza las <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">alertas del Servicio Meteorológico Nacional</a>.</p>
-  <p><b>Alertas.</b> Las alertas y avisos a corto plazo son los que publica el <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Servicio Meteorológico Nacional</a> (licencia CC BY 4.0); la app los consulta cada 15 minutos para la provincia de la ubicación configurada y marca los que alcanzan su zona. Los «avisos propios» no son oficiales: se calculan sobre el pronóstico por hora (tormenta eléctrica, lluvia de 15 mm/h o más, viento de 50 km/h o ráfagas de 60 km/h o más, índice de calor de 41 °C o más, UV de 11 o más).</p>
+  <p><b>Alertas.</b> Las alertas y avisos a corto plazo son los que publica el <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Servicio Meteorológico Nacional</a> (licencia CC BY 4.0). Una tarea automática los consulta cada 15 minutos para todo el país y la app marca los que alcanzan la ubicación que se está mirando, según la zona que delimita el propio SMN. Los «avisos propios» no son oficiales: se calculan sobre el pronóstico por hora (tormenta eléctrica, lluvia de 15 mm/h o más, viento de 50 km/h o ráfagas de 60 km/h o más, índice de calor de 41 °C o más, UV de 11 o más). Las notificaciones con la app cerrada cubren solo los lugares fijos configurados.</p>
+  <p><b>Ubicación.</b> La ubicación del dispositivo se usa solo en el propio dispositivo, para pedir el pronóstico a Open-Meteo y el nombre de la localidad a <a href="https://www.bigdatacloud.com/docs/api/free-reverse-geocode-to-city-api" target="_blank" rel="noopener">BigDataCloud</a>. No se guarda ni se publica en ningún otro lado.</p>
   <p><b>Aire libre.</b> No existe una norma oficial que califique el clima por deporte. Cada factor se mide con una escala reconocida: viento con la <a href="https://www.meteoswiss.admin.ch/dam/jcr:c1064242-4a6e-4df2-8d21-96e68d1def7a/Beaufort_Tabelle_en.pdf" target="_blank" rel="noopener">escala de Beaufort</a> (OMM), calor con el <a href="https://www.weather.gov/safety/heat-index" target="_blank" rel="noopener">índice de calor del NWS</a> (calculado a la sombra; al sol es mayor), lluvia con las <a href="https://www.divulgameteo.es/uploads/L%C3%A9xico-glosario-AEMET.pdf" target="_blank" rel="noopener">categorías de AEMET</a> y tormentas con la <a href="https://www.weather.gov/safety/lightning-sports" target="_blank" rel="noopener">pauta de esperar 30 minutos tras el último trueno</a>. Cuánto tolera cada deporte es un criterio propio de esta app; se detalla en «Ver criterios». Golf, caminar y bicicleta se evalúan solo con luz de día; fútbol y pádel, de 7 a 23 h.</p>
   <p><b>UV.</b> Categorías del <a href="https://www.comunidad.madrid/sites/default/files/doc/sanidad/epid/iuv_solar_mundial_oms.pdf" target="_blank" rel="noopener">Índice UV solar mundial de la OMS</a>: bajo (0 a 2), moderado (3 a 5), alto (6 y 7), muy alto (8 a 10) y extremo (11 o más). Se sugiere protección solar desde el valor 3. El pronóstico de UV llega a 16 días.</p>
 </footer>
@@ -387,7 +388,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 (function(){
 'use strict';
 const $=s=>document.querySelector(s), NS='http://www.w3.org/2000/svg', LS='clima30.v2';
-const DEF={name:'Córdoba',sub:'Córdoba, Argentina',lat:-31.4065,lon:-64.1885};
+const DEF={name:'Río Ceballos',sub:'Córdoba, Argentina',lat:-31.1697,lon:-64.3175}, CBA={name:'Córdoba',sub:'Córdoba, Argentina',lat:-31.4065,lon:-64.1885};
 const ENS='https://ensemble-api.open-meteo.com/v1/ensemble', FOR='https://api.open-meteo.com/v1/forecast', GEO='https://geocoding-api.open-meteo.com/v1/search';
 const CORE=['temperature_2m_max','temperature_2m_min','precipitation_sum','wind_speed_10m_max','wind_direction_10m_dominant'];
 const EXTRA=['wind_gusts_10m_max','cape_max','cloud_cover_mean'];
@@ -499,15 +500,34 @@ function guardar(){const dato=JSON.stringify({ens:st.raw.ens,fo:st.raw.fo,stamp:
   try{localStorage.setItem('clima30.ult',JSON.stringify(st.place))}catch(e){}}
 function leer(){try{const j=JSON.parse(localStorage.getItem(clave(st.place)));return j&&(j.ens||j.fo)?j:null}catch(e){return null}}
 function favLeer(){try{const j=JSON.parse(localStorage.getItem('clima30.fav'));if(j&&Array.isArray(j.lista)){FV.lista=j.lista.filter(p=>p&&p.lat!=null&&p.lon!=null&&p.name);FV.principal=j.principal||null;return}}catch(e){}
-  FV.lista=[DEF];FV.principal=clave(DEF)}
+  FV.lista=[DEF,CBA];FV.principal=clave(DEF)}
 function favGuardar(){try{localStorage.setItem('clima30.fav',JSON.stringify(FV))}catch(e){}limpiar()}
+const PIN='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8a3.6 3.6 0 0 0-3.6 3.6C2.4 7 6 11.2 6 11.2S9.6 7 9.6 4.4A3.6 3.6 0 0 0 6 .8zm0 5a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8z"/></svg>';
+const NOMBRES='https://api.bigdatacloud.net/data/reverse-geocode-client';
+let ubic=null;
+/* La ubicación se usa solo en este dispositivo: para pedir el pronóstico y el nombre del lugar. No se guarda en ningún servidor propio. */
+function ubicar(manual){
+  const aviso=t=>{if(manual)$('#resu').textContent=t};
+  if(!navigator.geolocation){aviso('Este navegador no informa la ubicación.');return}
+  aviso('Buscando su ubicación…');
+  navigator.geolocation.getCurrentPosition(pos=>{
+    const lat=+pos.coords.latitude.toFixed(3),lon=+pos.coords.longitude.toFixed(3);
+    const listo=p=>{ubic=p;aviso('');if(igual(p,st.place))favPintar();else ir(p)};
+    const fav=FV.lista.find(p=>Math.abs(p.lat-lat)<.04&&Math.abs(p.lon-lon)<.045);
+    if(fav){listo(fav);return}
+    fetch(NOMBRES+'?latitude='+lat+'&longitude='+lon+'&localityLanguage=es').then(r=>r.json())
+      .then(j=>({name:j.locality||j.city||'Ubicación actual',sub:[j.principalSubdivision,j.countryName].filter(Boolean).join(', ')}))
+      .catch(()=>({name:'Ubicación actual',sub:lat.toFixed(2)+', '+lon.toFixed(2)}))
+      .then(n=>listo({name:n.name,sub:n.sub,lat:lat,lon:lon}))
+  },()=>aviso('No se pudo obtener la ubicación. Revise el permiso de ubicación del navegador o busque la ciudad por nombre.'),{timeout:10000,maximumAge:5*60*1000})}
 const CASA='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.2L.8 5.6h1.5v5h2.7V7.4h2v3.2h2.7v-5h1.5z"/></svg>';
 function favPintar(){
   const box=$('#favs');box.textContent='';
+  if(navigator.geolocation){const u=E('button','chip','',box);u.type='button';u.setAttribute('aria-pressed',ubic&&igual(ubic,st.place)?'true':'false');const g=E('span','','',u);g.innerHTML=PIN;u.appendChild(document.createTextNode('Ubicación actual'));u.title='Usar la ubicación de este dispositivo';u.addEventListener('click',()=>ubicar(true))}
   FV.lista.forEach(p=>{const b=E('button','chip','',box);b.type='button';b.setAttribute('aria-pressed',igual(p,st.place)?'true':'false');
     if(clave(p)===FV.principal){const c=E('span','','',b);c.innerHTML=CASA;c.title='Ciudad principal'}
     b.appendChild(document.createTextNode(p.name));b.addEventListener('click',()=>{if(!igual(p,st.place))ir(p)})});
-  mostrar('#favs',FV.lista.length>0);
+  mostrar('#favs',box.children.length>0);
   const es=FV.lista.some(p=>igual(p,st.place)),bf=$('#b-fav'),t=es?'Quitar de favoritas':'Agregar a favoritas';
   bf.setAttribute('aria-pressed',es?'true':'false');bf.title=t;bf.setAttribute('aria-label',t);
   const adm=$('#favadm');adm.textContent='';if(!FV.lista.length)return;
@@ -641,41 +661,46 @@ function hoy(){
 
 /* ----- alertas y notificaciones (solo en la versión publicada) ----- */
 const AL={cfg:null,datos:null,sub:null};
-const cerca=()=>AL.cfg&&Math.abs(st.place.lat-AL.cfg.lat)<.35&&Math.abs(st.place.lon-AL.cfg.lon)<.35;
 const hm=iso=>{try{return new Date(iso).toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})}catch(e){return''}};
 const oracion=t=>{t=(t||'').toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1)};
+const puntos=pol=>pol.split(/\s+/).map(x=>x.split(',').map(Number)).filter(q=>q.length===2&&isFinite(q[0])&&isFinite(q[1]));
+function dentroPol(lat,lon,pol){const p=puntos(pol);let d=false;
+  for(let i=0,j=p.length-1;i<p.length;j=i++){const yi=p[i][0],xi=p[i][1],yj=p[j][0],xj=p[j][1];if((yi>lat)!==(yj>lat)&&lon<(xj-xi)*(lat-yi)/(yj-yi)+xi)d=!d}return d}
+function distPol(lat,lon,pol){let m=Infinity;puntos(pol).forEach(q=>{const dy=(q[0]-lat)*111,dx=(q[1]-lon)*111*Math.cos(lat*Math.PI/180);m=Math.min(m,Math.sqrt(dx*dx+dy*dy))});return m}
 function alertas(){
   const box=$('#al-lista');box.textContent='';
   const propias=window.Reglas&&st.h.length?Reglas.alertasPropias(st.h):[];
-  const of=AL.datos&&cerca()?(AL.datos.oficiales||[]).filter(a=>!a.vence||new Date(a.vence)>new Date()):[];
+  const P=st.place,vig=AL.datos?(AL.datos.oficiales||[]).filter(a=>!a.vence||new Date(a.vence)>new Date()):[];
+  const aqui=[],cerca=[],sinZona=[];
+  vig.forEach(a=>{const pol=a.poligonos||[];if(!pol.length){sinZona.push(a);return}
+    if(pol.some(q=>dentroPol(P.lat,P.lon,q))){aqui.push(a);return}
+    const d=Math.min.apply(null,pol.map(q=>distPol(P.lat,P.lon,q)));if(d<=100)cerca.push(Object.assign({km:d},a))});
   mostrar('#sec-alertas',!!AL.cfg||propias.length>0);
-  let dest=box;const item=(cls,eti,tit,txt)=>{const d=E('div','alerta '+cls,'',dest);E('small','',eti,d);E('b','',tit,d);if(txt)E('p','',txt,d);return d};
-  const otras=of.filter(a=>!a.aqui).length;let grupo=null;
-  of.sort((a,b)=>(b.aqui-a.aqui)||(b.nivel-a.nivel)).forEach(a=>{
-    if(!a.aqui&&!grupo){grupo=E('details','otras','',box);E('summary','',otras+(otras===1?' aviso del SMN en otras zonas':' avisos del SMN en otras zonas')+' de la provincia',grupo)}
-    dest=a.aqui?box:grupo;
-    const d=item(['n1','n1','n2','n3'][a.nivel]||'n1',(a.tipo==='aviso'?'SMN · aviso a corto plazo':'SMN · alerta')+(a.aqui?' · en su zona':' · otras zonas de la provincia'),oracion(a.titular),
-      (a.zonas?'Departamentos: '+a.zonas.toLowerCase().replace(/(^|[\s,])\S/g,m=>m.toUpperCase())+'. ':'')+(a.vence?'Vence a las '+hm(a.vence)+'.':''));
-    if(a.instruccion){const det=E('details','','',d);E('summary','','Recomendaciones del SMN',det);E('p','',a.instruccion,det)}});
-  dest=box;propias.forEach(a=>item(a.nivel>=2?'n2':'n1','Aviso propio · no oficial',a.titulo,a.detalle));
-  if(AL.cfg&&cerca()&&AL.datos&&!of.some(a=>a.aqui))E('p','nota','Sin alertas del SMN para su zona en este momento.',box);
+  const tarjeta=(dest,a,donde)=>{const d=E('div','alerta '+(['n1','n1','n2','n3'][a.nivel]||'n1'),'',dest);
+    E('small','',(a.tipo==='aviso'?'SMN · aviso a corto plazo':'SMN · alerta')+donde,d);E('b','',oracion(a.titular),d);
+    E('p','',(a.areas?oracion(a.areas).replace(/(^|[\s:.\-])\S/g,m=>m.toUpperCase())+' ':'')+(a.vence?'Vence a las '+hm(a.vence)+'.':''),d);
+    if(a.instruccion){const det=E('details','','',d);E('summary','','Recomendaciones del SMN',det);E('p','',a.instruccion,det)}};
+  const grupo=(lista,titulo,donde)=>{if(!lista.length)return;const g=E('details','otras','',box);E('summary','',lista.length+' '+titulo(lista.length),g);lista.forEach(a=>tarjeta(g,a,donde(a)))};
+  aqui.sort((a,b)=>b.nivel-a.nivel).forEach(a=>tarjeta(box,a,' · en esta ubicación'));
+  if(AL.datos&&!aqui.length)E('p','nota','Sin alertas del SMN para esta ubicación en este momento.',box);
+  grupo(cerca.sort((a,b)=>a.km-b.km),n=>(n===1?'aviso del SMN':'avisos del SMN')+' a menos de 100 km',a=>' · a '+Math.max(1,Math.round(a.km))+' km');
+  grupo(sinZona,n=>(n===1?'alerta del SMN':'alertas del SMN')+' sin zona delimitada',()=>'');
+  propias.forEach(a=>{const d=E('div','alerta '+(a.nivel>=2?'n2':'n1'),'',box);E('small','','Aviso propio · no oficial',d);E('b','',a.titulo,d);E('p','',a.detalle,d)});
   if(!propias.length)E('p','nota','Sin avisos propios para las próximas 24 horas.',box);
   const e=$('#al-estado');
-  if(!AL.cfg)e.textContent='';
-  else if(!cerca())e.textContent='Alertas del SMN: solo para '+AL.cfg.lugar;
-  else if(!AL.datos)e.textContent='SMN: consultando…';
-  else e.textContent=(AL.datos.smnOk?'SMN consultado ':'SMN sin respuesta; último dato ')+hora(new Date(AL.datos.actualizado).getTime())}
+  e.textContent=!AL.cfg?'':!AL.datos?'SMN: consultando…':(AL.datos.smnOk?'SMN consultado ':'SMN sin respuesta; último dato ')+hora(new Date(AL.datos.actualizado).getTime())}
 function traerAlertas(){if(!AL.cfg)return;const u=AL.cfg.alertasUrl||'alertas.json',q=(u.indexOf('?')<0?'?':'&')+'t='+Math.floor(Date.now()/120000);
   fetch(u+q,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('alertas.json',{cache:'no-store'}).then(r=>r.json()))
     .then(j=>{AL.datos=j;if(hay())alertas();notifEstado()}).catch(()=>{})}
 const b64=s=>{const p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0))};
 function notifEstado(){
-  if(!AL.cfg)return;const txt=$('#notif-txt'),btn=$('#b-notif'),sil=' Silencio de '+AL.cfg.silencio.desde+' a '+AL.cfg.silencio.hasta+' h, salvo alertas naranjas o rojas del SMN en su zona.';
-  if(!AL.sub){btn.textContent='Activar notificaciones';txt.textContent='Reciba en este dispositivo las alertas del SMN para '+AL.cfg.lugar+' y los avisos propios, aun con la app cerrada.'+sil;return}
+  if(!AL.cfg)return;const txt=$('#notif-txt'),btn=$('#b-notif'),sil=' Silencio de '+AL.cfg.silencio.desde+' a '+AL.cfg.silencio.hasta+' h, salvo alertas naranjas o rojas del SMN.';
+  const lug=(AL.cfg.lugares||[]).map(l=>l.nombre).join(' y ');
+  if(!AL.sub){btn.textContent='Activar notificaciones';txt.textContent='Reciba en este dispositivo las alertas del SMN y los avisos propios de '+lug+', aun con la app cerrada.'+sil;return}
   $('#t-cod').value=JSON.stringify(AL.sub);
   const n=AL.datos&&AL.datos.notificaciones,alta=n&&(n.registrados||[]).indexOf(AL.sub.endpoint.slice(-24))>=0;
   btn.textContent='Ver código de este dispositivo';
-  txt.textContent=alta?'Notificaciones activas en este dispositivo.'+sil:'Permiso concedido. Falta un paso: copie el código y péguelo en el chat con Claude (una sola vez por dispositivo).';
+  txt.textContent=alta?'Notificaciones activas en este dispositivo para '+lug+'.'+sil:'Permiso concedido. Falta un paso: copie el código y péguelo en el chat con Claude (una sola vez por dispositivo).';
   if(!alta)$('#notif-cod').classList.remove('oculto')}
 function notifIni(){
   const txt=$('#notif-txt'),btn=$('#b-notif');$('#notif').classList.remove('oculto');
@@ -910,9 +935,7 @@ $('#f-busca').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').v
     j.results.forEach(r=>{const sub=[r.admin1,r.country].filter(Boolean).join(', '),b=E('button','','',box);b.type='button';
       b.appendChild(document.createTextNode(r.name));E('small','',sub,b);b.addEventListener('click',()=>ir({name:r.name,sub,lat:r.latitude,lon:r.longitude}))})
   }).catch(()=>{box.textContent='No se pudo consultar el buscador de ciudades. Revise la conexión.'})});
-$('#b-geo').addEventListener('click',()=>{const box=$('#resu');if(!navigator.geolocation){box.textContent='Este navegador no informa la ubicación.';return}
-  box.textContent='Pidiendo la ubicación…';navigator.geolocation.getCurrentPosition(p=>ir({name:'Mi ubicación',sub:p.coords.latitude.toFixed(2)+', '+p.coords.longitude.toFixed(2),lat:+p.coords.latitude.toFixed(4),lon:+p.coords.longitude.toFixed(4)}),
-    ()=>{box.textContent='No se pudo obtener la ubicación. Busque la ciudad por nombre.'},{timeout:10000})});
+$('#b-geo').addEventListener('click',()=>ubicar(true));
 let tr,ancho=window.innerWidth;window.addEventListener('resize',()=>{clearTimeout(tr);tr=setTimeout(()=>{cielo.medir();if(window.innerWidth===ancho)return;ancho=window.innerWidth;if(st.days.length)graficos();uv()},160)});
 
 /* cada minuto: si pasó una hora desde la última actualización, vuelve a consultar; si cambió la hora del reloj, corre la tira de 72 horas */
@@ -924,11 +947,12 @@ if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWor
 if(location.protocol!=='file:')fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{if(!c)return;AL.cfg=c;traerAlertas();setInterval(traerAlertas,5*60*1000);notifIni();if(hay())alertas()}).catch(()=>{});
 
 favLeer();
+try{if(!localStorage.getItem('clima30.mig2')){if(!FV.lista.some(p=>igual(p,DEF)))FV.lista.unshift(DEF);FV.principal=clave(DEF);localStorage.setItem('clima30.mig2','1');localStorage.setItem('clima30.fav',JSON.stringify(FV))}}catch(e){}
 try{const v=JSON.parse(localStorage.getItem(LS));if(v&&v.place){localStorage.setItem('clima30.ult',JSON.stringify(v.place));localStorage.removeItem(LS)}}catch(e){}
 let ini=FV.lista.find(p=>clave(p)===FV.principal)||null;
 if(!ini){try{ini=JSON.parse(localStorage.getItem('clima30.ult'))}catch(e){}}
 if(ini&&ini.lat!=null&&ini.lon!=null)st.place=ini;
-favPintar();cargar(false);
+favPintar();cargar(false);ubicar(false);
 })();
 </script>
 </body>

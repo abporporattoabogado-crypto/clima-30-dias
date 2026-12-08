@@ -38,11 +38,11 @@ function nivelDe(titular, severidad) {
   return severidad === 'Extreme' ? 3 : severidad === 'Severe' ? 2 : 1;
 }
 
-/* Lee un canal RSS del SMN y devuelve los avisos vigentes que tocan la provincia configurada. */
+/* Lee un canal RSS del SMN y devuelve todos los avisos vigentes del país, con sus zonas y polígonos. */
 async function canal(url, tipo) {
   const rss = await traer(url);
-  const enlaces = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => etiqueta(m[1], 'link')).filter(u => /^https:\/\/ssl\.smn\.gob\.ar\//.test(u)).slice(0, 40);
-  const out = [], prov = norm(cfg.provincia), depto = norm(cfg.departamento);
+  const enlaces = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => etiqueta(m[1], 'link')).filter(u => /^https:\/\/ssl\.smn\.gob\.ar\//.test(u)).slice(0, 60);
+  const out = [];
   for (const u of enlaces) {
     let xml; try { xml = await traer(u, 15000); } catch (e) { continue; }
     const id = etiqueta(xml, 'identifier') || u, emitido = etiqueta(xml, 'sent');
@@ -50,20 +50,22 @@ async function canal(url, tipo) {
     bloques.forEach((b, i) => {
       const vence = etiqueta(b, 'expires');
       if (vence && new Date(vence) < new Date()) return;
-      const areas = todas(b, 'areaDesc').join(' '), seccion = norm(areas).split(/\.\s*/).find(s => s.trim().startsWith(prov + ':'));
-      const enPoligono = todas(b, 'polygon').some(p => dentro(cfg.lat, cfg.lon, p));
-      if (!seccion && !enPoligono) return;
-      const deptos = seccion ? seccion.split(':')[1].split(' - ').map(s => s.trim()).filter(Boolean) : [];
       const titular = etiqueta(b, 'headline') || etiqueta(b, 'event');
-      out.push({ id: id + (bloques.length > 1 ? '#' + i : ''), tipo, nivel: nivelDe(titular, etiqueta(b, 'severity')), titular, descripcion: etiqueta(b, 'description'),
-        instruccion: etiqueta(b, 'instruction'), emitido, vence, zonas: deptos.join(', '), aqui: enPoligono || deptos.includes(depto), enlace: 'https://www.smn.gob.ar/alertas' });
+      out.push({ id: id + (bloques.length > 1 ? '#' + i : ''), tipo, nivel: nivelDe(titular, etiqueta(b, 'severity')), titular, instruccion: etiqueta(b, 'instruction'),
+        emitido, vence, areas: todas(b, 'areaDesc').join(' ').trim(), poligonos: todas(b, 'polygon') });
     });
   }
   return out;
 }
+/* ¿El aviso alcanza al lugar? Por polígono; si el aviso no trae polígono, por provincia y departamento. */
+function alcanza(a, l) {
+  if (a.poligonos && a.poligonos.length) return a.poligonos.some(p => dentro(l.lat, l.lon, p));
+  const sec = norm(a.areas).split(/\.\s*/).find(s => s.trim().startsWith(norm(l.provincia) + ':'));
+  return !!sec && sec.split(':')[1].split(' - ').map(s => s.trim()).includes(norm(l.departamento));
+}
 
-async function pronostico() {
-  const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + cfg.lat + '&longitude=' + cfg.lon + '&timezone=auto&wind_speed_unit=kmh&forecast_days=3' +
+async function pronostico(l) {
+  const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + l.lat + '&longitude=' + l.lon + '&timezone=auto&wind_speed_unit=kmh&forecast_days=3' +
     '&hourly=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,uv_index,cape';
   const j = JSON.parse(await traer(u)), H = j.hourly, ahora = new Date(Date.now() + (j.utc_offset_seconds || 0) * 1000).toISOString().slice(0, 13);
   const g = (k, i) => H[k] ? H[k][i] : null;
@@ -105,8 +107,11 @@ async function enviar(mensajes) {
   return res;
 }
 
+const lista = xs => xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' y ' + xs[xs.length - 1];
+
 (async () => {
-  let oficiales = previo.oficiales || [], propias = [], smnOk = true;
+  const lugares = cfg.lugares || [];
+  let oficiales = previo.oficiales || [], smnOk = true;
   try {
     const partes = await Promise.allSettled([canal('https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/rss_acpCAP.xml', 'aviso'), canal('https://ssl.smn.gob.ar/CAP/AR.php?formato=xml', 'alerta')]);
     diag.smnAvisos = partes[0].status === 'fulfilled' ? 'ok' : 'error: ' + partes[0].reason.message;
@@ -115,30 +120,36 @@ async function enviar(mensajes) {
     else oficiales = partes.flatMap(p => p.status === 'fulfilled' ? p.value : []);
   } catch (e) { smnOk = false; diag.smn = 'error: ' + e.message; }
   oficiales = oficiales.filter(a => !a.vence || new Date(a.vence) > new Date());
-  try { propias = await pronostico(); diag.pronostico = 'ok'; } catch (e) { diag.pronostico = 'error: ' + e.message; }
 
-  /* qué notificar: avisos oficiales que tocan la ubicación y avisos propios, una sola vez cada uno */
-  const silencio = enSilencio(), mensajes = [];
-  const grave = (cfg.silencio && cfg.silencio.exceptoOficialesDesdeNivel) || 99; /* en silencio solo suenan las oficiales de este nivel o más (2 = naranja, 3 = roja) */
-  {
-    oficiales.filter(a => a.aqui && !estado.notificados[a.id] && (!silencio || a.nivel >= grave)).forEach(a => {
-      mensajes.push({ title: 'SMN: ' + a.titular.charAt(0) + a.titular.slice(1).toLowerCase(), body: (a.zonas ? 'Zonas: ' + a.zonas.toLowerCase() + '. ' : '') + (a.vence ? 'Vence a las ' + hhmm(a.vence) + '.' : ''), tag: a.id });
-      estado.notificados[a.id] = new Date().toISOString();
+  /* avisos propios por lugar fijo (solo para notificar; la app calcula los suyos para el lugar que se mira) */
+  const propias = {}; diag.pronostico = 'ok';
+  for (const l of lugares) { try { propias[l.nombre] = await pronostico(l); } catch (e) { propias[l.nombre] = []; diag.pronostico = 'error: ' + e.message; } }
+
+  /* qué notificar: una sola vez por aviso y por lugar; si un aviso toca varios lugares, va en una sola notificación */
+  const silencio = enSilencio(), grave = (cfg.silencio && cfg.silencio.exceptoOficialesDesdeNivel) || 99, grupos = new Map(), marcar = [];
+  const sumar = (clave, lugar, armar) => { if (!grupos.has(clave)) grupos.set(clave, { lugares: [], armar }); grupos.get(clave).lugares.push(lugar); };
+  for (const l of lugares) {
+    oficiales.filter(a => alcanza(a, l) && !estado.notificados[a.id + '@' + l.nombre] && (!silencio || a.nivel >= grave)).forEach(a => {
+      marcar.push(a.id + '@' + l.nombre);
+      sumar(a.id, l.nombre, ls => ({ title: 'SMN · ' + lista(ls) + ': ' + a.titular.toLowerCase(), body: a.vence ? 'Vence a las ' + hhmm(a.vence) + '.' : '', tag: a.id }));
     });
-    if (!silencio) propias.filter(a => !(cfg.sinNotificar || []).includes(a.tipo) && !estado.notificados[a.id]).forEach(a => {
-      mensajes.push({ title: 'Aviso propio: ' + a.titulo, body: a.detalle, tag: a.id });
-      estado.notificados[a.id] = new Date().toISOString();
+    if (!silencio) (propias[l.nombre] || []).filter(a => !(cfg.sinNotificar || []).includes(a.tipo) && !estado.notificados[a.id + '@' + l.nombre]).forEach(a => {
+      marcar.push(a.id + '@' + l.nombre);
+      sumar(a.id, l.nombre, ls => ({ title: 'Aviso propio · ' + lista(ls) + ': ' + a.titulo.toLowerCase(), body: a.detalle, tag: a.id }));
     });
   }
+  const mensajes = [...grupos.values()].map(g => g.armar(g.lugares));
   const push = await enviar(mensajes);
-  if (push.dispositivos && !push.clave) mensajes.forEach(m => delete estado.notificados[m.tag]); /* sin clave no se envió nada: se reintenta */
+  if (!(push.dispositivos && !push.clave)) marcar.forEach(k => { estado.notificados[k] = new Date().toISOString(); }); /* sin clave no se envió nada: se reintenta */
   const limite = Date.now() - 4 * 86400000;
   for (const k in estado.notificados) if (new Date(estado.notificados[k]).getTime() < limite) delete estado.notificados[k];
 
-  const nuevo = { lugar: cfg.lugar, oficiales, smnOk, propias, notificaciones: { dispositivos: push.dispositivos, clave: push.clave, registrados: estado.dispositivos }, diagnostico: Object.assign(diag, { envios: push.enviadas, erroresEnvio: push.errores }) };
-  const firma = o => JSON.stringify({ o: o.oficiales, s: o.smnOk, p: o.propias, n: o.notificaciones, d: o.diagnostico });
+  const enLugares = {}; lugares.forEach(l => { enLugares[l.nombre] = oficiales.filter(a => alcanza(a, l)).map(a => a.id); });
+  const nuevo = { lugares: lugares.map(l => l.nombre), oficiales, smnOk, enLugares, notificaciones: { dispositivos: push.dispositivos, clave: push.clave, registrados: estado.dispositivos },
+    diagnostico: Object.assign(diag, { avisosPropios: Object.fromEntries(Object.entries(propias).map(([k, v]) => [k, v.map(a => a.id)])), envios: push.enviadas, erroresEnvio: push.errores }) };
+  const firma = o => JSON.stringify({ o: o.oficiales, s: o.smnOk, n: o.notificaciones, d: o.diagnostico });
   const viejo = previo.actualizado ? Date.now() - new Date(previo.actualizado).getTime() > 55 * 60000 : true;
   if (viejo || firma(nuevo) !== firma(previo)) guardar('alertas.json', Object.assign({ actualizado: new Date().toISOString() }, nuevo));
   guardar('estado.json', estado);
-  console.log(JSON.stringify({ oficiales: oficiales.length, propias: propias.length, silencio, push, diag }));
+  console.log(JSON.stringify({ oficiales: oficiales.length, enLugares, silencio, mensajes: mensajes.map(m => m.title), push, diag }));
 })().catch(e => { console.error(e); process.exit(1); });

@@ -1,20 +1,31 @@
 {
- "lugar": "Córdoba",
- "provincia": "CORDOBA",
- "departamento": "CAPITAL",
- "lat": -31.4065,
- "lon": -64.1885,
+ "lugares": [
+  {
+   "nombre": "Río Ceballos",
+   "lat": -31.1697,
+   "lon": -64.3175,
+   "provincia": "CORDOBA",
+   "departamento": "COLON"
+  },
+  {
+   "nombre": "Córdoba",
+   "lat": -31.4065,
+   "lon": -64.1885,
+   "provincia": "CORDOBA",
+   "departamento": "CAPITAL"
+  }
+ ],
  "zona": "America/Argentina/Cordoba",
  "silencio": {
   "desde": "23:45",
   "hasta": "07:00",
   "exceptoOficialesDesdeNivel": 2
  },
- "vapidPublica": "BJKtmKCXnC-_ulgvo8gPzB-gmfEQqO_zqjuudXOaHEX3VyBpdsuPbezki789FDMG7IGcwxL9t9chWl5Pr3zZbnA",
- "contacto": "https://abporporattoabogado-crypto.github.io/clima-30-dias/",
- "alertasUrl": "https://raw.githubusercontent.com/abporporattoabogado-crypto/clima-30-dias/main/alertas.json",
  "sinNotificar": [
   "uv"
  ],
- "version": 2
+ "vapidPublica": "BJKtmKCXnC-_ulgvo8gPzB-gmfEQqO_zqjuudXOaHEX3VyBpdsuPbezki789FDMG7IGcwxL9t9chWl5Pr3zZbnA",
+ "contacto": "https://abporporattoabogado-crypto.github.io/clima-30-dias/",
+ "alertasUrl": "https://raw.githubusercontent.com/abporporattoabogado-crypto/clima-30-dias/main/alertas.json",
+ "version": 3
 }
