@@ -1,10 +1,36 @@
 {
- "actualizado": "2026-12-08T11:30:42.643Z",
+ "actualizado": "2026-12-08T12:36:02.296Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.12.26.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T12:26:00.000Z",
+   "vence": "2026-12-08T13:26:00.000Z",
+   "areas": "CHACO: ALMIRANTE BROWN - GRAL GUEMES.",
+   "poligonos": [
+    "-26.18,-61.49 -25.70,-61.51 -25.39,-61.24 -25.56,-60.80 -26.15,-60.91 -26.18,-61.49"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.12.06.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T12:06:00.000Z",
+   "vence": "2026-12-08T13:06:00.000Z",
+   "areas": "ENTRE RIOS: CONCEPCION DEL URURGUAY - GUALEGUAY - GUALEGUAYCHU - TALA.",
+   "poligonos": [
+    "-32.70,-59.38 -32.35,-59.32 -32.14,-59.04 -32.31,-58.66 -33.07,-58.63 -33.02,-59.30 -32.70,-59.38"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.08.11.02.00",
    "tipo": "aviso",
@@ -42,29 +68,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-08T11:00:00.000Z",
+   "hora": "2026-12-08T12:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 20.9,
+   "temp": 22,
    "sensacion": null,
-   "humedad": 62,
+   "humedad": 59,
    "viento": 14,
    "direccion": "Norte",
-   "presion": 954.2
+   "presion": 955.3
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-08T11:00:00.000Z",
+   "hora": "2026-12-08T12:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 21.6,
+   "temp": 23.2,
    "sensacion": null,
-   "humedad": 75,
-   "viento": 5,
+   "humedad": 59,
+   "viento": 9,
    "direccion": "Noreste",
-   "presion": 962.5
+   "presion": 963.2
   }
  ],
  "notificaciones": {
@@ -87,7 +113,7 @@
     "tormenta-2026-12-09"
    ]
   },
-  "envios": 2,
+  "envios": 0,
   "erroresEnvio": []
  }
 }
