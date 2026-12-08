@@ -5,7 +5,7 @@ const fs = require('fs'), path = require('path');
 const raiz = path.join(__dirname, '..');
 const leer = (f, def) => { try { return JSON.parse(fs.readFileSync(path.join(raiz, f), 'utf8')); } catch (e) { return def; } };
 const guardar = (f, o) => fs.writeFileSync(path.join(raiz, f), JSON.stringify(o, null, 1) + '\n');
-const { alertasPropias, calorNWS } = require('../reglas.js');
+const { alertasPropias, calorNWS, combinar, LISTA_MODELOS } = require('../reglas.js');
 
 const cfg = leer('config.json', {});
 const estado = leer('estado.json', { notificados: {}, dispositivos: [] });
@@ -82,13 +82,13 @@ function alcanza(a, l) {
 }
 
 async function pronostico(l) {
-  const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + l.lat + '&longitude=' + l.lon + '&timezone=auto&wind_speed_unit=kmh&forecast_days=3' +
+  const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + l.lat + '&longitude=' + l.lon + '&timezone=auto&wind_speed_unit=kmh&forecast_days=3&models=' + LISTA_MODELOS +
     '&hourly=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,uv_index,cape';
   const j = JSON.parse(await traer(u)), H = j.hourly, ahora = new Date(Date.now() + (j.utc_offset_seconds || 0) * 1000).toISOString().slice(0, 13);
-  const g = (k, i) => H[k] ? H[k][i] : null;
+  const g = (k, i, modo) => combinar(H, k, i, modo);
   const all = H.time.map((t, i) => ({ t, temp: g('temperature_2m', i), calor: calorNWS(g('temperature_2m', i), g('relative_humidity_2m', i)), mm: g('precipitation', i),
-    code: g('weather_code', i), wind: g('wind_speed_10m', i), gust: g('wind_gusts_10m', i), uv: g('uv_index', i), cape: g('cape', i) }));
-  return alertasPropias(all.filter(o => o.t.slice(0, 13) >= ahora));
+    code: g('weather_code', i, 'med'), wind: g('wind_speed_10m', i), gust: g('wind_gusts_10m', i), uv: g('uv_index', i), cape: g('cape', i) }));
+  return alertasPropias(all.filter(o => o.temp != null && o.t.slice(0, 13) >= ahora));
 }
 
 function horaLocal() { /* 'HH:MM' en la zona configurada */
@@ -165,7 +165,8 @@ const lista = xs => xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + '
   const nuevo = { lugares: lugares.map(l => l.nombre), oficiales, smnOk, enLugares, notificaciones: { dispositivos: push.dispositivos, clave: push.clave, registrados: estado.dispositivos },
     diagnostico: Object.assign(diag, { avisosPropios: Object.fromEntries(Object.entries(propias).map(([k, v]) => [k, v.map(a => a.id)])), envios: push.enviadas, erroresEnvio: push.errores }) };
   const firma = o => JSON.stringify({ o: o.oficiales, s: o.smnOk, n: o.notificaciones, d: o.diagnostico });
-  const viejo = previo.actualizado ? Date.now() - new Date(previo.actualizado).getTime() > 55 * 60000 : true;
+  const viejo = cfg.medirCorridas || (previo.actualizado ? Date.now() - new Date(previo.actualizado).getTime() > 55 * 60000 : true);
+  if (cfg.medirCorridas) { estado.corridas = (estado.corridas || []).concat([[new Date().toISOString(), process.env.EVENTO || '']]).slice(-600); } /* registro para medir la regularidad del reloj de GitHub */
   if (viejo || firma(nuevo) !== firma(previo)) guardar('alertas.json', Object.assign({ actualizado: new Date().toISOString() }, nuevo));
   guardar('estado.json', estado);
   console.log(JSON.stringify({ oficiales: oficiales.length, enLugares, silencio, mensajes: mensajes.map(m => m.title), push, diag }));

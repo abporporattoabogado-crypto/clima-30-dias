@@ -18,6 +18,23 @@
     return (hi - 32) * 5 / 9;
   }
 
+  /* Modelos que se combinan en el pronóstico por hora: europeo (ECMWF), alemán (ICON) y canadiense (GEM).
+     Se eligieron tras comparar 11 modelos contra lo observado en el aeropuerto de Córdoba (carpeta verificacion). */
+  var MODELOS = ['ecmwf_ifs', 'icon_seamless', 'gem_seamless'];
+  var LISTA_MODELOS = 'best_match,' + MODELOS.join(',');
+  /* Valor combinado de la variable k en la hora i. modo: (vacío) promedio, 'med' mediana, 'dir' promedio de direcciones.
+     Si ninguno de los tres modelos trae el dato (por ejemplo el UV), usa el modelo que elige Open-Meteo. */
+  function combinar(H, k, i, modo) {
+    var v = [], a, m, j, s;
+    for (m = 0; m < MODELOS.length; m++) { a = H[k + '_' + MODELOS[m]]; if (a && a[i] != null) v.push(a[i]); }
+    if (!v.length) { a = H[k + '_best_match'] || H[k]; if (a && a[i] != null) v.push(a[i]); }
+    if (!v.length) return null;
+    if (modo === 'med') { v.sort(function (x, y) { return x - y; }); return v[Math.floor(v.length / 2)]; }
+    if (modo === 'dir') { var sx = 0, sy = 0; for (j = 0; j < v.length; j++) { sx += Math.sin(v[j] * Math.PI / 180); sy += Math.cos(v[j] * Math.PI / 180); } return (Math.atan2(sx, sy) * 180 / Math.PI + 360) % 360; }
+    for (s = 0, j = 0; j < v.length; j++) s += v[j];
+    return s / v.length;
+  }
+
   var r0 = function (x) { return String(Math.round(x)); };
 
   /* horas: lista desde la hora actual, cada una {t:'AAAA-MM-DDTHH:MM', temp, calor, mm, code, wind, gust, uv, cape}.
@@ -59,6 +76,6 @@
     return out;
   }
 
-  var api = { alertasPropias: alertasPropias, calorNWS: calorNWS };
+  var api = { alertasPropias: alertasPropias, calorNWS: calorNWS, combinar: combinar, MODELOS: MODELOS, LISTA_MODELOS: LISTA_MODELOS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else raiz.Reglas = api;
 })(typeof self !== 'undefined' ? self : this);

@@ -372,7 +372,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 </section>
 
 <footer class="pie">
-  <p><b>Datos.</b> Gráficos a 30 días: <a href="https://open-meteo.com/en/docs/ensemble-api" target="_blank" rel="noopener">API de ensambles de Open-Meteo</a>, modelo GFS Ensemble de NOAA (<span id="p-n">varias corridas</span> del mismo modelo; grilla de unos 25 km hasta el día 10 y de unos 50 km después). Clima actual, 72 horas, actividades y UV: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener">API de pronóstico de Open-Meteo</a>, que usa modelos de mayor resolución. Por ser fuentes distintas, los primeros días pueden diferir un poco entre la tira horaria y los gráficos.</p>
+  <p><b>Datos.</b> Gráficos a 30 días: <a href="https://open-meteo.com/en/docs/ensemble-api" target="_blank" rel="noopener">API de ensambles de Open-Meteo</a>, modelo GFS Ensemble de NOAA (<span id="p-n">varias corridas</span> del mismo modelo; grilla de unos 25 km hasta el día 10 y de unos 50 km después). Clima actual, 72 horas y actividades: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener">API de pronóstico de Open-Meteo</a>, combinando tres modelos (europeo ECMWF, alemán ICON y canadiense GEM). Se eligieron tras comparar 11 modelos contra lo observado en el aeropuerto de Córdoba durante 120 días; el índice UV sale del modelo que selecciona Open-Meteo. Por ser fuentes distintas, los primeros días pueden diferir un poco entre la tira horaria y los gráficos.</p>
   <p><b>Gráficos a 30 días.</b> Las líneas muestran el valor central de las corridas y las franjas, el rango entre los percentiles 10 y 90. La probabilidad de lluvia es el porcentaje de corridas con 1 mm o más. Desde el día 16 los valores son una tendencia y no un pronóstico día por día.</p>
   <p><b>Granizo.</b> El modelo no pronostica granizo en forma directa para esta región. El índice es una estimación propia: porcentaje de corridas con inestabilidad alta (CAPE máximo de 1500 J/kg o más) y lluvia de 2 mm o más en el día. No reemplaza las <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">alertas del Servicio Meteorológico Nacional</a>.</p>
   <p><b>Alertas.</b> Las alertas y avisos a corto plazo son los que publica el <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Servicio Meteorológico Nacional</a> (licencia CC BY 4.0). Una tarea automática los consulta cada 15 minutos para todo el país y la app marca los que alcanzan la ubicación que se está mirando, según la zona que delimita el propio SMN. Los «avisos propios» no son oficiales: se calculan sobre el pronóstico por hora (tormenta eléctrica, lluvia de 15 mm/h o más, viento de 50 km/h o ráfagas de 60 km/h o más, índice de calor de 41 °C o más, UV de 11 o más). Las notificaciones con la app cerrada cubren solo los lugares fijos configurados.</p>
@@ -471,13 +471,14 @@ function procesar(ens){
 function procHoras(fo){
   const r={h:[],hoyH:[],uvd:[],cur:null};if(!fo)return r;
   const ahora=horaLocal(fo.utc_offset_seconds),hoy=ahora.slice(0,10),H=fo.hourly;
-  if(H&&H.time){const g=(k,i)=>H[k]?H[k][i]:null;
-    const all=H.time.map((t,i)=>({t,dia:t.slice(0,10),d:fecha(t.slice(0,10)),hh:+t.slice(11,13),temp:g('temperature_2m',i),feel:g('apparent_temperature',i),calor:calorNWS(g('temperature_2m',i),g('relative_humidity_2m',i)),pp:g('precipitation_probability',i),
-      mm:g('precipitation',i),code:g('weather_code',i),wind:g('wind_speed_10m',i),gust:g('wind_gusts_10m',i),dir:g('wind_direction_10m',i),uv:g('uv_index',i),day:g('is_day',i),cape:g('cape',i),cloud:g('cloud_cover',i)}))
+  const C=window.Reglas?Reglas.combinar:((O,k,i)=>O[k]?O[k][i]:null);
+  if(H&&H.time){const g=(k,i,modo)=>C(H,k,i,modo);
+    const all=H.time.map((t,i)=>({t,dia:t.slice(0,10),d:fecha(t.slice(0,10)),hh:+t.slice(11,13),temp:g('temperature_2m',i),feel:g('apparent_temperature',i),hum:g('relative_humidity_2m',i),calor:calorNWS(g('temperature_2m',i),g('relative_humidity_2m',i)),pp:g('precipitation_probability',i),
+      mm:g('precipitation',i),code:g('weather_code',i,'med'),wind:g('wind_speed_10m',i),gust:g('wind_gusts_10m',i),dir:g('wind_direction_10m',i,'dir'),uv:g('uv_index',i),day:g('is_day',i,'med'),cape:g('cape',i),cloud:g('cloud_cover',i)}))
       .filter(o=>o.temp!=null);
     let k=all.findIndex(o=>o.t.slice(0,13)>=ahora);if(k<0)k=0;
     r.h=all.slice(k,k+72);r.hoyH=all.filter(o=>o.dia===hoy)}
-  const D=fo.daily;if(D&&D.time&&D.uv_index_max)D.time.forEach((t,i)=>{if(t>=hoy&&D.uv_index_max[i]!=null)r.uvd.push({iso:t,d:fecha(t),uv:D.uv_index_max[i]})});
+  const D=fo.daily;if(D&&D.time)D.time.forEach((t,i)=>{const u=C(D,'uv_index_max',i);if(t>=hoy&&u!=null)r.uvd.push({iso:t,d:fecha(t),uv:u})});
   if(fo.current&&fo.current.time&&fo.current.time.slice(0,10)===hoy&&Math.abs(+fo.current.time.slice(11,13)-(+ahora.slice(11,13)))<=1)r.cur=fo.current;
   return r}
 
@@ -490,8 +491,11 @@ function pronostico(p){
   const c='?latitude='+p.lat+'&longitude='+p.lon+'&timezone=auto&wind_speed_unit=kmh&forecast_days=16',
     cur='temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day',
     hor='temperature_2m,apparent_temperature,relative_humidity_2m,precipitation_probability,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,wind_direction_10m,uv_index,is_day';
-  return pedir(FOR+c+'&current='+cur+',precipitation,cloud_cover&hourly='+hor+',cape,cloud_cover&daily=uv_index_max,sunrise,sunset')
-    .catch(e=>{if(e.status===400)return pedir(FOR+c+'&current='+cur+'&hourly='+hor+'&daily=uv_index_max');throw e})}
+  const uno=()=>pedir(FOR+c+'&current='+cur+',precipitation,cloud_cover&hourly='+hor+',cape,cloud_cover&daily=uv_index_max,sunrise,sunset')
+    .catch(e=>{if(e.status===400)return pedir(FOR+c+'&current='+cur+'&hourly='+hor+'&daily=uv_index_max');throw e});
+  /* tres modelos combinados; si el servicio rechaza la consulta, vuelve al modelo único */
+  if(!window.Reglas)return uno();
+  return pedir(FOR+c+'&models='+Reglas.LISTA_MODELOS+'&hourly='+hor+',cape,cloud_cover&daily=uv_index_max').catch(e=>{if(e.status===400)return uno();throw e})}
 
 const clave=p=>'clima30.c:'+(+p.lat).toFixed(2)+','+(+p.lon).toFixed(2), igual=(a,b)=>!!a&&!!b&&clave(a)===clave(b);
 const FV={lista:[],principal:null}, MAXFAV=8;
@@ -645,8 +649,8 @@ function hoy(){
   const D=st.days[0]||null,c=st.cur,h0=st.h[0]||null;
   const w=c?wmo(c.weather_code,c.is_day!==0):h0?wmo(h0.code,h0.day!==0):null;
   const t=c&&c.temperature_2m!=null?c.temperature_2m:h0?h0.temp:null;
-  if(t!=null){$('#h-temp').textContent=r0(t);$('#h-desc').textContent=(w?w[1]:'')+(c?' ahora':' esta hora');
-    const fe=c?c.apparent_temperature:h0.feel,hu=c?c.relative_humidity_2m:null;
+  if(t!=null){$('#h-temp').textContent=r0(t);$('#h-desc').textContent=(w?w[1]:'')+' ahora';
+    const fe=c?c.apparent_temperature:h0.feel,hu=c?c.relative_humidity_2m:h0.hum;
     $('#h-sub').textContent='Sensación '+r0(fe)+'°'+(hu!=null?' · Humedad '+r0(hu)+' %':'')}
   else{$('#h-temp').textContent=r0(D.tx.p50);$('#h-desc').textContent='Máxima prevista hoy · '+TXT[tipo(D)];$('#h-sub').textContent=fLargo.format(D.d)}
   const dd=(id,big,small)=>{const e=$(id);e.textContent=big;if(small)E('small','',small,e)};
