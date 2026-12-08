@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T00:10:05.696Z",
+ "actualizado": "2026-12-08T00:12:53.946Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -42,6 +42,19 @@
    "areas": "SANTIAGO DEL ESTERO: BANDA - GUASAYAN - JIMENEZ - RIO HONDO - SGO DEL ESTERO. TUCUMAN: BURRUYACU - CRUZ ALTA - FAMAILLA - GRANEROS - LEALES - LULES - MONTEROS - S. M. DE TUCUMAN - SIMOCA - TAFI VIEJO - YERBA BUENA.",
    "poligonos": [
     "-26.66,-65.26 -26.87,-65.31 -27.26,-65.51 -27.76,-65.15 -27.87,-64.43 -27.24,-64.57 -26.78,-64.79 -26.66,-64.94 -26.66,-65.26"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.00.09.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T00:09:00-03:00",
+   "vence": "2026-12-08T01:09:00-03:00",
+   "areas": "LA RIOJA: GRAL A. V. PENALOZA - GRAL BELGRANO - GRAL JUAN F. QUIROGA - GRAL OCAMPO - ROSARIO V. PENALOZA.",
+   "poligonos": [
+    "-30.54,-66.55 -30.88,-67.29 -31.28,-67.02 -31.45,-66.65 -31.01,-66.20 -30.76,-66.10 -30.54,-66.55"
    ]
   },
   {
@@ -143,7 +156,7 @@
  },
  "notificaciones": {
   "dispositivos": 1,
-  "clave": false,
+  "clave": true,
   "registrados": [
    "xPVjqsLcrUF3bVJquZ-bOYdx"
   ]
@@ -161,7 +174,7 @@
     "viento-2026-12-07"
    ]
   },
-  "envios": 0,
+  "envios": 1,
   "erroresEnvio": []
  }
 }
