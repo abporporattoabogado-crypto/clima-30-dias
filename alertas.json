@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T00:23:43.543Z",
+ "actualizado": "2026-12-08T00:37:03.536Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -32,6 +32,19 @@
    ]
   },
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.00.28.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T00:28:00-03:00",
+   "vence": "2026-12-08T01:28:00-03:00",
+   "areas": "SANTIAGO DEL ESTERO: BANDA - FIGUEROA - JIMENEZ - PELLEGRINI - ROBLES.",
+   "poligonos": [
+    "-26.73,-64.58 -27.25,-64.48 -27.78,-64.26 -27.71,-63.82 -27.52,-63.62 -26.77,-64.01 -26.65,-64.19 -26.73,-64.58"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.24.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -42,6 +55,19 @@
    "areas": "SANTIAGO DEL ESTERO: BANDA - GUASAYAN - JIMENEZ - RIO HONDO - SGO DEL ESTERO. TUCUMAN: BURRUYACU - CRUZ ALTA - FAMAILLA - GRANEROS - LEALES - LULES - MONTEROS - S. M. DE TUCUMAN - SIMOCA - TAFI VIEJO - YERBA BUENA.",
    "poligonos": [
     "-26.66,-65.26 -26.87,-65.31 -27.26,-65.51 -27.76,-65.15 -27.87,-64.43 -27.24,-64.57 -26.78,-64.79 -26.66,-64.94 -26.66,-65.26"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.00.22.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T00:22:00-03:00",
+   "vence": "2026-12-08T01:22:00-03:00",
+   "areas": "CORDOBA: CRUZ DEL EJE - ISCHILIN - PUNILLA.",
+   "poligonos": [
+    "-30.13,-65.31 -30.57,-65.46 -30.74,-64.53 -30.26,-64.64 -30.13,-65.31"
    ]
   },
   {
@@ -134,19 +160,6 @@
    "poligonos": [
     "-30.22,-64.34 -30.62,-64.14 -30.19,-63.07 -29.94,-63.46 -30.22,-64.34"
    ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.07.23.26.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-07T23:26:00-03:00",
-   "vence": "2026-12-08T00:26:00-03:00",
-   "areas": "LA RIOJA: GRAL BELGRANO. CORDOBA: CRUZ DEL EJE - ISCHILIN - MINAS - PUNILLA.",
-   "poligonos": [
-    "-30.44,-66.08 -30.73,-65.90 -30.76,-64.57 -30.34,-64.59 -30.44,-66.08"
-   ]
   }
  ],
  "smnOk": true,
@@ -175,7 +188,7 @@
     "viento-2026-12-07"
    ]
   },
-  "envios": 1,
+  "envios": 0,
   "erroresEnvio": []
  }
 }
