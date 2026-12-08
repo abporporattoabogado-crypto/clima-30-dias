@@ -1,34 +1,21 @@
 {
- "actualizado": "2026-12-08T09:25:18.712Z",
+ "actualizado": "2026-12-08T10:30:41.422Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.08.48.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-08T08:48:00.000Z",
-   "vence": "2026-12-08T09:48:00.000Z",
-   "areas": "SANTA FE: CONSTITUCION - IRIONDO - ROSARIO - SAN JERONIMO - SAN LORENZO. ENTRE RIOS: DIAMANTE - GUALEGUAY - VICTORIA.",
-   "poligonos": [
-    "-32.20,-61.20 -32.87,-60.96 -33.19,-60.98 -33.60,-60.52 -33.31,-60.34 -33.16,-59.94 -33.12,-59.34 -32.72,-59.22 -32.56,-59.94 -32.20,-61.20"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.08.38.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.09.49.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-08T08:38:00.000Z",
-   "vence": "2026-12-08T09:38:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: ALBERDI - MORENO.",
+   "emitido": "2026-12-08T09:49:00.000Z",
+   "vence": "2026-12-08T10:49:00.000Z",
+   "areas": "CHACO: 12 DE OCTUBRE - 9 DE JULIO - ALMIRANTE BROWN - CHACABUCO - GRAL BELGRANO. SANTIAGO DEL ESTERO: ALBERDI - COPO - MORENO.",
    "poligonos": [
-    "-26.27,-63.15 -27.52,-63.14 -27.44,-61.77 -26.29,-61.80 -26.27,-63.15"
+    "-26.07,-62.72 -26.72,-62.88 -27.08,-61.49 -26.78,-61.30 -26.61,-61.19 -26.16,-60.98 -26.07,-62.72"
    ]
   }
  ],
@@ -42,29 +29,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-08T09:00:00.000Z",
+   "hora": "2026-12-08T10:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 17.1,
+   "temp": 18.8,
    "sensacion": null,
-   "humedad": 89,
-   "viento": 22,
-   "direccion": "Noroeste",
-   "presion": 952.2
+   "humedad": 74,
+   "viento": 7,
+   "direccion": "Norte",
+   "presion": 953.4
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-08T09:00:00.000Z",
+   "hora": "2026-12-08T10:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 19,
+   "temp": 20.4,
    "sensacion": null,
-   "humedad": 80,
-   "viento": 11,
-   "direccion": "Noreste",
-   "presion": 959.2
+   "humedad": 81,
+   "viento": 9,
+   "direccion": "Sudeste",
+   "presion": 962.1
   }
  ],
  "notificaciones": {
