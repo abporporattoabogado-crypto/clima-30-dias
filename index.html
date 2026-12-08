@@ -288,6 +288,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   <div class="notif oculto" id="notif">
     <button class="btn pri" id="b-notif" type="button">Activar notificaciones</button>
     <p class="nota" id="notif-txt"></p>
+    <button class="btn mini oculto" id="b-baja" type="button">No usar en este dispositivo</button>
     <div class="oculto" id="notif-cod">
       <textarea id="t-cod" readonly rows="5" aria-label="Código de este dispositivo"></textarea>
       <button class="btn" id="b-copiar" type="button">Copiar código</button>
@@ -694,25 +695,27 @@ function traerAlertas(){if(!AL.cfg)return;const u=AL.cfg.alertasUrl||'alertas.js
     .then(j=>{AL.datos=j;if(hay())alertas();notifEstado()}).catch(()=>{})}
 const b64=s=>{const p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0))};
 function notifEstado(){
-  if(!AL.cfg)return;const txt=$('#notif-txt'),btn=$('#b-notif'),sil=' Silencio de '+AL.cfg.silencio.desde+' a '+AL.cfg.silencio.hasta+' h, salvo alertas naranjas o rojas del SMN.';
+  if(!AL.cfg)return;const txt=$('#notif-txt'),btn=$('#b-notif'),cod=$('#notif-cod'),sil=' Silencio de '+AL.cfg.silencio.desde+' a '+AL.cfg.silencio.hasta+' h, salvo alertas naranjas o rojas del SMN.';
   const lug=(AL.cfg.lugares||[]).map(l=>l.nombre).join(' y ');
-  if(!AL.sub){btn.textContent='Activar notificaciones';txt.textContent='Reciba en este dispositivo las alertas del SMN y los avisos propios de '+lug+', aun con la app cerrada.'+sil;return}
-  $('#t-cod').value=JSON.stringify(AL.sub);
-  const n=AL.datos&&AL.datos.notificaciones,alta=n&&(n.registrados||[]).indexOf(AL.sub.endpoint.slice(-24))>=0;
-  btn.textContent='Ver código de este dispositivo';
-  txt.textContent=alta?'Notificaciones activas en este dispositivo para '+lug+'.'+sil:'Permiso concedido. Falta un paso: copie el código y péguelo en el chat con Claude (una sola vez por dispositivo).';
-  if(!alta)$('#notif-cod').classList.remove('oculto')}
+  $('#b-baja').classList.toggle('oculto',!AL.sub);btn.classList.toggle('pri',!AL.sub);
+  if(!AL.sub){btn.textContent='Activar notificaciones';cod.classList.add('oculto');txt.textContent='Reciba en este dispositivo las alertas del SMN y los avisos propios de '+lug+', aun con la app cerrada.'+sil;return}
+  $('#t-cod').value=JSON.stringify(AL.sub);btn.textContent='Ver código';
+  const n=AL.datos&&AL.datos.notificaciones,alta=!!n&&(n.registrados||[]).indexOf(AL.sub.endpoint.slice(-24))>=0;
+  if(alta){txt.textContent='Notificaciones activas en este dispositivo para '+lug+'.'+sil;cod.classList.toggle('oculto',!AL.ver)}
+  else if(!AL.datos){txt.textContent='Comprobando el registro de este dispositivo…';cod.classList.add('oculto')}
+  else{txt.textContent='Este dispositivo dio el permiso, pero todavía no está registrado. Para recibir notificaciones aquí, copie el código y péguelo en el chat con Claude (una vez por dispositivo). Si no las quiere aquí, toque «No usar en este dispositivo».';cod.classList.remove('oculto')}}
 function notifIni(){
   const txt=$('#notif-txt'),btn=$('#b-notif');$('#notif').classList.remove('oculto');
   if(!('serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window)){btn.classList.add('oculto');txt.textContent='Este navegador no admite notificaciones. En el celular, abra la app con Chrome.';return}
   navigator.serviceWorker.ready.then(reg=>reg.pushManager.getSubscription()).then(s=>{AL.sub=s;notifEstado()}).catch(()=>notifEstado());
   btn.addEventListener('click',()=>{
-    if(AL.sub){$('#notif-cod').classList.toggle('oculto');return}
+    if(AL.sub){AL.ver=!AL.ver;$('#notif-cod').classList.toggle('oculto',!AL.ver);return}
     txt.textContent='Pidiendo permiso…';
     Notification.requestPermission().then(p=>{if(p!=='granted')throw new Error('permiso');return navigator.serviceWorker.ready})
       .then(reg=>reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(AL.cfg.vapidPublica)}))
       .then(s=>{AL.sub=s;notifEstado()})
       .catch(e=>{txt.textContent=e.message==='permiso'?'El permiso de notificaciones fue rechazado. Se habilita en los ajustes del sitio, en Chrome.':'No se pudieron activar las notificaciones: '+e.message})});
+  $('#b-baja').addEventListener('click',()=>{if(!AL.sub)return;AL.sub.unsubscribe().catch(()=>{}).then(()=>{AL.sub=null;AL.ver=false;notifEstado()})});
   $('#b-copiar').addEventListener('click',()=>{const t=$('#t-cod'),ok=()=>{$('#b-copiar').textContent='Código copiado'};t.focus();t.select();
     (navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(ok).catch(()=>{try{if(document.execCommand('copy'))ok()}catch(e){}})})}
 
