@@ -48,6 +48,11 @@ button{cursor:pointer}
 h1,h2{font-family:var(--tit);font-weight:600;margin:0;text-wrap:balance}
 h2{font-size:20px;line-height:1.15;letter-spacing:-.01em}
 .oculto{display:none!important}
+.inf-bot,.inf-ops{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#sec-inf .btn:not(.pri),.inf-ops .chip{background:var(--zona);box-shadow:none}
+.inf-res{margin-top:12px;border-top:1px solid var(--linea);padding-top:10px;font-size:14px;display:flex;flex-direction:column;gap:4px}
+.inf-res b{font-weight:600}
+#inf-lista p{margin:4px 0}
 .nota{color:var(--suave);font-size:13px;margin:0}
 @keyframes sube{from{opacity:0;transform:translateY(10px)}}
 main>*{animation:sube .5s cubic-bezier(.2,.8,.2,1) both}
@@ -282,6 +287,18 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   </div>
 </section>
 
+<section class="tarj oculto" id="sec-inf">
+  <div class="sec-cab"><h2>¿Coincide con lo que ve?</h2><span class="nota" id="inf-n"></span></div>
+  <p class="nota" id="inf-txt"></p>
+  <div class="inf-bot" id="inf-bot"></div>
+  <div class="inf-ops oculto" id="inf-ops"></div>
+  <div class="inf-res" id="inf-res"></div>
+  <details class="crit oculto" id="inf-reg"><summary>Ver registro</summary>
+    <div id="inf-lista"></div>
+    <div class="inf-bot"><button class="btn mini" id="b-inf-copiar" type="button">Copiar registro</button><button class="btn mini" id="b-inf-borrar" type="button">Borrar el último</button></div>
+  </details>
+</section>
+
 <section class="tarj oculto" id="sec-alertas">
   <div class="sec-cab"><h2>Alertas y avisos</h2><span class="nota" id="al-estado"></span></div>
   <div class="alertas" id="al-lista"></div>
@@ -376,6 +393,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   <p><b>Gráficos a 30 días.</b> Las líneas muestran el valor central de las corridas y las franjas, el rango entre los percentiles 10 y 90. La probabilidad de lluvia es el porcentaje de corridas con 1 mm o más. Desde el día 16 los valores son una tendencia y no un pronóstico día por día.</p>
   <p><b>Granizo.</b> El modelo no pronostica granizo en forma directa para esta región. El índice es una estimación propia: porcentaje de corridas con inestabilidad alta (CAPE máximo de 1500 J/kg o más) y lluvia de 2 mm o más en el día. Desde el día 16 se calcula solo con las corridas del modelo estadounidense, porque el extendido europeo no informa CAPE. No reemplaza las <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">alertas del Servicio Meteorológico Nacional</a>.</p>
   <p><b>Alertas.</b> Las alertas y avisos a corto plazo son los que publica el <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Servicio Meteorológico Nacional</a> (licencia CC BY 4.0). Una tarea automática los consulta cada 15 minutos para todo el país y la app marca los que alcanzan la ubicación que se está mirando, según la zona que delimita el propio SMN. Los «avisos propios» no son oficiales: se calculan sobre el pronóstico por hora (tormenta eléctrica, lluvia de 15 mm/h o más, viento de 50 km/h o ráfagas de 60 km/h o más, índice de calor de 41 °C o más, UV de 11 o más). Las notificaciones con la app cerrada cubren solo los lugares fijos configurados.</p>
+  <p><b>Informes.</b> En «¿Coincide con lo que ve?» usted confirma o corrige el estado del tiempo donde está. El informe se muestra durante una hora y se guarda solo en este dispositivo, junto con lo que la app decía en ese momento; no se envía a ningún lado ni cambia el pronóstico. Desde los 20 informes se muestra cuántas veces coincidieron. Las categorías agrupan los códigos de tiempo que entrega Open-Meteo.</p>
   <p><b>Ubicación.</b> La ubicación del dispositivo se usa solo en el propio dispositivo, para pedir el pronóstico a Open-Meteo y el nombre de la localidad a <a href="https://www.bigdatacloud.com/docs/api/free-reverse-geocode-to-city-api" target="_blank" rel="noopener">BigDataCloud</a>. No se guarda ni se publica en ningún otro lado.</p>
   <p><b>Aire libre.</b> No existe una norma oficial que califique el clima por deporte. Cada factor se mide con una escala reconocida: viento con la <a href="https://www.meteoswiss.admin.ch/dam/jcr:c1064242-4a6e-4df2-8d21-96e68d1def7a/Beaufort_Tabelle_en.pdf" target="_blank" rel="noopener">escala de Beaufort</a> (OMM), calor con el <a href="https://www.weather.gov/safety/heat-index" target="_blank" rel="noopener">índice de calor del NWS</a> (calculado a la sombra; al sol es mayor), lluvia con las <a href="https://www.divulgameteo.es/uploads/L%C3%A9xico-glosario-AEMET.pdf" target="_blank" rel="noopener">categorías de AEMET</a> y tormentas con la <a href="https://www.weather.gov/safety/lightning-sports" target="_blank" rel="noopener">pauta de esperar 30 minutos tras el último trueno</a>. Cuánto tolera cada deporte es un criterio propio de esta app; se detalla en «Ver criterios». Golf, caminar y bicicleta se evalúan solo con luz de día; fútbol y pádel, de 7 a 23 h.</p>
   <p><b>UV.</b> Categorías del <a href="https://www.comunidad.madrid/sites/default/files/doc/sanidad/epid/iuv_solar_mundial_oms.pdf" target="_blank" rel="noopener">Índice UV solar mundial de la OMS</a>: bajo (0 a 2), moderado (3 a 5), alto (6 y 7), muy alto (8 a 10) y extremo (11 o más). Se sugiere protección solar desde el valor 3. El pronóstico de UV llega a 16 días.</p>
@@ -658,10 +676,65 @@ const cielo=(function(){
 function escena(){
   const c=st.cur,h0=st.h[0],D=st.days[0];
   if(c||h0){const code=c?c.weather_code:h0.code,ll=c&&c.precipitation!=null?c.precipitation:(h0?h0.mm:0);
-    return{dia:(c?c.is_day:h0.day)!==0,nub:c&&c.cloud_cover!=null?c.cloud_cover:(h0&&h0.cloud!=null?h0.cloud:(code>=3?85:code===2?45:10)),
+    const e={dia:(c?c.is_day:h0.day)!==0,nub:c&&c.cloud_cover!=null?c.cloud_cover:(h0&&h0.cloud!=null?h0.cloud:(code>=3?85:code===2?45:10)),
       lluvia:(code>=51&&code<=67)||(code>=80&&code<=82)||code>=95?Math.max(ll||0,.6):(ll||0),viento:c?c.wind_speed_10m:h0.wind,
-      tipo:code>=95?'tormenta':(code===45||code===48)?'niebla':((code>=71&&code<=77)||code===85||code===86)?'nieve':null,granizo:code===96||code===99}}
+      tipo:code>=95?'tormenta':(code===45||code===48)?'niebla':((code>=71&&code<=77)||code===85||code===86)?'nieve':null,granizo:code===96||code===99};
+    const v=infVigente(),k=v&&window.Reglas&&v.inf!==Reglas.categoria(code)?v.inf:null; /* durante una hora, el cielo sigue lo que informó el usuario */
+    if(k){e.granizo=k==='granizo';e.tipo=k==='tormenta'||k==='granizo'?'tormenta':k==='niebla'?'niebla':k==='nieve'?'nieve':null;
+      e.nub=k==='despejado'?10:k==='parcial'?45:k==='nublado'||k==='niebla'?85:95;e.lluvia=k==='lluvia'?Math.max(ll||0,1.5):k==='tormenta'||k==='granizo'?Math.max(ll||0,3):0}
+    return e}
   const k=tipo(D);return{dia:true,nub:D.cloud!=null?D.cloud:30,lluvia:k==='rain'?2:k==='storm'?4:0,viento:D.wind.p50,tipo:k==='storm'?'tormenta':null,granizo:false}}
+
+/* ---------- informes del usuario: confirma o corrige el estado del tiempo donde está ---------- */
+const INF={lista:[],abierto:false,activo:false}, INF_MAX=500, INF_MIN=20, INF_VIGE=60*60*1000;
+const hhmm=t=>new Date(t).toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function infLeer(){try{const j=JSON.parse(localStorage.getItem('clima30.inf'));if(Array.isArray(j))INF.lista=j.filter(x=>x&&x.t&&x.inf&&x.app&&x.lugar)}catch(e){}}
+function infGuardar(){INF.lista=INF.lista.slice(-INF_MAX);try{localStorage.setItem('clima30.inf',JSON.stringify(INF.lista))}catch(e){}}
+function infApp(){ /* lo que la app muestra ahora */
+  const c=st.cur,h0=st.h[0];if((!c&&!h0)||!window.Reglas)return null;
+  const code=c?c.weather_code:h0.code,D=st.days[0],w=wmo(code,(c?c.is_day:h0.day)!==0);
+  return{cod:code,cat:Reglas.categoria(code),txt:w?w[1]:'',pp:h0&&h0.pp!=null?Math.round(h0.pp):null,mm:c&&c.precipitation!=null?c.precipitation:(h0&&h0.mm!=null?h0.mm:null),
+    gran:D&&D.hail!=null?Math.round(D.hail):null,cape:h0&&h0.cape!=null?Math.round(h0.cape):null}}
+function infVigente(){for(let i=INF.lista.length-1;i>=0;i--){const x=INF.lista[i];if(Date.now()-x.t>=INF_VIGE)return null;if(igual(x.lugar,st.place))return x}return null}
+function informar(cat){
+  const a=infApp();if(!a||!cat)return;
+  const v=infVigente(),r={t:Date.now(),lugar:{name:st.place.name,lat:+(+st.place.lat).toFixed(2),lon:+(+st.place.lon).toFixed(2)},app:a,inf:cat};
+  if(v)INF.lista[INF.lista.indexOf(v)]=r;else INF.lista.push(r); /* dentro de la misma hora, el informe nuevo reemplaza al anterior */
+  INF.abierto=false;infGuardar();hoy();cielo.poner(escena());informes()}
+function informes(){
+  const a=infApp(),v=infVigente(),bot=$('#inf-bot'),ops=$('#inf-ops'),res=$('#inf-res'),n=INF.lista.length;
+  INF.activo=!!v;bot.textContent='';ops.textContent='';res.textContent='';
+  $('#inf-n').textContent=n?(n===1?'1 informe':n+' informes'):'';
+  if(!a){$('#inf-txt').textContent='Sin datos por hora para comparar.';ops.classList.add('oculto');return}
+  const boton=(txt,cls,fn)=>{const b=E('button',cls,txt,bot);b.type='button';b.addEventListener('click',fn);return b};
+  if(v){$('#inf-txt').textContent=(v.inf===v.app.cat?'Confirmado por usted a las '+hhmm(v.t)+': '+(v.app.txt||Reglas.etiqueta(v.app.cat))+'.':'Informado por usted a las '+hhmm(v.t)+': '+Reglas.etiqueta(v.inf)+'. La app decía: '+(v.app.txt||Reglas.etiqueta(v.app.cat))+'.')+' Se muestra durante una hora.';
+    boton('Cambiar','btn',()=>{INF.abierto=!INF.abierto;informes()});
+    boton('Borrar informe','btn',()=>{INF.lista.splice(INF.lista.indexOf(v),1);INF.abierto=false;infGuardar();hoy();cielo.poner(escena());informes()})}
+  else{$('#inf-txt').textContent='Si está en '+st.place.name+' ahora: la app dice «'+(a.txt||Reglas.etiqueta(a.cat))+'». ¿Coincide?';
+    boton('Sí, coincide','btn pri',()=>informar(a.cat));
+    boton('No, está…','btn',()=>{INF.abierto=!INF.abierto;informes()})}
+  ops.classList.toggle('oculto',!INF.abierto);
+  if(INF.abierto)Reglas.CATS.forEach(c=>{const b=E('button','chip',c[1],ops);b.type='button';b.setAttribute('aria-pressed',v&&v.inf===c[0]?'true':'false');b.addEventListener('click',()=>informar(c[0]))});
+  /* resumen de coincidencias */
+  if(n<INF_MIN)E('span','nota',n?'El resumen de aciertos aparece al llegar a '+INF_MIN+' informes (lleva '+n+').':'El resumen de aciertos aparece al llegar a '+INF_MIN+' informes.',res);
+  else{const r=Reglas.resumenInformes(INF.lista),pc=(x,y)=>x+' de '+y+' ('+Math.round(100*x/y)+' %)',fila=(t,d)=>{const p=E('span','','',res);E('b','',t+' ',p);p.appendChild(document.createTextNode(d))};
+    fila('Coincidencia exacta:',pc(r.exactas,r.n)+'.');
+    fila('Lluvia:',(r.lluvia.inf?'la app la marcaba en '+pc(r.lluvia.acert,r.lluvia.inf)+' de las veces que usted la informó':'todavía no informó lluvia')+(r.lluvia.app?'; de '+r.lluvia.app+(r.lluvia.app===1?' vez':' veces')+' que la app la marcó, en '+r.lluvia.falsas+' no llovía.':'.'));
+    fila('Tormenta eléctrica:',r.tormenta.inf?'la app la marcaba en '+pc(r.tormenta.acert,r.tormenta.inf)+'.':'todavía sin informes.');
+    fila('Granizo:',r.granizo.inf?'la app lo marcaba en '+pc(r.granizo.acert,r.granizo.inf)+(r.granizo.indice!=null?'; índice de granizo medio de esos días: '+Math.round(r.granizo.indice)+' %.':'.'):'todavía sin informes.')}
+  /* registro */
+  mostrar('#inf-reg',n>0);const li=$('#inf-lista');li.textContent='';
+  INF.lista.slice(-10).reverse().forEach(x=>{const d=new Date(x.t);E('p','nota',d.toLocaleDateString('es-AR',{weekday:'short',day:'numeric',month:'numeric'})+' '+hhmm(x.t)+' · '+x.lugar.name+' · usted: '+Reglas.etiqueta(x.inf)+' · app: '+(x.app.txt||Reglas.etiqueta(x.app.cat)),li)});
+  if(n>10)E('p','nota','Se muestran los 10 más recientes de '+n+'.',li)}
+function infCsv(){const q=x=>x==null?'':String(x).replace(/[;\n]/g,' ');
+  return['fecha;hora;lugar;informado;app;codigo_app;prob_lluvia;mm;indice_granizo;cape'].concat(INF.lista.map(x=>{const d=new Date(x.t),f=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    return[f,hhmm(x.t),x.lugar.name,x.inf,x.app.cat,x.app.cod,x.app.pp,x.app.mm,x.app.gran,x.app.cape].map(q).join(';')})).join('\n')}
+function infIni(){infLeer();
+  $('#b-inf-copiar').addEventListener('click',()=>{const t=infCsv(),b=$('#b-inf-copiar'),ok=()=>{b.textContent='Registro copiado';setTimeout(()=>{b.textContent='Copiar registro'},2500)},
+    viejo=()=>{const a=E('textarea','',t,document.body);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,viejo);else viejo()});
+  $('#b-inf-borrar').addEventListener('click',()=>{if(!INF.lista.length)return;INF.lista.pop();infGuardar();if(st.h.length){hoy();cielo.poner(escena());informes()}})}
+function infTic(){if(INF.activo&&!infVigente()&&st.h.length){hoy();cielo.poner(escena());informes()}} /* al cumplirse la hora, vuelve a mostrar lo que dice la app */
 
 /* ---------- pintado ---------- */
 const vista=()=>st.days.slice(0,Math.min(st.range,st.days.length));
@@ -672,9 +745,9 @@ function pintar(){
   const ens=st.days.length>0,fo=st.h.length>0;
   if(st.sel>=vista().length)st.sel=0;
   ['#sec-barra','#claves','#sec-graf','#sec-dias'].forEach(s=>mostrar(s,ens));
-  ['#sec-horas','#sec-act'].forEach(s=>mostrar(s,fo));mostrar('#sec-uv',fo||st.uvd.length>0);
+  ['#sec-horas','#sec-act'].forEach(s=>mostrar(s,fo));mostrar('#sec-inf',fo&&!!window.Reglas);mostrar('#sec-uv',fo||st.uvd.length>0);
   hoy();cielo.poner(escena());alertas();
-  if(fo){horas();actividades()}
+  if(fo){horas();actividades();informes()}
   uv();
   if(ens){claves();graficos();lista();lecturas();const d0=st.days[0],dx=st.days.find(x=>x.ext);$('#p-n').textContent=(d0.eur?d0.n+' corridas el primer día: '+d0.eur+' del modelo europeo y '+(d0.n-d0.eur)+' del estadounidense':d0.n+' corridas del modelo estadounidense')+(dx?'; '+dx.n+' corridas del extendido europeo desde el día 16':'');const ae=$('#p-aj');if(ae)ae.textContent=dx?' Ajuste aplicado ahora: '+signo(dx.aj.tx)+' °C en máximas, '+signo(dx.aj.tn)+' °C en mínimas y viento multiplicado por '+dx.aj.wind.toFixed(2).replace('.',',')+'.':' En esta actualización el extendido no estuvo disponible y los días 16 a 30 salen del modelo estadounidense.'}
   st.animar=false;horaPint=new Date().getHours()}
@@ -685,7 +758,10 @@ function hoy(){
   const t=c&&c.temperature_2m!=null?c.temperature_2m:h0?h0.temp:null;
   if(t!=null){$('#h-temp').textContent=r0(t);$('#h-desc').textContent=(w?w[1]:'')+' ahora';
     const fe=c?c.apparent_temperature:h0.feel,hu=c?c.relative_humidity_2m:h0.hum;
-    $('#h-sub').textContent='Sensación '+r0(fe)+'°'+(hu!=null?' · Humedad '+r0(hu)+' %':'')}
+    $('#h-sub').textContent='Sensación '+r0(fe)+'°'+(hu!=null?' · Humedad '+r0(hu)+' %':'');
+    const v=infVigente(),a=infApp();
+    if(v&&a){if(v.inf!==a.cat)$('#h-desc').textContent=Reglas.etiqueta(v.inf)+' ahora';
+      $('#h-sub').textContent+=' · '+(v.inf===a.cat?'Confirmado':'Informado')+' por usted '+hhmm(v.t)}}
   else{$('#h-temp').textContent=r0(D.tx.p50);$('#h-desc').textContent='Máxima prevista hoy · '+TXT[tipo(D)];$('#h-sub').textContent=fLargo.format(D.d)}
   const dd=(id,big,small)=>{const e=$(id);e.textContent=big;if(small)E('small','',small,e)};
   const hh=st.hoyH,tmax=hh.length?Math.max(...hh.map(o=>o.temp)):null,tmin=hh.length?Math.min(...hh.map(o=>o.temp)):null;
@@ -980,7 +1056,7 @@ $('#b-geo').addEventListener('click',()=>ubicar(true));
 let tr,ancho=window.innerWidth;window.addEventListener('resize',()=>{clearTimeout(tr);tr=setTimeout(()=>{cielo.medir();if(window.innerWidth===ancho)return;ancho=window.innerWidth;if(st.days.length)graficos();uv()},160)});
 
 /* cada minuto: si pasó una hora desde la última actualización, vuelve a consultar; si cambió la hora del reloj, corre la tira de 72 horas */
-function tic(){if(document.hidden||!st.stamp||ocupado)return;
+function tic(){if(!document.hidden)infTic();if(document.hidden||!st.stamp||ocupado)return;
   if(Date.now()-st.stamp>=FRESCO){if(Date.now()-ultInt>=5*60*1000)cargar(true);return}
   if(new Date().getHours()!==horaPint&&st.raw){aplicar(st.raw.ens,st.raw.fo,st.raw.ext);if(hay())pintar()}}
 setInterval(tic,60*1000);document.addEventListener('visibilitychange',tic);window.addEventListener('online',tic);
@@ -993,7 +1069,7 @@ try{const v=JSON.parse(localStorage.getItem(LS));if(v&&v.place){localStorage.set
 let ini=FV.lista.find(p=>clave(p)===FV.principal)||null;
 if(!ini){try{ini=JSON.parse(localStorage.getItem('clima30.ult'))}catch(e){}}
 if(ini&&ini.lat!=null&&ini.lon!=null)st.place=ini;
-favPintar();cargar(false);ubicar(false);
+infIni();favPintar();cargar(false);ubicar(false);
 })();
 </script>
 </body>

@@ -76,6 +76,37 @@
     return out;
   }
 
-  var api = { alertasPropias: alertasPropias, calorNWS: calorNWS, combinar: combinar, MODELOS: MODELOS, LISTA_MODELOS: LISTA_MODELOS };
+  /* Informes del usuario: estado del tiempo por categoría, para comparar lo que dice la app con lo que la persona ve. */
+  var CATS = [['despejado', 'Despejado'], ['parcial', 'Algo nublado'], ['nublado', 'Nublado'], ['niebla', 'Niebla'],
+    ['lluvia', 'Lluvia o llovizna'], ['tormenta', 'Tormenta eléctrica'], ['granizo', 'Granizo'], ['nieve', 'Nieve']];
+  var PRECIP = { lluvia: 1, tormenta: 1, granizo: 1, nieve: 1 }, ELEC = { tormenta: 1, granizo: 1 };
+  function categoria(c) { /* códigos de tiempo WMO que entrega Open-Meteo */
+    if (c == null) return null;
+    if (c <= 1) return 'despejado'; if (c === 2) return 'parcial'; if (c === 3) return 'nublado';
+    if (c === 45 || c === 48) return 'niebla';
+    if ((c >= 71 && c <= 77) || c === 85 || c === 86) return 'nieve';
+    if (c === 96 || c === 99) return 'granizo'; if (c >= 95) return 'tormenta';
+    if ((c >= 51 && c <= 67) || (c >= 80 && c <= 82)) return 'lluvia';
+    return 'nublado';
+  }
+  function etiqueta(cat) { for (var i = 0; i < CATS.length; i++) if (CATS[i][0] === cat) return CATS[i][1]; return cat || ''; }
+  /* Resumen de coincidencias. Cada informe: { inf: categoría informada, app: { cat: categoría que mostraba la app, gran: índice de granizo del día } } */
+  function resumenInformes(lista) {
+    var r = { n: 0, exactas: 0, lluvia: { inf: 0, acert: 0, app: 0, falsas: 0 }, tormenta: { inf: 0, acert: 0 }, granizo: { inf: 0, acert: 0, indice: null } }, sg = 0, ng = 0;
+    (lista || []).forEach(function (x) {
+      if (!x || !x.inf || !x.app || !x.app.cat) return;
+      var u = x.inf, a = x.app.cat; r.n++;
+      if (u === a) r.exactas++;
+      if (PRECIP[u]) { r.lluvia.inf++; if (PRECIP[a]) r.lluvia.acert++; }
+      if (PRECIP[a]) { r.lluvia.app++; if (!PRECIP[u]) r.lluvia.falsas++; }
+      if (ELEC[u]) { r.tormenta.inf++; if (ELEC[a]) r.tormenta.acert++; }
+      if (u === 'granizo') { r.granizo.inf++; if (a === 'granizo') r.granizo.acert++; if (x.app.gran != null) { sg += x.app.gran; ng++; } }
+    });
+    if (ng) r.granizo.indice = sg / ng;
+    return r;
+  }
+
+  var api = { alertasPropias: alertasPropias, calorNWS: calorNWS, combinar: combinar, MODELOS: MODELOS, LISTA_MODELOS: LISTA_MODELOS,
+    CATS: CATS, categoria: categoria, etiqueta: etiqueta, resumenInformes: resumenInformes };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else raiz.Reglas = api;
 })(typeof self !== 'undefined' ? self : this);
