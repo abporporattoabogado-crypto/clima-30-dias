@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app">Clima 30 widgets</string>
+  <string name="n_ahora">Clima 30 · Ahora</string>
+  <string name="n_horas">Clima 30 · Próximas horas</string>
+  <string name="n_dias">Clima 30 · Alertas y 5 días</string>
+  <string name="d_ahora">Temperatura, estado del cielo, lluvia y viento de esta hora.</string>
+  <string name="d_horas">Las próximas seis horas: temperatura y probabilidad de lluvia.</string>
+  <string name="d_dias">Alerta vigente del SMN y cinco días de pronóstico.</string>
+</resources>
