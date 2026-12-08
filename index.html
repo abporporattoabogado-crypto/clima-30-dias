@@ -703,7 +703,7 @@ function notifEstado(){
   const n=AL.datos&&AL.datos.notificaciones,alta=!!n&&(n.registrados||[]).indexOf(AL.sub.endpoint.slice(-24))>=0;
   if(alta){txt.textContent='Notificaciones activas en este dispositivo para '+lug+'.'+sil;cod.classList.toggle('oculto',!AL.ver)}
   else if(!AL.datos){txt.textContent='Comprobando el registro de este dispositivo…';cod.classList.add('oculto')}
-  else{txt.textContent='Este dispositivo dio el permiso, pero todavía no está registrado. Para recibir notificaciones aquí, copie el código y péguelo en el chat con Claude (una vez por dispositivo). Si no las quiere aquí, toque «No usar en este dispositivo».';cod.classList.remove('oculto')}}
+  else{txt.textContent='Este dispositivo dio el permiso, pero todavía no está registrado. Para recibir notificaciones aquí, copie el código y péguelo en el chat con Claude (una vez por dispositivo). Si ya lo envió, el registro tarda hasta unos 10 minutos en verse aquí. Si no las quiere en este dispositivo, toque «No usar en este dispositivo».';cod.classList.remove('oculto')}}
 function notifIni(){
   const txt=$('#notif-txt'),btn=$('#b-notif');$('#notif').classList.remove('oculto');
   if(!('serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window)){btn.classList.add('oculto');txt.textContent='Este navegador no admite notificaciones. En el celular, abra la app con Chrome.';return}
@@ -947,7 +947,7 @@ function tic(){if(document.hidden||!st.stamp||ocupado)return;
   if(new Date().getHours()!==horaPint&&st.raw){aplicar(st.raw.ens,st.raw.fo);if(hay())pintar()}}
 setInterval(tic,60*1000);document.addEventListener('visibilitychange',tic);window.addEventListener('online',tic);
 if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
-if(location.protocol!=='file:')fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{if(!c)return;AL.cfg=c;traerAlertas();setInterval(traerAlertas,5*60*1000);notifIni();if(hay())alertas()}).catch(()=>{});
+if(location.protocol!=='file:')fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{if(!c)return;AL.cfg=c;traerAlertas();setInterval(traerAlertas,2*60*1000);notifIni();if(hay())alertas()}).catch(()=>{});
 
 favLeer();
 try{if(!localStorage.getItem('clima30.mig2')){if(!FV.lista.some(p=>igual(p,DEF)))FV.lista.unshift(DEF);FV.principal=clave(DEF);localStorage.setItem('clima30.mig2','1');localStorage.setItem('clima30.fav',JSON.stringify(FV))}}catch(e){}
