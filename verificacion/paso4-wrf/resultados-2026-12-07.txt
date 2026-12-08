@@ -1,0 +1,41 @@
+Paso 4 — Prueba de factibilidad del modelo WRF de 4 km del SMN para las 72 horas
+Fecha de la prueba: 7/12/2026. Datos: archivo abierto del SMN en AWS (s3://smn-ar-wrf), licencia CC BY 2.5 AR.
+Documentación: https://odp-aws-smn.github.io/documentation_wrf_det_en/  ·  https://registry.opendata.aws/smn-ar-wrf-dataset/
+
+1. Acceso y peso (medido el 7/12/2026)
+   - Acceso libre por HTTPS, sin clave. Cuatro ciclos por día (00, 06, 12 y 18 UTC), 73 archivos horarios por ciclo (plazos 0 a 72 h).
+   - Cada archivo horario pesa unos 37 MB y cubre todo el dominio; un ciclo completo son unos 2.700 MB.
+   - Cada variable está guardada en un solo bloque comprimido: no se puede pedir un punto, hay que bajar el archivo (o la variable) entero.
+   - Publicación: entre 2 h 25 min y 4 h 36 min después de la hora del ciclo (ciclo 00 UTC del 7/12); los otros ciclos, entre 2 h 25 min y 2 h 57 min.
+   - Falta el ciclo 00 UTC del 19/11/2026 en el archivo (404): hay huecos.
+   - Punto de grilla más cercano: Río Ceballos a 2,2 km, Córdoba ciudad a 1,3 km, aeropuerto a 0,9 km.
+
+2. Qué trae y qué no
+   - Trae: temperatura, humedad, viento (velocidad y dirección), lluvia por hora, presión, radiación, suelo, altura de 0 °C.
+   - No trae: nubosidad, código de tiempo (tormenta eléctrica), ráfagas, CAPE, UV ni probabilidad de lluvia.
+   - Según su documentación, temperatura y viento vienen corregidos con observaciones de superficie.
+
+3. Acierto contra lo medido (aeropuerto de Córdoba, METAR SACO), pronóstico a 1 día
+   Período: 7/11 al 6/12/2026, 29 días (falta el 20/11 por el hueco del archivo), 14 con lluvia observada.
+   WRF: ciclo 00 UTC del día anterior, plazos 27 a 50 h. Otros modelos: pronóstico emitido un día antes (Previous Runs API de Open-Meteo).
+   EMA = error medio absoluto. Lluvia: día con 1 mm o más pronosticado contra lluvia observada.
+
+   pronóstico                      Tmáx EMA/sesgo   Tmín EMA/sesgo   Viento máx EMA/sesgo   Temp. horaria EMA   Lluvia detectada / falsas alarmas
+   WRF-SMN 4 km                    1,76 / -0,54     2,15 / +1,93      7,8 /  -5,2           2,03                9 de 14 (64 %) / 1
+   ECMWF IFS                       1,50 / -0,77     1,70 / +1,50     13,3 / -13,3           1,64                13 de 14 (93 %) / 2
+   ICON                            1,62 / -0,63     1,84 / +1,42      8,0 /  -8,0           1,67                9 de 14 (64 %) / 2
+   GEM                             0,94 / -0,34     1,06 / -0,12      7,9 /  -7,9           1,45                12 de 14 (86 %) / 1
+   GFS                             1,61 / +0,70     3,50 / +3,50     10,4 / -10,4           2,33                11 de 14 (79 %) / 2
+   App hoy (ECMWF+ICON+GEM)        1,29 / -0,80     1,33 / +1,04     11,1 / -11,1           1,32                14 de 14 (100 %) / 2
+   App + WRF (4 modelos)           1,42 / -0,83     1,59 / +1,39     10,8 / -10,8           1,42                14 de 14 (100 %) / 2
+
+4. Conclusión
+   Técnicamente se puede (una tarea de GitHub podría bajar cada ciclo), pero en esta prueba el WRF no mejoró lo que la app ya usa:
+   fue peor en temperatura máxima, mínima y horaria y en detección de lluvia; solo fue mejor en viento máximo, y sumarlo a la
+   combinación casi no cambió el viento (10,8 contra 11,1 km/h) y empeoró la temperatura. No se integró a la app.
+
+5. Límites de la prueba
+   - 29 días de primavera y una sola estación. No hay estación en Río Ceballos; ahí no se pudo medir.
+   - Solo se midió el pronóstico a 1 día (plazos 27 a 50 h). No se midió el mismo día (plazos 3 a 26 h), donde un modelo de alta
+     resolución podría rendir mejor; no hay con qué comparar a los otros modelos en ese plazo.
+   - Cantidades de lluvia y granizo no se verificaron.
