@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T13:53:14.951Z",
+ "actualizado": "2026-12-08T14:52:29.019Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -16,6 +16,32 @@
    "areas": "FORMOSA: BERMEJO - PATINO. CHACO: ALMIRANTE BROWN - GRAL GUEMES.",
    "poligonos": [
     "-25.87,-61.15 -25.49,-61.38 -25.31,-62.20 -24.96,-62.77 -24.52,-62.42 -24.37,-61.66 -25.04,-60.56 -25.59,-60.52 -25.84,-60.87 -25.87,-61.15"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.14.31.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T14:31:00.000Z",
+   "vence": "2026-12-08T16:31:00.000Z",
+   "areas": "SALTA: ANTA - RIVADAVIA. CHACO: GRAL GUEMES.",
+   "poligonos": [
+    "-24.79,-62.75 -24.41,-63.27 -23.85,-63.02 -23.99,-62.38 -24.40,-62.33 -24.79,-62.75"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.14.09.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-08T14:09:00.000Z",
+   "vence": "2026-12-08T16:09:00.000Z",
+   "areas": "FORMOSA: PATINO.",
+   "poligonos": [
+    "-25.58,-59.61 -24.85,-60.37 -24.23,-59.65 -24.39,-59.42 -24.73,-58.92 -25.05,-58.93 -25.58,-59.61"
    ]
   },
   {
@@ -42,29 +68,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-08T13:00:00.000Z",
+   "hora": "2026-12-08T14:00:00.000Z",
    "estado": "Algo nublado",
    "visibilidad": "15 km",
-   "temp": 25.4,
-   "sensacion": null,
-   "humedad": 45,
-   "viento": 22,
-   "direccion": "Norte",
-   "presion": 954.6
+   "temp": 26.2,
+   "sensacion": 26.6,
+   "humedad": 48,
+   "viento": 7,
+   "direccion": "Oeste",
+   "presion": 954.1
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-08T13:00:00.000Z",
+   "hora": "2026-12-08T14:00:00.000Z",
    "estado": "Algo nublado",
    "visibilidad": "10 km",
-   "temp": 25.2,
-   "sensacion": null,
-   "humedad": 50,
-   "viento": 14,
-   "direccion": "Norte",
-   "presion": 962.6
+   "temp": 28.2,
+   "sensacion": 28.4,
+   "humedad": 46,
+   "viento": 11,
+   "direccion": "Noroeste",
+   "presion": 962
   }
  ],
  "notificaciones": {
