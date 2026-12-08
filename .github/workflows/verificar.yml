@@ -1,0 +1,35 @@
+name: Verificación semanal
+on:
+  schedule:
+    - cron: '23 10 * * 1'   # lunes 07:23 de Córdoba
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tareas/verificar.cjs
+      - .github/workflows/verificar.yml
+permissions:
+  contents: write
+concurrency:
+  group: verificar
+  cancel-in-progress: false
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Comparar el pronóstico con las mediciones del SMN
+        run: node tareas/verificar.cjs
+      - name: Guardar el resultado
+        run: |
+          git config user.name "clima-bot"
+          git config user.email "clima-bot@users.noreply.github.com"
+          git add verificacion/acierto.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar la verificación semanal"
+            for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 20; done
+          fi

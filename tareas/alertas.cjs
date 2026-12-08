@@ -91,6 +91,41 @@ async function pronostico(l) {
   return alertasPropias(all.filter(o => o.temp != null && o.t.slice(0, 13) >= ahora));
 }
 
+/* Mediciones por hora de las estaciones del SMN: datos abiertos, «Estado del tiempo presente» (un archivo por día, con el último registro de cada estación).
+   Línea: Estación;08-diciembre-2026;02:00;Cubierto;10 km;19.8;No se calcula; 81;Noroeste  7;962.6 /   — la hora es la oficial argentina (UTC-3). */
+const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+function leerMedido(txt, estaciones) {
+  const out = [];
+  txt.split(/\r?\n/).forEach(linea => {
+    const f = linea.split(';'); if (f.length < 10) return;
+    const e = estaciones.find(x => norm(x.archivo) === norm(f[0].trim())); if (!e) return;
+    const d = f[1].trim().toLowerCase().split('-'), mes = MESES.indexOf(d[1]), hm = f[2].trim();
+    if (d.length !== 3 || mes < 0 || !/^\d{1,2}:\d{2}$/.test(hm)) return;
+    const hora = new Date(d[2] + '-' + String(mes + 1).padStart(2, '0') + '-' + d[0].padStart(2, '0') + 'T' + hm.padStart(5, '0') + ':00-03:00');
+    if (isNaN(hora)) return;
+    const num = x => { const n = parseFloat(String(x).replace(',', '.')); return isNaN(n) ? null : n; };
+    const v = f[8].trim().replace(/\s+/g, ' '), mv = v.match(/^(.*?)\s*(\d+(?:[.,]\d+)?)$/);
+    out.push({ estacion: e.nombre, lat: e.lat, lon: e.lon, hora: hora.toISOString(), estado: f[3].trim(), visibilidad: f[4].trim(), temp: num(f[5]), sensacion: num(f[6]), humedad: num(f[7]),
+      viento: mv ? num(mv[2]) : (/calma/i.test(v) ? 0 : null), direccion: mv ? mv[1].trim() : (/calma/i.test(v) ? 'Calma' : v), presion: num(f[9]) });
+  });
+  return out;
+}
+async function medidoSMN() {
+  const ests = cfg.estacionesSMN || []; if (!ests.length) return null;
+  const fecha = ms => new Intl.DateTimeFormat('en-CA', { timeZone: cfg.zona || 'America/Argentina/Cordoba' }).format(new Date(ms)).replace(/-/g, '');
+  for (const dia of [fecha(Date.now()), fecha(Date.now() - 86400000)]) { /* pasada la medianoche el archivo del día puede no estar todavía */
+    const c = new AbortController(), t = setTimeout(() => c.abort(), 20000);
+    try {
+      const r = await fetch('https://ssl.smn.gob.ar/dpd/descarga_opendata.php?file=observaciones/tiepre' + dia + '.txt', { headers: { 'User-Agent': UA }, signal: c.signal });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const b = Buffer.from(await r.arrayBuffer()); let txt;
+      try { txt = new TextDecoder('utf-8', { fatal: true }).decode(b); } catch (e) { txt = new TextDecoder('latin1').decode(b); }
+      const m = leerMedido(txt, ests); if (m.length) return m;
+    } finally { clearTimeout(t); }
+  }
+  return [];
+}
+
 function horaLocal() { /* 'HH:MM' en la zona configurada */
   const p = new Intl.DateTimeFormat('en-GB', { timeZone: cfg.zona || 'America/Argentina/Cordoba', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date());
   return p.slice(0, 5);
@@ -161,13 +196,18 @@ const lista = xs => xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + '
   const limite = Date.now() - 4 * 86400000;
   for (const k in estado.notificados) if (new Date(estado.notificados[k]).getTime() < limite) delete estado.notificados[k];
 
+  /* mediciones del SMN para las estaciones configuradas; si falla la lectura quedan las anteriores, con su hora */
+  let medido = previo.medido || [];
+  try { const m = await medidoSMN(); if (m && m.length) medido = m; diag.medido = m ? (m.length ? 'ok' : 'sin datos') : 'sin estaciones'; } catch (e) { diag.medido = 'error: ' + e.message; }
+
   const enLugares = {}; lugares.forEach(l => { enLugares[l.nombre] = oficiales.filter(a => alcanza(a, l)).map(a => a.id); });
-  const nuevo = { lugares: lugares.map(l => l.nombre), oficiales, smnOk, enLugares, notificaciones: { dispositivos: push.dispositivos, clave: push.clave, registrados: estado.dispositivos },
+  const nuevo = { lugares: lugares.map(l => l.nombre), oficiales, smnOk, enLugares, medido, notificaciones: { dispositivos: push.dispositivos, clave: push.clave, registrados: estado.dispositivos },
     diagnostico: Object.assign(diag, { avisosPropios: Object.fromEntries(Object.entries(propias).map(([k, v]) => [k, v.map(a => a.id)])), envios: push.enviadas, erroresEnvio: push.errores }) };
-  const firma = o => JSON.stringify({ o: o.oficiales, s: o.smnOk, n: o.notificaciones, d: o.diagnostico });
+  const firma = o => JSON.stringify({ o: o.oficiales, s: o.smnOk, n: o.notificaciones, d: o.diagnostico, m: o.medido });
   const viejo = cfg.medirCorridas || (previo.actualizado ? Date.now() - new Date(previo.actualizado).getTime() > 55 * 60000 : true);
   if (cfg.medirCorridas) { estado.corridas = (estado.corridas || []).concat([[new Date().toISOString(), process.env.EVENTO || '']]).slice(-600); } /* registro para medir la regularidad del reloj de GitHub */
   if (viejo || firma(nuevo) !== firma(previo)) guardar('alertas.json', Object.assign({ actualizado: new Date().toISOString() }, nuevo));
   guardar('estado.json', estado);
   console.log(JSON.stringify({ oficiales: oficiales.length, enLugares, silencio, mensajes: mensajes.map(m => m.title), push, diag }));
 })().catch(e => { console.error(e); process.exit(1); });
+module.exports = { leerMedido };

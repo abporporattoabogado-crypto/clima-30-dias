@@ -28,5 +28,19 @@
  "contacto": "https://abporporattoabogado-crypto.github.io/clima-30-dias/",
  "alertasUrl": "https://raw.githubusercontent.com/abporporattoabogado-crypto/clima-30-dias/main/alertas.json",
  "version": 4,
- "medirCorridas": true
+ "medirCorridas": true,
+ "estacionesSMN": [
+  {
+   "archivo": "Córdoba",
+   "nombre": "Córdoba Aeropuerto",
+   "lat": -31.32,
+   "lon": -64.21
+  },
+  {
+   "archivo": "Córdoba Observatorio",
+   "nombre": "Córdoba Observatorio",
+   "lat": -31.417,
+   "lon": -64.183
+  }
+ ]
 }
