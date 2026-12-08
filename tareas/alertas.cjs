@@ -19,6 +19,22 @@ async function traer(url, ms) {
   try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: c.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.text(); }
   finally { clearTimeout(t); }
 }
+/* Trae un aviso y la hora real en que el SMN publicó el archivo (cabecera Last-Modified). */
+async function traerAviso(url) {
+  const c = new AbortController(), t = setTimeout(() => c.abort(), 15000);
+  try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: c.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); return { xml: await r.text(), publicado: r.headers.get('last-modified') }; }
+  finally { clearTimeout(t); }
+}
+/* El SMN escribe las horas de sus avisos en UTC pero las rotula como -03:00. Se detecta comparando la hora «sent»
+   con la hora real de publicación del archivo y se corrige el desfase (en horas enteras) en la emisión y en el vencimiento. */
+function corregirHoras(emitido, vence, publicado) {
+  const e = Date.parse(emitido); if (!isFinite(e)) return [emitido, vence, 0];
+  const p = Date.parse(publicado || '');
+  let h = isFinite(p) ? Math.round((e - p) / 3600000) : (e > Date.now() + 10 * 60000 ? Math.ceil((e - Date.now()) / 3600000) : 0);
+  if (h < 1 || h > 5) h = 0;
+  const mover = s => { const x = Date.parse(s); return isFinite(x) ? new Date(x - h * 3600000).toISOString() : s; };
+  return [mover(emitido), mover(vence), h];
+}
 const norm = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase();
 const limpio = s => (s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/\s+/g, ' ').trim();
 const etiqueta = (xml, n) => { const m = xml.match(new RegExp('<(?:cap:)?' + n + '>([\\s\\S]*?)</(?:cap:)?' + n + '>')); return m ? limpio(m[1]) : ''; };
@@ -44,11 +60,12 @@ async function canal(url, tipo) {
   const enlaces = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => etiqueta(m[1], 'link')).filter(u => /^https:\/\/ssl\.smn\.gob\.ar\//.test(u)).slice(0, 60);
   const out = [];
   for (const u of enlaces) {
-    let xml; try { xml = await traer(u, 15000); } catch (e) { continue; }
-    const id = etiqueta(xml, 'identifier') || u, emitido = etiqueta(xml, 'sent');
+    let xml, publicado; try { const r = await traerAviso(u); xml = r.xml; publicado = r.publicado; } catch (e) { continue; }
+    const id = etiqueta(xml, 'identifier') || u;
     const bloques = xml.split(/<(?:cap:)?info>/).slice(1);
     bloques.forEach((b, i) => {
-      const vence = etiqueta(b, 'expires');
+      const [emitido, vence, desfase] = corregirHoras(etiqueta(xml, 'sent'), etiqueta(b, 'expires'), publicado);
+      if (desfase) diag.desfaseHorasSMN = desfase;
       if (vence && new Date(vence) < new Date()) return;
       const titular = etiqueta(b, 'headline') || etiqueta(b, 'event');
       out.push({ id: id + (bloques.length > 1 ? '#' + i : ''), tipo, nivel: nivelDe(titular, etiqueta(b, 'severity')), titular, instruccion: etiqueta(b, 'instruction'),
