@@ -66,6 +66,23 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
 .resu{display:flex;flex-direction:column;gap:6px;color:var(--suave)}
 .resu button{text-align:left;padding:10px 16px;border:0;border-radius:14px;background:var(--sup);box-shadow:var(--sombra);color:var(--tinta)}
 .resu small{color:var(--suave);display:block}
+.cab-bot{display:flex;gap:8px;align-items:center;flex:none}
+.btn.ico{padding:10px;display:inline-flex}
+.btn.ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.btn.ico[aria-pressed="true"] svg{fill:var(--aviso);stroke:var(--aviso)}
+.favs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;margin:0 -2px;scrollbar-width:none}
+.favs::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:0;border-radius:999px;background:var(--sup);box-shadow:var(--sombra);font-weight:500;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--tinta);color:var(--bg)}
+.chip svg{width:13px;height:13px;display:block;fill:currentColor}
+.favadm{display:flex;flex-direction:column;gap:6px}
+.favadm .sub{margin:4px 2px 0}
+.favfila{display:flex;align-items:center;gap:8px;background:var(--sup);border-radius:14px;padding:8px 12px;box-shadow:var(--sombra)}
+.favfila>div{flex:1;min-width:0}
+.favfila b{display:block;font-weight:600}
+.favfila small{color:var(--suave)}
+.btn.mini{padding:6px 10px;font-size:13px;box-shadow:none;background:var(--zona)}
+.btn.mini:disabled{opacity:.55;cursor:default}
 .estado{display:flex;align-items:center;gap:8px;color:var(--suave);font-size:13px}
 .punto{width:8px;height:8px;border-radius:50%;background:var(--suave);flex:none}
 .punto.vivo{background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 22%,transparent)}.punto.mal{background:var(--peligro)}.punto.viejo{background:var(--aviso)}
@@ -222,14 +239,19 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
       <h1 id="lugar">Córdoba</h1>
       <div class="lugar-sub" id="lugar-sub">Córdoba, Argentina</div>
     </div>
-    <button class="btn" id="b-cambiar" type="button">Cambiar ciudad</button>
+    <div class="cab-bot">
+      <button class="btn ico" id="b-fav" type="button" aria-pressed="false" aria-label="Agregar a favoritas" title="Agregar a favoritas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg></button>
+      <button class="btn" id="b-cambiar" type="button">Cambiar</button>
+    </div>
   </div>
+  <div class="favs oculto" id="favs" aria-label="Ciudades favoritas"></div>
   <form class="busca oculto" id="f-busca" autocomplete="off">
     <input id="q" type="search" placeholder="Ciudad o localidad" aria-label="Buscar ciudad">
     <button class="btn pri" type="submit">Buscar</button>
     <button class="btn" type="button" id="b-geo">Mi ubicación</button>
   </form>
   <div class="resu" id="resu"></div>
+  <div class="favadm oculto" id="favadm"></div>
   <div class="estado"><span class="punto" id="punto"></span><span id="estado">Cargando el pronóstico…</span>
     <button class="btn" id="b-act" type="button">Actualizar</button></div>
 </header>
@@ -469,8 +491,30 @@ function pronostico(p){
   return pedir(FOR+c+'&current='+cur+',precipitation,cloud_cover&hourly='+hor+',cape,cloud_cover&daily=uv_index_max,sunrise,sunset')
     .catch(e=>{if(e.status===400)return pedir(FOR+c+'&current='+cur+'&hourly='+hor+'&daily=uv_index_max');throw e})}
 
-function guardar(){try{localStorage.setItem(LS,JSON.stringify({place:st.place,ens:st.raw.ens,fo:st.raw.fo,stamp:st.stamp}))}catch(e){}}
-function leer(){try{const j=JSON.parse(localStorage.getItem(LS));return j&&j.place&&(j.ens||j.fo)?j:null}catch(e){return null}}
+const clave=p=>'clima30.c:'+(+p.lat).toFixed(2)+','+(+p.lon).toFixed(2), igual=(a,b)=>!!a&&!!b&&clave(a)===clave(b);
+const FV={lista:[],principal:null}, MAXFAV=8;
+function limpiar(){try{const vivos=FV.lista.map(clave).concat(clave(st.place));Object.keys(localStorage).forEach(k=>{if(k.indexOf('clima30.c:')===0&&vivos.indexOf(k)<0)localStorage.removeItem(k)})}catch(e){}}
+function guardar(){const dato=JSON.stringify({ens:st.raw.ens,fo:st.raw.fo,stamp:st.stamp});
+  try{localStorage.setItem(clave(st.place),dato)}catch(e){try{limpiar();localStorage.setItem(clave(st.place),dato)}catch(x){}}
+  try{localStorage.setItem('clima30.ult',JSON.stringify(st.place))}catch(e){}}
+function leer(){try{const j=JSON.parse(localStorage.getItem(clave(st.place)));return j&&(j.ens||j.fo)?j:null}catch(e){return null}}
+function favLeer(){try{const j=JSON.parse(localStorage.getItem('clima30.fav'));if(j&&Array.isArray(j.lista)){FV.lista=j.lista.filter(p=>p&&p.lat!=null&&p.lon!=null&&p.name);FV.principal=j.principal||null;return}}catch(e){}
+  FV.lista=[DEF];FV.principal=clave(DEF)}
+function favGuardar(){try{localStorage.setItem('clima30.fav',JSON.stringify(FV))}catch(e){}limpiar()}
+const CASA='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.2L.8 5.6h1.5v5h2.7V7.4h2v3.2h2.7v-5h1.5z"/></svg>';
+function favPintar(){
+  const box=$('#favs');box.textContent='';
+  FV.lista.forEach(p=>{const b=E('button','chip','',box);b.type='button';b.setAttribute('aria-pressed',igual(p,st.place)?'true':'false');
+    if(clave(p)===FV.principal){const c=E('span','','',b);c.innerHTML=CASA;c.title='Ciudad principal'}
+    b.appendChild(document.createTextNode(p.name));b.addEventListener('click',()=>{if(!igual(p,st.place))ir(p)})});
+  mostrar('#favs',FV.lista.length>0);
+  const es=FV.lista.some(p=>igual(p,st.place)),bf=$('#b-fav'),t=es?'Quitar de favoritas':'Agregar a favoritas';
+  bf.setAttribute('aria-pressed',es?'true':'false');bf.title=t;bf.setAttribute('aria-label',t);
+  const adm=$('#favadm');adm.textContent='';if(!FV.lista.length)return;
+  E('p','sub','Favoritas · se guardan en este dispositivo',adm);
+  FV.lista.forEach((p,i)=>{const r=E('div','favfila','',adm),d=E('div','','',r),esP=clave(p)===FV.principal;E('b','',p.name,d);E('small','',p.sub||'',d);
+    const pr=E('button','btn mini',esP?'Principal':'Hacer principal',r);pr.type='button';pr.disabled=esP;pr.addEventListener('click',()=>{FV.principal=clave(p);favGuardar();favPintar()});
+    const q=E('button','btn mini','Quitar',r);q.type='button';q.addEventListener('click',()=>{FV.lista.splice(i,1);if(esP)FV.principal=FV.lista[0]?clave(FV.lista[0]):null;favGuardar();favPintar()})})}
 function estado(cls,txt){$('#punto').className='punto '+cls;$('#estado').textContent=txt}
 function hora(t){const d=new Date(t),hoy=new Date(),h=d.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
   return(d.toDateString()===hoy.toDateString()?'hoy ':d.getDate()+'/'+(d.getMonth()+1)+' ')+h}
@@ -483,7 +527,7 @@ function aplicar(ens,fo){st.raw={ens,fo};st.days=procesar(ens);const r=procHoras
 const hay=()=>st.days.length>0||st.h.length>0;
 
 function cargar(forzar){
-  const cache=leer(),mismo=cache&&cache.place.lat===st.place.lat&&cache.place.lon===st.place.lon;
+  const cache=leer(),mismo=!!cache;
   if(mismo&&!hay()){st.stamp=cache.stamp;aplicar(cache.ens,cache.fo);if(hay()){pintar();estado('viejo','Datos guardados de '+hora(st.stamp))}}
   if(mismo&&!forzar&&hay()&&Date.now()-cache.stamp<FRESCO){estado('vivo','Actualizado '+hora(st.stamp)+proxima());return}
   if(ocupado)return;ocupado=true;ultInt=Date.now();
@@ -853,8 +897,13 @@ document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',(
   st.range=+b.dataset.r;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
   if(st.days.length){st.animar=true;if(st.sel>=vista().length)st.sel=0;claves();graficos();lista();lecturas();uv();st.animar=false}}));
 $('#b-act').addEventListener('click',()=>{st.animar=true;cargar(true)});
-$('#b-cambiar').addEventListener('click',()=>{$('#f-busca').classList.toggle('oculto');$('#resu').textContent='';if(!$('#f-busca').classList.contains('oculto'))$('#q').focus()});
-function ir(p){st.place=p;st.days=[];st.h=[];st.hoyH=[];st.uvd=[];st.cur=null;st.sel=0;st.animar=true;$('#f-busca').classList.add('oculto');$('#resu').textContent='';$('#lugar').textContent=p.name;$('#lugar-sub').textContent=p.sub||'';cargar(true)}
+$('#b-cambiar').addEventListener('click',()=>{const ab=$('#f-busca').classList.toggle('oculto');$('#favadm').classList.toggle('oculto',ab);$('#resu').textContent='';if(!ab)$('#q').focus()});
+$('#b-fav').addEventListener('click',()=>{const i=FV.lista.findIndex(p=>igual(p,st.place));
+  if(i>=0){const eraP=clave(FV.lista[i])===FV.principal;FV.lista.splice(i,1);if(eraP)FV.principal=FV.lista[0]?clave(FV.lista[0]):null}
+  else if(FV.lista.length>=MAXFAV){$('#resu').textContent='Ya tiene '+MAXFAV+' favoritas. Quite alguna desde «Cambiar» para agregar otra.';return}
+  else{FV.lista.push({name:st.place.name,sub:st.place.sub||'',lat:st.place.lat,lon:st.place.lon});if(!FV.principal)FV.principal=clave(st.place)}
+  favGuardar();favPintar()});
+function ir(p){st.place=p;st.days=[];st.h=[];st.hoyH=[];st.uvd=[];st.cur=null;st.raw=null;st.stamp=0;st.sel=0;st.animar=true;$('#f-busca').classList.add('oculto');$('#favadm').classList.add('oculto');$('#resu').textContent='';$('#lugar').textContent=p.name;$('#lugar-sub').textContent=p.sub||'';try{localStorage.setItem('clima30.ult',JSON.stringify(p))}catch(e){}favPintar();cargar(false)}
 $('#f-busca').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').value.trim(),box=$('#resu');if(q.length<2)return;box.textContent='Buscando…';
   pedir(GEO+'?name='+encodeURIComponent(q)+'&count=6&language=es').then(j=>{box.textContent='';
     if(!j.results||!j.results.length){box.textContent='No se encontró ninguna localidad con ese nombre.';return}
@@ -874,8 +923,12 @@ setInterval(tic,60*1000);document.addEventListener('visibilitychange',tic);windo
 if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 if(location.protocol!=='file:')fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{if(!c)return;AL.cfg=c;traerAlertas();setInterval(traerAlertas,5*60*1000);notifIni();if(hay())alertas()}).catch(()=>{});
 
-const c0=leer();if(c0)st.place=c0.place;
-cargar(false);
+favLeer();
+try{const v=JSON.parse(localStorage.getItem(LS));if(v&&v.place){localStorage.setItem('clima30.ult',JSON.stringify(v.place));localStorage.removeItem(LS)}}catch(e){}
+let ini=FV.lista.find(p=>clave(p)===FV.principal)||null;
+if(!ini){try{ini=JSON.parse(localStorage.getItem('clima30.ult'))}catch(e){}}
+if(ini&&ini.lat!=null&&ini.lon!=null)st.place=ini;
+favPintar();cargar(false);
 })();
 </script>
 </body>
