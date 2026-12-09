@@ -1,10 +1,49 @@
 {
- "actualizado": "2026-12-09T04:20:46.784Z",
+ "actualizado": "2026-12-09T05:59:49.378Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.05.27.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T05:27:00.000Z",
+   "vence": "2026-12-09T08:27:00.000Z",
+   "areas": "CATAMARCA: ANCASTI - CAPAYAN - LA PAZ. LA RIOJA: CHAMICAL - GRAL BELGRANO - GRAL OCAMPO - GRAL SAN MARTIN - LA RIOJA. CORDOBA: CRUZ DEL EJE - ISCHILIN - MINAS - POCHO - SAN ALBERTO - SAN JAVIER - TULUMBA.",
+   "poligonos": [
+    "-29.03,-66.46 -29.56,-66.90 -29.99,-66.36 -30.96,-66.19 -31.85,-66.09 -31.83,-65.58 -32.12,-65.05 -30.07,-64.57 -29.68,-64.86 -29.19,-65.06 -29.03,-66.46"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.05.43.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T05:43:00.000Z",
+   "vence": "2026-12-09T07:43:00.000Z",
+   "areas": "BUENOS AIRES: BAHIA BLANCA - CORONEL ROSALES - PUAN - TORNQUIST - VILLARINO.",
+   "poligonos": [
+    "-38.10,-63.24 -39.01,-63.08 -39.16,-62.80 -39.17,-62.36 -38.79,-62.41 -39.00,-61.69 -38.42,-61.87 -37.86,-63.20 -38.10,-63.24"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.04.27.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T04:27:00.000Z",
+   "vence": "2026-12-09T06:27:00.000Z",
+   "areas": "BUENOS AIRES: A. GONZALES CHAVES - ADOLFO ALSINA - AZUL - BENITO JUAREZ - CNEL SUAREZ - CREL PRINGLES - GRAL LAMADRID - GUAMINI - LAPRIDA - OLAVARRIA - PUAN - SAAVEDRA.",
+   "poligonos": [
+    "-37.33,-62.69 -37.70,-62.58 -37.68,-61.92 -37.83,-60.85 -38.03,-60.00 -37.57,-59.39 -37.19,-60.80 -37.17,-62.09 -37.33,-62.69"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.09.04.12.00",
    "tipo": "aviso",
@@ -30,71 +69,6 @@
    "poligonos": [
     "-35.92,-64.41 -36.48,-64.44 -36.71,-63.44 -35.95,-63.43 -35.92,-64.41"
    ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.03.47.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T03:47:00.000Z",
-   "vence": "2026-12-09T05:47:00.000Z",
-   "areas": "BUENOS AIRES: BAHIA BLANCA - CORONEL ROSALES - PUAN - TORNQUIST - VILLARINO. LA PAMPA: CALEU CALEU - HUCAL.",
-   "poligonos": [
-    "-38.08,-64.36 -39.07,-63.79 -38.99,-62.42 -38.77,-62.39 -38.91,-61.98 -38.17,-61.84 -38.09,-62.94 -38.08,-64.36"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.03.27.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T03:27:00.000Z",
-   "vence": "2026-12-09T05:27:00.000Z",
-   "areas": "LA RIOJA: CASTRO BARROS - LA RIOJA - SANAGASTA.",
-   "poligonos": [
-    "-28.82,-66.92 -29.29,-67.08 -29.75,-66.62 -29.61,-66.08 -29.20,-65.88 -28.81,-66.86 -28.82,-66.92"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.03.10.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T03:10:00.000Z",
-   "vence": "2026-12-09T05:10:00.000Z",
-   "areas": "CORDOBA: GRAL SAN MARTIN - JUAREZ CELMAN - RIO CUARTO - TERCERO ARRIBA.",
-   "poligonos": [
-    "-32.72,-64.90 -33.16,-65.00 -33.64,-64.59 -33.54,-63.31 -32.96,-63.23 -32.51,-63.41 -32.64,-64.48 -32.72,-64.90"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.02.48.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T02:48:00.000Z",
-   "vence": "2026-12-09T04:48:00.000Z",
-   "areas": "LA PAMPA: CHAPALEUFU - MARACO - PARERA - REALICO - TRENEL.",
-   "poligonos": [
-    "-35.16,-64.82 -35.71,-64.88 -35.80,-63.45 -35.45,-63.47 -35.06,-63.47 -35.16,-64.82"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.02.38.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T02:38:00.000Z",
-   "vence": "2026-12-09T04:38:00.000Z",
-   "areas": "BUENOS AIRES: A. GONZALES CHAVES - CNEL DORREGO - CNEL SUAREZ - CREL PRINGLES - GRAL LAMADRID - LAPRIDA - TRES ARROYOS.",
-   "poligonos": [
-    "-37.42,-62.21 -37.86,-61.83 -38.21,-61.54 -38.45,-61.31 -38.85,-61.01 -38.65,-59.94 -37.96,-60.50 -37.46,-61.12 -37.38,-61.41 -37.42,-62.21"
-   ]
   }
  ],
  "smnOk": true,
@@ -107,29 +81,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-09T04:00:00.000Z",
-   "estado": "Parcialmente nublado",
-   "visibilidad": "15 km",
-   "temp": 21.7,
+   "hora": "2026-12-09T05:00:00.000Z",
+   "estado": "Nublado",
+   "visibilidad": "12 km",
+   "temp": 20.6,
    "sensacion": null,
-   "humedad": 76,
-   "viento": 11,
-   "direccion": "Norte",
-   "presion": 952.5
+   "humedad": 88,
+   "viento": 5,
+   "direccion": "Sudoeste",
+   "presion": 952.2
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-09T04:00:00.000Z",
-   "estado": "Parcialmente nublado",
+   "hora": "2026-12-09T05:00:00.000Z",
+   "estado": "Cubierto",
    "visibilidad": "10 km",
-   "temp": 21.4,
+   "temp": 21.2,
    "sensacion": null,
-   "humedad": 80,
-   "viento": 5,
-   "direccion": "Este",
-   "presion": 960.1
+   "humedad": 81,
+   "viento": 3,
+   "direccion": "Norte",
+   "presion": 960.2
   }
  ],
  "notificaciones": {
