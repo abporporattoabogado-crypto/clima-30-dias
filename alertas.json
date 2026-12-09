@@ -1,10 +1,49 @@
 {
- "actualizado": "2026-12-09T01:53:49.572Z",
+ "actualizado": "2026-12-09T02:57:08.855Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.02.48.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T02:48:00.000Z",
+   "vence": "2026-12-09T04:48:00.000Z",
+   "areas": "LA PAMPA: CHAPALEUFU - MARACO - PARERA - REALICO - TRENEL.",
+   "poligonos": [
+    "-35.16,-64.82 -35.71,-64.88 -35.80,-63.45 -35.45,-63.47 -35.06,-63.47 -35.16,-64.82"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.02.38.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T02:38:00.000Z",
+   "vence": "2026-12-09T04:38:00.000Z",
+   "areas": "BUENOS AIRES: A. GONZALES CHAVES - CNEL DORREGO - CNEL SUAREZ - CREL PRINGLES - GRAL LAMADRID - LAPRIDA - TRES ARROYOS.",
+   "poligonos": [
+    "-37.42,-62.21 -37.86,-61.83 -38.21,-61.54 -38.45,-61.31 -38.85,-61.01 -38.65,-59.94 -37.96,-60.50 -37.46,-61.12 -37.38,-61.41 -37.42,-62.21"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.01.57.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T01:57:00.000Z",
+   "vence": "2026-12-09T03:57:00.000Z",
+   "areas": "LA RIOJA: GRAL JUAN F. QUIROGA - GRAL OCAMPO - GRAL SAN MARTIN - ROSARIO V. PENALOZA. SAN JUAN: VALLE FERTIL.",
+   "poligonos": [
+    "-30.59,-67.65 -31.04,-67.36 -31.57,-65.84 -30.84,-65.75 -30.73,-66.72 -30.57,-66.88 -30.59,-67.65"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.09.01.06.00",
    "tipo": "aviso",
@@ -29,58 +68,6 @@
    "areas": "BUENOS AIRES: BAHIA BLANCA - CNEL DORREGO - CNEL SUAREZ - CORONEL ROSALES - CREL PRINGLES - MONTE HERMOSO - SAAVEDRA - TORNQUIST.",
    "poligonos": [
     "-37.86,-62.49 -38.82,-62.17 -38.99,-61.78 -39.02,-60.97 -38.94,-60.52 -38.54,-60.75 -38.04,-61.41 -37.80,-62.16 -37.86,-62.49"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.00.56.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T00:56:00.000Z",
-   "vence": "2026-12-09T02:56:00.000Z",
-   "areas": "BUENOS AIRES: A. GONZALES CHAVES - BENITO JUAREZ - LOBERIA - NECOCHEA - SAN CAYETANO - TANDIL - TRES ARROYOS.",
-   "poligonos": [
-    "-38.04,-60.10 -38.78,-59.55 -38.48,-58.29 -37.82,-58.64 -37.70,-60.00 -38.04,-60.10"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.00.32.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T00:32:00.000Z",
-   "vence": "2026-12-09T02:32:00.000Z",
-   "areas": "SALTA: GRAL JOSE DE S. MARTIN - IRUYA - ORAN - SANTA VICTORIA.",
-   "poligonos": [
-    "-22.21,-64.56 -22.50,-65.14 -23.35,-64.62 -23.36,-63.56 -22.23,-63.72 -22.18,-64.05 -22.82,-64.32 -22.49,-64.43 -22.21,-64.56"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.00.18.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T00:18:00.000Z",
-   "vence": "2026-12-09T02:18:00.000Z",
-   "areas": "MENDOZA: GODOY CRUZ - GUAYMALLEN - JUNIN - LA PAZ - LAS HERAS - LAVALLE - LUJAN DE CUYO - MAIPU - MENDOZA - RIVADAVIA - SAN CARLOS - SAN MARTIN - SANTA ROSA - TUNUYAN - TUPUNGATO.",
-   "poligonos": [
-    "-32.18,-68.44 -33.71,-69.56 -34.08,-68.29 -34.03,-67.05 -33.09,-67.26 -32.45,-67.38 -32.26,-67.59 -32.16,-68.13 -32.18,-68.44"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.08.23.56.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-08T23:56:00.000Z",
-   "vence": "2026-12-09T01:56:00.000Z",
-   "areas": "SAN LUIS: CNEL PRINGLES - GRAL PEDERNERA.",
-   "poligonos": [
-    "-33.04,-66.10 -34.62,-66.00 -34.64,-65.13 -33.05,-65.16 -33.04,-66.10"
    ]
   }
  ],
