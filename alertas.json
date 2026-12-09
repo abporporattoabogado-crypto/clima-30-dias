@@ -1,10 +1,23 @@
 {
- "actualizado": "2026-12-09T05:59:49.378Z",
+ "actualizado": "2026-12-09T07:44:10.776Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.06.08.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T06:08:00.000Z",
+   "vence": "2026-12-09T09:08:00.000Z",
+   "areas": "CORDOBA: CALAMUCHITA - COLON - CORDOBA - CRUZ DEL EJE - ISCHILIN - JUAREZ CELMAN - PUNILLA - RIO CUARTO - RIO PRIMERO - RIO SEGUNDO - SAN ALBERTO - SAN JAVIER - SANTA MARIA - TERCERO ARRIBA - TOTORAL - TULUMBA.",
+   "poligonos": [
+    "-30.08,-64.54 -30.42,-62.94 -32.76,-63.83 -32.66,-64.79 -32.13,-64.89 -32.16,-65.03 -30.08,-64.54"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.09.05.27.00",
    "tipo": "aviso",
@@ -19,91 +32,56 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.05.43.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T05:43:00.000Z",
-   "vence": "2026-12-09T07:43:00.000Z",
-   "areas": "BUENOS AIRES: BAHIA BLANCA - CORONEL ROSALES - PUAN - TORNQUIST - VILLARINO.",
-   "poligonos": [
-    "-38.10,-63.24 -39.01,-63.08 -39.16,-62.80 -39.17,-62.36 -38.79,-62.41 -39.00,-61.69 -38.42,-61.87 -37.86,-63.20 -38.10,-63.24"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.04.27.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.06.01.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T04:27:00.000Z",
-   "vence": "2026-12-09T06:27:00.000Z",
-   "areas": "BUENOS AIRES: A. GONZALES CHAVES - ADOLFO ALSINA - AZUL - BENITO JUAREZ - CNEL SUAREZ - CREL PRINGLES - GRAL LAMADRID - GUAMINI - LAPRIDA - OLAVARRIA - PUAN - SAAVEDRA.",
+   "emitido": "2026-12-09T06:01:00.000Z",
+   "vence": "2026-12-09T08:01:00.000Z",
+   "areas": "BUENOS AIRES: ADOLFO ALSINA - CNEL SUAREZ - DAIREAUX - GRAL LAMADRID - GUAMINI - OLAVARRIA - SALLIQUELO - TRES LOMAS. LA PAMPA: ATREUCO - CATRILO.",
    "poligonos": [
-    "-37.33,-62.69 -37.70,-62.58 -37.68,-61.92 -37.83,-60.85 -38.03,-60.00 -37.57,-59.39 -37.19,-60.80 -37.17,-62.09 -37.33,-62.69"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.04.12.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T04:12:00.000Z",
-   "vence": "2026-12-09T06:12:00.000Z",
-   "areas": "LA RIOJA: GRAL JUAN F. QUIROGA - GRAL OCAMPO - GRAL SAN MARTIN - ROSARIO V. PENALOZA. SAN JUAN: VALLE FERTIL.",
-   "poligonos": [
-    "-30.50,-67.73 -31.06,-67.34 -31.42,-66.41 -31.54,-65.82 -31.03,-65.83 -30.79,-65.70 -30.77,-66.59 -30.50,-67.73"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.04.00.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T04:00:00.000Z",
-   "vence": "2026-12-09T06:00:00.000Z",
-   "areas": "LA PAMPA: CATRILO - CONHELO - QUEMU QUEMU - SANTA ROSA.",
-   "poligonos": [
-    "-35.92,-64.41 -36.48,-64.44 -36.71,-63.44 -35.95,-63.43 -35.92,-64.41"
+    "-37.21,-63.87 -37.26,-62.85 -37.13,-61.49 -37.16,-60.81 -36.65,-60.86 -36.65,-62.63 -36.60,-63.54 -36.60,-63.71 -37.21,-63.87"
    ]
   }
  ],
  "smnOk": true,
  "enLugares": {
-  "Río Ceballos": [],
-  "Córdoba": []
+  "Río Ceballos": [
+   "urn:oid:2.49.0.1.32.0.2026.12.09.06.08.00"
+  ],
+  "Córdoba": [
+   "urn:oid:2.49.0.1.32.0.2026.12.09.06.08.00"
+  ]
  },
  "medido": [
   {
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-09T05:00:00.000Z",
-   "estado": "Nublado",
-   "visibilidad": "12 km",
-   "temp": 20.6,
+   "hora": "2026-12-09T07:00:00.000Z",
+   "estado": "Nublado con tormenta",
+   "visibilidad": "5 km",
+   "temp": 19.5,
    "sensacion": null,
-   "humedad": 88,
-   "viento": 5,
-   "direccion": "Sudoeste",
-   "presion": 952.2
+   "humedad": 91,
+   "viento": 11,
+   "direccion": "Norte",
+   "presion": 950.2
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-09T05:00:00.000Z",
-   "estado": "Cubierto",
-   "visibilidad": "10 km",
-   "temp": 21.2,
+   "hora": "2026-12-09T07:00:00.000Z",
+   "estado": "Cubierto con tormenta",
+   "visibilidad": "5 km",
+   "temp": 21,
    "sensacion": null,
-   "humedad": 81,
+   "humedad": 91,
    "viento": 3,
    "direccion": "Norte",
-   "presion": 960.2
+   "presion": 958.2
   }
  ],
  "notificaciones": {
@@ -121,10 +99,12 @@
   "pronostico": "ok",
   "medido": "ok",
   "avisosPropios": {
-   "Río Ceballos": [],
+   "Río Ceballos": [
+    "tormenta-2026-12-09"
+   ],
    "Córdoba": []
   },
-  "envios": 0,
+  "envios": 2,
   "erroresEnvio": []
  }
 }
