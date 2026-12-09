@@ -1,34 +1,21 @@
 {
- "actualizado": "2026-12-09T16:26:15.298Z",
+ "actualizado": "2026-12-09T17:55:48.895Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.15.38.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.17.31.00",
    "tipo": "aviso",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T15:38:00.000Z",
-   "vence": "2026-12-09T16:38:00.000Z",
-   "areas": "CHACO: 2 DE ABRIL - FRAY J. MARIA DE ORO - MAYOR L. J. FONTANA - TAPENAGA. SANTA FE: 9 DE JULIO - GRAL OBLIGADO - VERA.",
+   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T17:31:00.000Z",
+   "vence": "2026-12-09T19:31:00.000Z",
+   "areas": "CORRIENTES: CONCEPCION - CURUZU CUATIA - ITUZAINGO - MERCEDES - PASO DE LOS LIBRES - SAN MARTIN.",
    "poligonos": [
-    "-28.83,-60.35 -27.78,-61.43 -27.77,-61.23 -27.67,-61.05 -27.66,-60.65 -28.75,-59.20 -28.83,-60.35"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.14.38.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T14:38:00.000Z",
-   "vence": "2026-12-09T16:38:00.000Z",
-   "areas": "SANTA FE: GRAL OBLIGADO - VERA.",
-   "poligonos": [
-    "-29.34,-60.73 -28.85,-60.66 -28.76,-59.20 -29.01,-59.24 -29.14,-59.49 -29.35,-59.61 -29.34,-60.73"
+    "-29.65,-58.47 -28.57,-58.20 -28.55,-57.26 -29.74,-57.53 -29.65,-58.47"
    ]
   }
  ],
@@ -42,29 +29,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-09T15:00:00.000Z",
+   "hora": "2026-12-09T17:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 23,
+   "temp": 24,
    "sensacion": null,
-   "humedad": 60,
-   "viento": 24,
+   "humedad": 56,
+   "viento": 18,
    "direccion": "Sur",
-   "presion": 951.4
+   "presion": 951.7
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-09T15:00:00.000Z",
-   "estado": "Algo nublado",
+   "hora": "2026-12-09T17:00:00.000Z",
+   "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 23.7,
+   "temp": 24.6,
    "sensacion": null,
-   "humedad": 62,
-   "viento": 18,
-   "direccion": "Sur",
-   "presion": 959.6
+   "humedad": 66,
+   "viento": 14,
+   "direccion": "Sudeste",
+   "presion": 959.4
   }
  ],
  "notificaciones": {
