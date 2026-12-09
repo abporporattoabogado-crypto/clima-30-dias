@@ -1,10 +1,24 @@
 {
- "actualizado": "2026-12-09T12:57:45.202Z",
+ "actualizado": "2026-12-09T14:51:29.518Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
- "oficiales": [],
+ "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.14.38.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T14:38:00.000Z",
+   "vence": "2026-12-09T16:38:00.000Z",
+   "areas": "SANTA FE: GRAL OBLIGADO - VERA.",
+   "poligonos": [
+    "-29.34,-60.73 -28.85,-60.66 -28.76,-59.20 -29.01,-59.24 -29.14,-59.49 -29.35,-59.61 -29.34,-60.73"
+   ]
+  }
+ ],
  "smnOk": true,
  "enLugares": {
   "Río Ceballos": [],
@@ -29,15 +43,15 @@
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-09T11:00:00.000Z",
-   "estado": "Cubierto con tormenta en la hora anterior",
+   "hora": "2026-12-09T12:00:00.000Z",
+   "estado": "Cubierto",
    "visibilidad": "10 km",
-   "temp": 16.6,
+   "temp": 17.4,
    "sensacion": null,
-   "humedad": 93,
-   "viento": 3,
-   "direccion": "Noreste",
-   "presion": 958.6
+   "humedad": 90,
+   "viento": 5,
+   "direccion": "Norte",
+   "presion": 959.8
   }
  ],
  "notificaciones": {
@@ -51,9 +65,9 @@
  "diagnostico": {
   "desfaseHorasSMN": 3,
   "smnAvisos": "ok",
-  "smnAlertas": "error: HTTP 503",
+  "smnAlertas": "ok",
   "pronostico": "ok",
-  "medido": "error: HTTP 503",
+  "medido": "ok",
   "avisosPropios": {
    "Río Ceballos": [],
    "Córdoba": []
