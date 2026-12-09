@@ -1,63 +1,10 @@
 {
- "actualizado": "2026-12-09T11:24:27.658Z",
+ "actualizado": "2026-12-09T12:57:45.202Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
- "oficiales": [
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.10.54.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T10:54:00.000Z",
-   "vence": "2026-12-09T12:54:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: CHOYA - OJO DE AGUA. CATAMARCA: LA PAZ.",
-   "poligonos": [
-    "-29.53,-64.87 -29.17,-64.91 -29.09,-64.42 -29.46,-64.38 -29.53,-64.87"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.10.31.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T10:31:00.000Z",
-   "vence": "2026-12-09T12:31:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: MITRE - OJO DE AGUA - QUEBRACHOS - RIVADAVIA. SANTA FE: CASTELLANOS - SAN MARTIN. CORDOBA: RIO SECO - SAN JUSTO - SOBREMONTE - TULUMBA.",
-   "poligonos": [
-    "-31.83,-62.37 -30.65,-62.96 -29.78,-64.03 -29.53,-63.25 -30.36,-62.25 -31.67,-61.65 -31.83,-62.37"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.10.05.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T10:05:00.000Z",
-   "vence": "2026-12-09T12:05:00.000Z",
-   "areas": "CATAMARCA: CAPAYAN - LA PAZ. LA RIOJA: CHAMICAL - LA RIOJA.",
-   "poligonos": [
-    "-30.00,-65.95 -29.19,-66.33 -29.19,-65.83 -29.25,-65.83 -29.30,-65.73 -29.93,-65.47 -30.00,-65.95"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.10.26.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-09T10:26:00.000Z",
-   "vence": "2026-12-09T11:26:00.000Z",
-   "areas": "CATAMARCA: ANCASTI - CAPAYAN.",
-   "poligonos": [
-    "-29.23,-65.81 -29.08,-65.80 -28.88,-65.00 -29.05,-64.88 -29.17,-64.90 -29.28,-65.71 -29.23,-65.81"
-   ]
-  }
- ],
+ "oficiales": [],
  "smnOk": true,
  "enLugares": {
   "Río Ceballos": [],
@@ -104,13 +51,11 @@
  "diagnostico": {
   "desfaseHorasSMN": 3,
   "smnAvisos": "ok",
-  "smnAlertas": "ok",
+  "smnAlertas": "error: HTTP 503",
   "pronostico": "ok",
-  "medido": "ok",
+  "medido": "error: HTTP 503",
   "avisosPropios": {
-   "Río Ceballos": [
-    "tormenta-2026-12-09"
-   ],
+   "Río Ceballos": [],
    "Córdoba": []
   },
   "envios": 0,
