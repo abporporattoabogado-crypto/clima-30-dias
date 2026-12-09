@@ -1,10 +1,36 @@
 {
- "actualizado": "2026-12-09T17:55:48.895Z",
+ "actualizado": "2026-12-09T18:51:48.643Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.18.15.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T18:15:00.000Z",
+   "vence": "2026-12-09T20:15:00.000Z",
+   "areas": "BUENOS AIRES: NECOCHEA - SAN CAYETANO.",
+   "poligonos": [
+    "-38.73,-59.24 -38.04,-59.52 -38.01,-59.13 -38.60,-58.75 -38.73,-59.24"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.18.36.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-09T18:36:00.000Z",
+   "vence": "2026-12-09T19:36:00.000Z",
+   "areas": "CORRIENTES: CURUZU CUATIA - MERCEDES - MONTE CASEROS - PASO DE LOS LIBRES - SAN MARTIN.",
+   "poligonos": [
+    "-30.19,-58.29 -29.14,-57.59 -29.29,-56.64 -30.40,-57.71 -30.19,-58.29"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.09.17.31.00",
    "tipo": "aviso",
@@ -29,29 +55,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-09T17:00:00.000Z",
+   "hora": "2026-12-09T18:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
    "temp": 24,
    "sensacion": null,
-   "humedad": 56,
+   "humedad": 58,
    "viento": 18,
    "direccion": "Sur",
-   "presion": 951.7
+   "presion": 950.9
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-09T17:00:00.000Z",
+   "hora": "2026-12-09T18:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 24.6,
+   "temp": 25.6,
    "sensacion": null,
-   "humedad": 66,
-   "viento": 14,
-   "direccion": "Sudeste",
-   "presion": 959.4
+   "humedad": 60,
+   "viento": 11,
+   "direccion": "Sur",
+   "presion": 958.8
   }
  ],
  "notificaciones": {
