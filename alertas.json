@@ -1,21 +1,34 @@
 {
- "actualizado": "2026-12-10T04:14:58.912Z",
+ "actualizado": "2026-12-10T05:59:51.258Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.02.11.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.04.59.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR LLUVIAS INTENSAS",
    "instruccion": "No saques la basura. Alejate de zonas inundables y no ingreses en calles anegadas. Retirá los objetos que impidan que el agua escurra. Desconectá los electrodomésticos y corta el suministro eléctrico si ingresa agua.",
-   "emitido": "2026-12-10T02:11:00.000Z",
-   "vence": "2026-12-10T05:11:00.000Z",
-   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - DOLORES - GRAL ALVARADO - GRAL GUIDO - GRAL J MADARIAGA - GRAL LAVALLE - GRAL PUEYRREDON - MAIPU - MAR CHIQUITA - PARTIDO DE LA COSTA - PILA - PINAMAR - TORDILLO - VILLA GESELL.",
+   "emitido": "2026-12-10T04:59:00.000Z",
+   "vence": "2026-12-10T07:59:00.000Z",
+   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - GRAL ALVARADO - GRAL GUIDO - GRAL J MADARIAGA - GRAL PUEYRREDON - LOBERIA - MAIPU - MAR CHIQUITA - TANDIL - VILLA GESELL.",
    "poligonos": [
-    "-36.14,-57.30 -36.44,-58.19 -36.63,-58.61 -37.17,-58.47 -37.87,-58.15 -38.30,-57.90 -38.11,-57.59 -37.96,-57.54 -37.82,-57.54 -37.28,-56.97 -36.86,-56.70 -36.34,-56.74 -36.34,-57.06 -36.14,-57.30"
+    "-37.39,-57.05 -36.79,-57.97 -36.60,-58.49 -36.85,-58.70 -37.05,-58.94 -37.22,-59.11 -37.29,-59.21 -37.93,-58.43 -38.35,-58.11 -38.21,-57.66 -38.06,-57.56 -37.89,-57.52 -37.78,-57.47 -37.39,-57.05"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.05.25.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T05:25:00.000Z",
+   "vence": "2026-12-10T07:25:00.000Z",
+   "areas": "SALTA: ANTA - METAN. CHACO: ALMIRANTE BROWN. SANTIAGO DEL ESTERO: ALBERDI - COPO - JIMENEZ - PELLEGRINI.",
+   "poligonos": [
+    "-25.79,-64.23 -26.07,-64.37 -26.52,-64.45 -26.62,-64.14 -26.74,-63.40 -26.31,-63.01 -25.87,-62.67 -25.35,-63.12 -25.37,-63.73 -25.56,-63.96 -25.79,-64.23"
    ]
   }
  ],
@@ -29,29 +42,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-10T03:00:00.000Z",
-   "estado": "Parcialmente nublado",
+   "hora": "2026-12-10T05:00:00.000Z",
+   "estado": "Despejado",
    "visibilidad": "15 km",
-   "temp": 18.9,
+   "temp": 17.4,
    "sensacion": null,
-   "humedad": 90,
-   "viento": 5,
-   "direccion": "Norte",
-   "presion": 953
+   "humedad": 92,
+   "viento": 9,
+   "direccion": "Noroeste",
+   "presion": 951.4
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-10T03:00:00.000Z",
+   "hora": "2026-12-10T05:00:00.000Z",
    "estado": "Algo nublado",
    "visibilidad": "10 km",
-   "temp": 20.6,
+   "temp": 19.6,
    "sensacion": null,
-   "humedad": 84,
-   "viento": 1,
+   "humedad": 87,
+   "viento": 3,
    "direccion": "Oeste",
-   "presion": 960.8
+   "presion": 959.4
   }
  ],
  "notificaciones": {
