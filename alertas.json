@@ -1,21 +1,34 @@
 {
- "actualizado": "2026-12-10T07:54:09.752Z",
+ "actualizado": "2026-12-10T09:53:41.567Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.04.59.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.08.04.00",
    "tipo": "aviso",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR LLUVIAS INTENSAS",
-   "instruccion": "No saques la basura. Alejate de zonas inundables y no ingreses en calles anegadas. Retirá los objetos que impidan que el agua escurra. Desconectá los electrodomésticos y corta el suministro eléctrico si ingresa agua.",
-   "emitido": "2026-12-10T04:59:00.000Z",
-   "vence": "2026-12-10T07:59:00.000Z",
-   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - GRAL ALVARADO - GRAL GUIDO - GRAL J MADARIAGA - GRAL PUEYRREDON - LOBERIA - MAIPU - MAR CHIQUITA - TANDIL - VILLA GESELL.",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T08:04:00.000Z",
+   "vence": "2026-12-10T10:04:00.000Z",
+   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - GRAL ALVARADO - GRAL GUIDO - GRAL J MADARIAGA - GRAL PUEYRREDON - LOBERIA - MAIPU - MAR CHIQUITA - PINAMAR.",
    "poligonos": [
-    "-37.39,-57.05 -36.79,-57.97 -36.60,-58.49 -36.85,-58.70 -37.05,-58.94 -37.22,-59.11 -37.29,-59.21 -37.93,-58.43 -38.35,-58.11 -38.21,-57.66 -38.06,-57.56 -37.89,-57.52 -37.78,-57.47 -37.39,-57.05"
+    "-38.53,-58.60 -37.88,-59.07 -36.80,-57.85 -37.06,-56.79 -37.84,-57.51 -38.29,-57.82 -38.53,-58.60"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.07.59.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T07:59:00.000Z",
+   "vence": "2026-12-10T09:59:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: ALBERDI - BANDA - COPO - FIGUEROA - JIMENEZ - PELLEGRINI - RIO HONDO - SGO DEL ESTERO.",
+   "poligonos": [
+    "-27.59,-64.98 -27.10,-64.70 -26.60,-64.43 -25.79,-64.27 -25.78,-62.97 -27.72,-63.56 -27.59,-64.98"
    ]
   }
  ],
@@ -29,29 +42,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-10T05:00:00.000Z",
-   "estado": "Despejado",
+   "hora": "2026-12-10T09:00:00.000Z",
+   "estado": "Algo nublado",
    "visibilidad": "15 km",
-   "temp": 17.4,
+   "temp": 15.3,
    "sensacion": null,
-   "humedad": 92,
+   "humedad": 95,
    "viento": 9,
-   "direccion": "Noroeste",
-   "presion": 951.4
+   "direccion": "Norte",
+   "presion": 950.9
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-10T05:00:00.000Z",
+   "hora": "2026-12-10T09:00:00.000Z",
    "estado": "Algo nublado",
    "visibilidad": "10 km",
-   "temp": 19.6,
+   "temp": 17.8,
    "sensacion": null,
-   "humedad": 87,
+   "humedad": 95,
    "viento": 3,
-   "direccion": "Oeste",
-   "presion": 959.4
+   "direccion": "Norte",
+   "presion": 958.6
   }
  ],
  "notificaciones": {
