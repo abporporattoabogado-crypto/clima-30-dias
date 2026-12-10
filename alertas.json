@@ -1,21 +1,34 @@
 {
- "actualizado": "2026-12-10T13:05:02.405Z",
+ "actualizado": "2026-12-10T14:57:24.785Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.12.19.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.13.39.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
    "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T12:19:00.000Z",
-   "vence": "2026-12-10T14:19:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: ALBERDI - COPO - PELLEGRINI.",
+   "emitido": "2026-12-10T13:39:00.000Z",
+   "vence": "2026-12-10T15:39:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: BANDA - JIMENEZ - RIO HONDO.",
    "poligonos": [
-    "-26.19,-64.25 -26.01,-64.00 -26.32,-62.94 -26.77,-63.09 -26.77,-63.48 -26.53,-63.66 -26.19,-64.25"
+    "-27.59,-64.59 -27.38,-64.90 -27.07,-64.76 -27.29,-64.05 -27.67,-64.01 -27.59,-64.59"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.13.10.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T13:10:00.000Z",
+   "vence": "2026-12-10T15:10:00.000Z",
+   "areas": "FORMOSA: PATINO - PILAGAS.",
+   "poligonos": [
+    "-24.46,-59.34 -24.83,-58.53 -25.29,-58.50 -24.80,-59.98 -24.46,-59.34"
    ]
   }
  ],
