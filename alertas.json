@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T05:59:51.258Z",
+ "actualizado": "2026-12-10T07:54:09.752Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -16,19 +16,6 @@
    "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - GRAL ALVARADO - GRAL GUIDO - GRAL J MADARIAGA - GRAL PUEYRREDON - LOBERIA - MAIPU - MAR CHIQUITA - TANDIL - VILLA GESELL.",
    "poligonos": [
     "-37.39,-57.05 -36.79,-57.97 -36.60,-58.49 -36.85,-58.70 -37.05,-58.94 -37.22,-59.11 -37.29,-59.21 -37.93,-58.43 -38.35,-58.11 -38.21,-57.66 -38.06,-57.56 -37.89,-57.52 -37.78,-57.47 -37.39,-57.05"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.05.25.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T05:25:00.000Z",
-   "vence": "2026-12-10T07:25:00.000Z",
-   "areas": "SALTA: ANTA - METAN. CHACO: ALMIRANTE BROWN. SANTIAGO DEL ESTERO: ALBERDI - COPO - JIMENEZ - PELLEGRINI.",
-   "poligonos": [
-    "-25.79,-64.23 -26.07,-64.37 -26.52,-64.45 -26.62,-64.14 -26.74,-63.40 -26.31,-63.01 -25.87,-62.67 -25.35,-63.12 -25.37,-63.73 -25.56,-63.96 -25.79,-64.23"
    ]
   }
  ],
