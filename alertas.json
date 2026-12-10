@@ -1,37 +1,10 @@
 {
- "actualizado": "2026-12-10T14:57:24.785Z",
+ "actualizado": "2026-12-10T16:34:04.429Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
- "oficiales": [
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.13.39.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T13:39:00.000Z",
-   "vence": "2026-12-10T15:39:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: BANDA - JIMENEZ - RIO HONDO.",
-   "poligonos": [
-    "-27.59,-64.59 -27.38,-64.90 -27.07,-64.76 -27.29,-64.05 -27.67,-64.01 -27.59,-64.59"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.13.10.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T13:10:00.000Z",
-   "vence": "2026-12-10T15:10:00.000Z",
-   "areas": "FORMOSA: PATINO - PILAGAS.",
-   "poligonos": [
-    "-24.46,-59.34 -24.83,-58.53 -25.29,-58.50 -24.80,-59.98 -24.46,-59.34"
-   ]
-  }
- ],
+ "oficiales": [],
  "smnOk": true,
  "enLugares": {
   "Río Ceballos": [],
@@ -76,7 +49,6 @@
   ]
  },
  "diagnostico": {
-  "desfaseHorasSMN": 3,
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
