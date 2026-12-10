@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-10T20:51:13.009Z",
+ "actualizado": "2026-12-10T22:00:47.768Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.20.36.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.21.56.00",
    "tipo": "aviso",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T20:36:00.000Z",
-   "vence": "2026-12-10T21:36:00.000Z",
-   "areas": "FORMOSA: PATINO - PIRANE.",
+   "emitido": "2026-12-10T21:56:00.000Z",
+   "vence": "2026-12-10T23:56:00.000Z",
+   "areas": "SALTA: GRAL JOSE DE S. MARTIN - ORAN - RIVADAVIA.",
    "poligonos": [
-    "-25.22,-60.11 -25.06,-59.22 -25.48,-59.12 -25.71,-59.27 -25.63,-60.12 -25.22,-60.11"
+    "-23.95,-63.65 -23.41,-63.89 -23.03,-63.20 -23.63,-62.64 -24.02,-62.86 -23.89,-63.46 -23.95,-63.65"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.20.32.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T20:32:00.000Z",
-   "vence": "2026-12-10T21:32:00.000Z",
-   "areas": "FORMOSA: PATINO - PIRANE.",
-   "poligonos": [
-    "-25.22,-60.11 -25.06,-59.22 -25.48,-59.12 -25.70,-59.52 -25.63,-60.12 -25.22,-60.11"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.20.25.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T20:25:00.000Z",
-   "vence": "2026-12-10T21:25:00.000Z",
-   "areas": "TUCUMAN: LEALES - SIMOCA.",
-   "poligonos": [
-    "-27.27,-65.44 -27.04,-65.30 -27.07,-64.87 -27.44,-65.05 -27.27,-65.44"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.19.11.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.21.36.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T19:11:00.000Z",
-   "vence": "2026-12-10T21:11:00.000Z",
+   "emitido": "2026-12-10T21:36:00.000Z",
+   "vence": "2026-12-10T23:36:00.000Z",
    "areas": "SALTA: ANTA.",
    "poligonos": [
-    "-24.66,-64.70 -24.45,-64.36 -24.53,-63.72 -24.92,-63.52 -24.92,-64.77 -24.66,-64.70"
+    "-24.50,-63.86 -24.58,-63.25 -25.13,-63.26 -25.42,-63.67 -24.91,-64.13 -24.50,-63.86"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.21.02.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T21:02:00.000Z",
+   "vence": "2026-12-10T23:02:00.000Z",
+   "areas": "FORMOSA: PILAGAS.",
+   "poligonos": [
+    "-25.19,-58.70 -24.95,-58.55 -25.16,-57.81 -25.40,-57.69 -25.58,-57.85 -25.19,-58.70"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.20.47.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T20:47:00.000Z",
+   "vence": "2026-12-10T22:47:00.000Z",
+   "areas": "SALTA: ANTA - ORAN - RIVADAVIA.",
+   "poligonos": [
+    "-24.46,-64.15 -24.10,-64.00 -23.90,-63.46 -24.03,-62.87 -24.58,-63.13 -24.46,-64.15"
    ]
   }
  ],
@@ -68,29 +68,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-10T18:00:00.000Z",
+   "hora": "2026-12-10T21:00:00.000Z",
    "estado": "Nublado",
    "visibilidad": "15 km",
-   "temp": 26.5,
-   "sensacion": 25.6,
-   "humedad": 43,
-   "viento": 18,
-   "direccion": "Este",
-   "presion": 950.6
+   "temp": 24.9,
+   "sensacion": null,
+   "humedad": 39,
+   "viento": 14,
+   "direccion": "Noreste",
+   "presion": 950.2
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-10T18:00:00.000Z",
+   "hora": "2026-12-10T21:00:00.000Z",
    "estado": "Nublado",
    "visibilidad": "10 km",
-   "temp": 28.9,
+   "temp": 27.4,
    "sensacion": null,
-   "humedad": 37,
-   "viento": 16,
-   "direccion": "Este",
-   "presion": 958.4
+   "humedad": 36,
+   "viento": 11,
+   "direccion": "Noreste",
+   "presion": 957.8
   }
  ],
  "notificaciones": {
