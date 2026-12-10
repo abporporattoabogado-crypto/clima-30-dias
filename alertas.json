@@ -1,10 +1,37 @@
 {
- "actualizado": "2026-12-10T16:34:04.429Z",
+ "actualizado": "2026-12-10T18:05:33.428Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
- "oficiales": [],
+ "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.17.44.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T17:44:00.000Z",
+   "vence": "2026-12-10T19:44:00.000Z",
+   "areas": "CHACO: ALMIRANTE BROWN - GRAL GUEMES.",
+   "poligonos": [
+    "-25.15,-61.89 -25.06,-61.27 -25.22,-60.57 -25.65,-60.21 -26.00,-60.59 -25.15,-61.89"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.17.48.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T17:48:00.000Z",
+   "vence": "2026-12-10T18:48:00.000Z",
+   "areas": "CORDOBA: SAN JAVIER. SAN LUIS: JUNIN.",
+   "poligonos": [
+    "-31.92,-65.46 -31.99,-64.99 -32.43,-64.96 -32.43,-65.25 -32.23,-65.46 -31.92,-65.46"
+   ]
+  }
+ ],
  "smnOk": true,
  "enLugares": {
   "Río Ceballos": [],
@@ -15,29 +42,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-10T11:00:00.000Z",
-   "estado": "Algo nublado",
+   "hora": "2026-12-10T17:00:00.000Z",
+   "estado": "Nublado",
    "visibilidad": "15 km",
-   "temp": 19.8,
-   "sensacion": null,
-   "humedad": 88,
-   "viento": 0,
-   "direccion": "Calma",
-   "presion": 952.6
+   "temp": 27.4,
+   "sensacion": 26.5,
+   "humedad": 40,
+   "viento": 13,
+   "direccion": "Noreste",
+   "presion": 951.2
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-10T11:00:00.000Z",
-   "estado": "Algo nublado",
+   "hora": "2026-12-10T17:00:00.000Z",
+   "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 21,
+   "temp": 29.1,
    "sensacion": null,
-   "humedad": 78,
-   "viento": 3,
-   "direccion": "Oeste",
-   "presion": 960.5
+   "humedad": 38,
+   "viento": 11,
+   "direccion": "Sudeste",
+   "presion": 959
   }
  ],
  "notificaciones": {
@@ -49,6 +76,7 @@
   ]
  },
  "diagnostico": {
+  "desfaseHorasSMN": 3,
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
