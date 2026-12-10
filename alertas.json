@@ -1,10 +1,50 @@
 {
- "actualizado": "2026-12-09T23:29:14.717Z",
+ "actualizado": "2026-12-10T00:36:51.004Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
- "oficiales": [],
+ "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.00.03.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR LLUVIAS INTENSAS",
+   "instruccion": "No saques la basura. Alejate de zonas inundables y no ingreses en calles anegadas. Retirá los objetos que impidan que el agua escurra. Desconectá los electrodomésticos y corta el suministro eléctrico si ingresa agua.",
+   "emitido": "2026-12-10T00:03:00.000Z",
+   "vence": "2026-12-10T03:03:00.000Z",
+   "areas": "BUENOS AIRES: BRANDSEN - CASTELLI - CHASCOMUS - GRAL BELGRANO - GRAL PAZ - LA PLATA - LAS FLORES - LEZAMA - MAGDALENA - PILA - PUNTA INDIO - S. M. DEL MONTE.",
+   "poligonos": [
+    "-34.88,-57.83 -35.22,-58.13 -35.45,-58.69 -35.96,-58.97 -36.44,-58.38 -35.98,-57.38 -35.88,-57.41 -35.69,-57.36 -35.44,-57.13 -35.21,-57.31 -34.98,-57.62 -34.88,-57.83"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.23.45.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR LLUVIAS INTENSAS",
+   "instruccion": "No saques la basura. Alejate de zonas inundables y no ingreses en calles anegadas. Retirá los objetos que impidan que el agua escurra. Desconectá los electrodomésticos y corta el suministro eléctrico si ingresa agua.",
+   "emitido": "2026-12-09T23:45:00.000Z",
+   "vence": "2026-12-10T02:45:00.000Z",
+   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - BENITO JUAREZ - GRAL ALVARADO - LOBERIA - NECOCHEA - RAUCH - SAN CAYETANO - TANDIL.",
+   "poligonos": [
+    "-36.79,-59.21 -36.72,-58.82 -37.33,-58.51 -38.33,-57.96 -38.52,-58.51 -38.68,-59.20 -37.39,-59.46 -36.79,-59.21"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.09.23.42.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR LLUVIAS INTENSAS",
+   "instruccion": "No saques la basura. Alejate de zonas inundables y no ingreses en calles anegadas. Retirá los objetos que impidan que el agua escurra. Desconectá los electrodomésticos y corta el suministro eléctrico si ingresa agua.",
+   "emitido": "2026-12-09T23:42:00.000Z",
+   "vence": "2026-12-10T02:42:00.000Z",
+   "areas": "BUENOS AIRES: ALMIRANTE BROWN - AVELLANEDA - BERAZATEGUI - BERISSO - BRANDSEN - CANUELAS - ENSENADA - ESTEBAN ECHEVERRIA - EZEIZA - FLORENCIO VARELA - GRAL BELGRANO - GRAL LAS HERAS - GRAL PAZ - GRAL RODRIGUEZ - GRAL SAN MARTIN - HURLINGHAM - ITUZAINGO - LA MATANZA - LA PLATA - LANUS - LOBOS - LOMAS DE ZAMORA - MALVINAS ARGENTINA - MARCOS PAZ - MERLO - MORENO - MORON - NAVARRO - PTE PERON - QUILMES - S. M. DEL MONTE - SAN FERNANDO - SAN MIGUEL - SAN VICENTE - TIGRE - TRES DE FEBRERO - VICENTE LOPEZ. CAPITAL FEDERAL: CABA.",
+   "poligonos": [
+    "-34.33,-58.54 -34.57,-58.78 -34.92,-59.34 -35.24,-59.22 -35.44,-58.69 -35.23,-58.15 -34.88,-57.84 -34.67,-58.32 -34.50,-58.52 -34.33,-58.54"
+   ]
+  }
+ ],
  "smnOk": true,
  "enLugares": {
   "Río Ceballos": [],
@@ -51,9 +91,9 @@
  "diagnostico": {
   "desfaseHorasSMN": 3,
   "smnAvisos": "ok",
-  "smnAlertas": "error: HTTP 503",
+  "smnAlertas": "ok",
   "pronostico": "ok",
-  "medido": "error: HTTP 503",
+  "medido": "ok",
   "avisosPropios": {
    "Río Ceballos": [],
    "Córdoba": []
