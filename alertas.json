@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T07:11:35.969Z",
+ "actualizado": "2026-12-11T09:04:25.762Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -15,29 +15,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-11T05:00:00.000Z",
-   "estado": "Parcialmente nublado con relámpagos sin truenos",
+   "hora": "2026-12-11T08:00:00.000Z",
+   "estado": "Nublado con relámpagos sin truenos",
    "visibilidad": "15 km",
-   "temp": 18.3,
+   "temp": 17.5,
    "sensacion": null,
-   "humedad": 89,
+   "humedad": 85,
    "viento": 9,
-   "direccion": "Norte",
-   "presion": 953.2
+   "direccion": "Sudoeste",
+   "presion": 953.4
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-11T05:00:00.000Z",
-   "estado": "Parcialmente nublado",
+   "hora": "2026-12-11T07:00:00.000Z",
+   "estado": "Cubierto",
    "visibilidad": "10 km",
-   "temp": 22,
+   "temp": 20.8,
    "sensacion": null,
-   "humedad": 52,
-   "viento": 3,
+   "humedad": 78,
+   "viento": 1,
    "direccion": "Noroeste",
-   "presion": 961.8
+   "presion": 960.2
   }
  ],
  "notificaciones": {
@@ -50,9 +50,9 @@
  },
  "diagnostico": {
   "smnAvisos": "ok",
-  "smnAlertas": "error: HTTP 503",
+  "smnAlertas": "ok",
   "pronostico": "ok",
-  "medido": "error: HTTP 503",
+  "medido": "ok",
   "avisosPropios": {
    "Río Ceballos": [],
    "Córdoba": []
