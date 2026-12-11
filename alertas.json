@@ -1,34 +1,47 @@
 {
- "actualizado": "2026-12-11T00:28:20.917Z",
+ "actualizado": "2026-12-11T02:15:00.421Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.23.17.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T23:17:00.000Z",
-   "vence": "2026-12-11T01:17:00.000Z",
-   "areas": "SALTA: GRAL JOSE DE S. MARTIN - ORAN - RIVADAVIA.",
-   "poligonos": [
-    "-22.63,-63.75 -24.00,-63.77 -24.24,-62.39 -22.51,-62.40 -22.22,-63.03 -22.63,-63.75"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.22.47.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.01.39.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T22:47:00.000Z",
-   "vence": "2026-12-11T00:47:00.000Z",
-   "areas": "FORMOSA: PILAGAS - PILCOMAYO.",
+   "emitido": "2026-12-11T01:39:00.000Z",
+   "vence": "2026-12-11T03:39:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: PELLEGRINI.",
    "poligonos": [
-    "-24.77,-58.81 -25.17,-58.85 -25.75,-57.68 -25.45,-57.51 -25.11,-57.77 -24.83,-58.43 -24.77,-58.81"
+    "-25.78,-64.25 -26.37,-64.43 -26.69,-63.94 -25.96,-63.84 -25.78,-64.25"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.01.18.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-11T01:18:00.000Z",
+   "vence": "2026-12-11T03:18:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: AVELLANEDA - BANDA - FIGUEROA - GUASAYAN - JIMENEZ - JUAN F. IBARRA - MORENO - RIO HONDO - ROBLES - SAN MARTIN - SARMIENTO - SGO DEL ESTERO - SILIPICA.",
+   "poligonos": [
+    "-27.00,-64.56 -27.91,-64.90 -28.52,-63.43 -27.94,-62.73 -27.07,-62.93 -27.00,-64.56"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.00.57.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-11T00:57:00.000Z",
+   "vence": "2026-12-11T02:57:00.000Z",
+   "areas": "SALTA: RIVADAVIA. FORMOSA: BERMEJO - MATACOS - RAMON LISTA.",
+   "poligonos": [
+    "-21.93,-63.05 -23.03,-63.05 -24.18,-61.42 -23.76,-60.88 -22.41,-62.36 -21.93,-63.05"
    ]
   }
  ],
