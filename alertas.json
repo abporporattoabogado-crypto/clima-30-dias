@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T05:29:59.072Z",
+ "actualizado": "2026-12-11T07:11:35.969Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -50,9 +50,9 @@
  },
  "diagnostico": {
   "smnAvisos": "ok",
-  "smnAlertas": "ok",
+  "smnAlertas": "error: HTTP 503",
   "pronostico": "ok",
-  "medido": "ok",
+  "medido": "error: HTTP 503",
   "avisosPropios": {
    "Río Ceballos": [],
    "Córdoba": []
