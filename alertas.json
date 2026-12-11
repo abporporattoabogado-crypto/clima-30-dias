@@ -1,24 +1,10 @@
 {
- "actualizado": "2026-12-11T10:45:41.444Z",
+ "actualizado": "2026-12-11T12:08:39.128Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
- "oficiales": [
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.10.00.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-11T10:00:00.000Z",
-   "vence": "2026-12-11T11:00:00.000Z",
-   "areas": "FORMOSA: PATINO.",
-   "poligonos": [
-    "-25.16,-60.28 -25.00,-60.11 -24.99,-59.28 -25.21,-59.25 -25.46,-59.59 -25.16,-60.28"
-   ]
-  }
- ],
+ "oficiales": [],
  "smnOk": true,
  "enLugares": {
   "Río Ceballos": [],
@@ -29,29 +15,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-11T10:00:00.000Z",
-   "estado": "Nublado con tormenta en la hora anterior",
-   "visibilidad": "6 km",
-   "temp": 17.3,
+   "hora": "2026-12-11T11:00:00.000Z",
+   "estado": "Nublado con tormenta",
+   "visibilidad": "8 km",
+   "temp": 17.9,
    "sensacion": null,
-   "humedad": 90,
-   "viento": 7,
-   "direccion": "Noroeste",
-   "presion": 954.6
+   "humedad": 92,
+   "viento": 0,
+   "direccion": "Calma",
+   "presion": 955
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-11T10:00:00.000Z",
+   "hora": "2026-12-11T11:00:00.000Z",
    "estado": "Parcialmente nublado con tormenta",
-   "visibilidad": "7 km",
-   "temp": 18.4,
+   "visibilidad": "9 km",
+   "temp": 19,
    "sensacion": null,
-   "humedad": 95,
-   "viento": 3,
-   "direccion": "Oeste",
-   "presion": 962.4
+   "humedad": 91,
+   "viento": 5,
+   "direccion": "Sudoeste",
+   "presion": 962.9
   }
  ],
  "notificaciones": {
@@ -63,7 +49,6 @@
   ]
  },
  "diagnostico": {
-  "desfaseHorasSMN": 3,
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
