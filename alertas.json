@@ -1,10 +1,23 @@
 {
- "actualizado": "2026-12-10T23:18:55.465Z",
+ "actualizado": "2026-12-11T00:28:20.917Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.23.17.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-10T23:17:00.000Z",
+   "vence": "2026-12-11T01:17:00.000Z",
+   "areas": "SALTA: GRAL JOSE DE S. MARTIN - ORAN - RIVADAVIA.",
+   "poligonos": [
+    "-22.63,-63.75 -24.00,-63.77 -24.24,-62.39 -22.51,-62.40 -22.22,-63.03 -22.63,-63.75"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.10.22.47.00",
    "tipo": "aviso",
@@ -16,58 +29,6 @@
    "areas": "FORMOSA: PILAGAS - PILCOMAYO.",
    "poligonos": [
     "-24.77,-58.81 -25.17,-58.85 -25.75,-57.68 -25.45,-57.51 -25.11,-57.77 -24.83,-58.43 -24.77,-58.81"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.22.20.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T22:20:00.000Z",
-   "vence": "2026-12-11T00:20:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: BANDA - JIMENEZ - RIO HONDO.",
-   "poligonos": [
-    "-27.16,-64.78 -27.46,-64.95 -27.62,-64.93 -27.58,-64.04 -26.98,-64.04 -27.07,-64.43 -27.16,-64.78"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.22.05.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T22:05:00.000Z",
-   "vence": "2026-12-11T00:05:00.000Z",
-   "areas": "SAN LUIS: AYACUCHO - BELGRANO.",
-   "poligonos": [
-    "-32.41,-67.19 -31.94,-67.27 -31.93,-66.78 -32.07,-66.27 -32.53,-66.61 -32.41,-67.19"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.21.56.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T21:56:00.000Z",
-   "vence": "2026-12-10T23:56:00.000Z",
-   "areas": "SALTA: GRAL JOSE DE S. MARTIN - ORAN - RIVADAVIA.",
-   "poligonos": [
-    "-23.95,-63.65 -23.41,-63.89 -23.03,-63.20 -23.63,-62.64 -24.02,-62.86 -23.89,-63.46 -23.95,-63.65"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.10.21.36.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-10T21:36:00.000Z",
-   "vence": "2026-12-10T23:36:00.000Z",
-   "areas": "SALTA: ANTA.",
-   "poligonos": [
-    "-24.50,-63.86 -24.58,-63.25 -25.13,-63.26 -25.42,-63.67 -24.91,-64.13 -24.50,-63.86"
    ]
   }
  ],
@@ -119,7 +80,7 @@
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
-  "medido": "ok",
+  "medido": "sin datos",
   "avisosPropios": {
    "Río Ceballos": [],
    "Córdoba": []
