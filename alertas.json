@@ -1,24 +1,10 @@
 {
- "actualizado": "2026-12-11T03:56:52.171Z",
+ "actualizado": "2026-12-11T05:29:59.072Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
- "oficiales": [
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.03.20.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-11T03:20:00.000Z",
-   "vence": "2026-12-11T05:20:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: ALBERDI - COPO - FIGUEROA - JIMENEZ - MORENO - PELLEGRINI.",
-   "poligonos": [
-    "-25.76,-63.71 -26.36,-64.33 -26.91,-64.27 -27.51,-61.88 -25.71,-61.81 -25.76,-63.71"
-   ]
-  }
- ],
+ "oficiales": [],
  "smnOk": true,
  "enLugares": {
   "Río Ceballos": [],
@@ -29,29 +15,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-11T03:00:00.000Z",
-   "estado": "Parcialmente nublado con chaparrón de lluvia",
-   "visibilidad": "12 km",
-   "temp": 18.2,
+   "hora": "2026-12-11T05:00:00.000Z",
+   "estado": "Parcialmente nublado con relámpagos sin truenos",
+   "visibilidad": "15 km",
+   "temp": 18.3,
    "sensacion": null,
-   "humedad": 88,
-   "viento": 3,
-   "direccion": "Direcciones Variables",
-   "presion": 953.4
+   "humedad": 89,
+   "viento": 9,
+   "direccion": "Norte",
+   "presion": 953.2
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-11T03:00:00.000Z",
+   "hora": "2026-12-11T05:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 23,
+   "temp": 22,
    "sensacion": null,
-   "humedad": 50,
-   "viento": 1,
-   "direccion": "Norte",
-   "presion": 961
+   "humedad": 52,
+   "viento": 3,
+   "direccion": "Noroeste",
+   "presion": 961.8
   }
  ],
  "notificaciones": {
@@ -63,7 +49,6 @@
   ]
  },
  "diagnostico": {
-  "desfaseHorasSMN": 3,
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
