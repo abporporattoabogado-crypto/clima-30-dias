@@ -1,47 +1,21 @@
 {
- "actualizado": "2026-12-11T02:15:00.421Z",
+ "actualizado": "2026-12-11T03:56:52.171Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.01.39.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.03.20.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-11T01:39:00.000Z",
-   "vence": "2026-12-11T03:39:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: PELLEGRINI.",
+   "emitido": "2026-12-11T03:20:00.000Z",
+   "vence": "2026-12-11T05:20:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: ALBERDI - COPO - FIGUEROA - JIMENEZ - MORENO - PELLEGRINI.",
    "poligonos": [
-    "-25.78,-64.25 -26.37,-64.43 -26.69,-63.94 -25.96,-63.84 -25.78,-64.25"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.01.18.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-11T01:18:00.000Z",
-   "vence": "2026-12-11T03:18:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: AVELLANEDA - BANDA - FIGUEROA - GUASAYAN - JIMENEZ - JUAN F. IBARRA - MORENO - RIO HONDO - ROBLES - SAN MARTIN - SARMIENTO - SGO DEL ESTERO - SILIPICA.",
-   "poligonos": [
-    "-27.00,-64.56 -27.91,-64.90 -28.52,-63.43 -27.94,-62.73 -27.07,-62.93 -27.00,-64.56"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.11.00.57.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-11T00:57:00.000Z",
-   "vence": "2026-12-11T02:57:00.000Z",
-   "areas": "SALTA: RIVADAVIA. FORMOSA: BERMEJO - MATACOS - RAMON LISTA.",
-   "poligonos": [
-    "-21.93,-63.05 -23.03,-63.05 -24.18,-61.42 -23.76,-60.88 -22.41,-62.36 -21.93,-63.05"
+    "-25.76,-63.71 -26.36,-64.33 -26.91,-64.27 -27.51,-61.88 -25.71,-61.81 -25.76,-63.71"
    ]
   }
  ],
@@ -55,29 +29,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-10T21:00:00.000Z",
-   "estado": "Nublado",
-   "visibilidad": "15 km",
-   "temp": 24.9,
+   "hora": "2026-12-11T03:00:00.000Z",
+   "estado": "Parcialmente nublado con chaparrón de lluvia",
+   "visibilidad": "12 km",
+   "temp": 18.2,
    "sensacion": null,
-   "humedad": 39,
-   "viento": 14,
-   "direccion": "Noreste",
-   "presion": 950.2
+   "humedad": 88,
+   "viento": 3,
+   "direccion": "Direcciones Variables",
+   "presion": 953.4
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-10T21:00:00.000Z",
-   "estado": "Nublado",
+   "hora": "2026-12-11T03:00:00.000Z",
+   "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 27.4,
+   "temp": 23,
    "sensacion": null,
-   "humedad": 36,
-   "viento": 11,
-   "direccion": "Noreste",
-   "presion": 957.8
+   "humedad": 50,
+   "viento": 1,
+   "direccion": "Norte",
+   "presion": 961
   }
  ],
  "notificaciones": {
@@ -93,7 +67,7 @@
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
-  "medido": "sin datos",
+  "medido": "ok",
   "avisosPropios": {
    "Río Ceballos": [],
    "Córdoba": []
