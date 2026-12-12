@@ -1,36 +1,10 @@
 {
- "actualizado": "2026-12-12T07:33:47.149Z",
+ "actualizado": "2026-12-12T09:02:26.776Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.12.07.10.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-12T07:10:00.000Z",
-   "vence": "2026-12-12T08:10:00.000Z",
-   "areas": "MENDOZA: GRAL ALVEAR - SAN RAFAEL. LA PAMPA: CHICAL CO.",
-   "poligonos": [
-    "-35.09,-66.97 -35.17,-67.71 -36.57,-67.62 -36.48,-67.21 -36.03,-67.15 -35.16,-66.73 -35.09,-66.97"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.12.07.10.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-12T07:10:00.000Z",
-   "vence": "2026-12-12T08:10:00.000Z",
-   "areas": "MENDOZA: GRAL ALVEAR - SAN RAFAEL. LA PAMPA: CHICAL CO.",
-   "poligonos": [
-    "-35.09,-66.97 -35.17,-67.71 -36.57,-67.62 -36.48,-67.21 -36.03,-67.15 -35.16,-66.73 -35.09,-66.97"
-   ]
-  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.11.14.35.43.46",
    "tipo": "alerta",
@@ -653,29 +627,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-12T07:00:00.000Z",
+   "hora": "2026-12-12T08:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 17.1,
+   "temp": 17,
    "sensacion": null,
-   "humedad": 88,
-   "viento": 7,
-   "direccion": "Noreste",
-   "presion": 951.2
+   "humedad": 89,
+   "viento": 3,
+   "direccion": "Noroeste",
+   "presion": 951
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-12T07:00:00.000Z",
+   "hora": "2026-12-12T08:00:00.000Z",
    "estado": "Algo nublado",
    "visibilidad": "10 km",
-   "temp": 19.2,
+   "temp": 18.7,
    "sensacion": null,
-   "humedad": 80,
-   "viento": 5,
+   "humedad": 82,
+   "viento": 3,
    "direccion": "Este",
-   "presion": 959.2
+   "presion": 958.8
   }
  ],
  "notificaciones": {
