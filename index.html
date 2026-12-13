@@ -257,7 +257,7 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   </div>
   <div class="favs oculto" id="favs" aria-label="Ciudades favoritas"></div>
   <form class="busca oculto" id="f-busca" autocomplete="off">
-    <input id="q" type="search" placeholder="Ciudad o localidad" aria-label="Buscar ciudad">
+    <input id="q" type="search" placeholder="Ciudad, localidad o barrio" aria-label="Buscar ciudad, localidad o barrio">
     <button class="btn pri" type="submit">Buscar</button>
     <button class="btn" type="button" id="b-geo">Mi ubicación</button>
   </form>
@@ -411,7 +411,8 @@ h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}
   <p><b>Mediciones y verificación.</b> En lugares a menos de 12 km de una estación del <a href="https://www.smn.gob.ar/descarga-de-datos" target="_blank" rel="noopener">SMN</a> (hoy, Córdoba Aeropuerto y Córdoba Observatorio) se muestra lo último que midió la estación, si tiene menos de 3 horas. «Acierto medido en Córdoba» se recalcula cada semana: compara el pronóstico emitido un día antes (el mismo promedio de modelos de las 72 horas) con los registros por hora del SMN; la lluvia observada sale de los informes METAR del aeropuerto. En Río Ceballos no hay estación.</p>
   <p><b>Informes.</b> En «¿Coincide con lo que ve?» usted confirma o corrige el estado del tiempo donde está. El informe se muestra durante una hora y se guarda solo en este dispositivo, junto con lo que la app decía en ese momento; no se envía a ningún lado ni cambia el pronóstico. Desde los 20 informes se muestra cuántas veces coincidieron. Las categorías agrupan los códigos de tiempo que entrega Open-Meteo.</p>
   <p><b>Widgets para Android.</b> Hay una app aparte con tres widgets para la pantalla de inicio (ahora, próximas horas, y alertas y cinco días) para Río Ceballos: <a href="android/clima30-widgets.apk">descargar el instalador (APK)</a>. No está en Play Store, por lo que Android pide permitir la instalación desde el navegador. No se probó en un teléfono antes de publicarla.</p>
-  <p><b>Ubicación.</b> La ubicación del dispositivo se usa solo en el propio dispositivo, para pedir el pronóstico a Open-Meteo y el nombre de la localidad a <a href="https://www.bigdatacloud.com/docs/api/free-reverse-geocode-to-city-api" target="_blank" rel="noopener">BigDataCloud</a>. No se guarda ni se publica en ningún otro lado.</p>
+  <p><b>Ubicación.</b> La ubicación del dispositivo se usa solo en el propio dispositivo, para pedir el pronóstico a Open-Meteo y el nombre de la localidad a <a href="https://www.argentina.gob.ar/georef" target="_blank" rel="noopener">Georef</a> (base oficial argentina) o, fuera del país, a <a href="https://www.bigdatacloud.com/docs/api/free-reverse-geocode-to-city-api" target="_blank" rel="noopener">BigDataCloud</a>; a esos servicios se les envía redondeada a unos 1.000 metros. No se guarda ni se publica en ningún otro lado. Una favorita se elige sola únicamente si la localidad detectada es la misma.</p>
+  <p><b>Búsqueda.</b> Usa la base oficial de asentamientos de la Argentina (Georef), el buscador de Open-Meteo para el resto del mundo y, al tocar «Buscar», también <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© colaboradores de OpenStreetMap</a> para barrios y parajes. Los resultados se ordenan por coincidencia del nombre y por cercanía.</p>
   <p><b>Aire libre.</b> No existe una norma oficial que califique el clima por deporte. Cada factor se mide con una escala reconocida: viento con la <a href="https://www.meteoswiss.admin.ch/dam/jcr:c1064242-4a6e-4df2-8d21-96e68d1def7a/Beaufort_Tabelle_en.pdf" target="_blank" rel="noopener">escala de Beaufort</a> (OMM), calor con el <a href="https://www.weather.gov/safety/heat-index" target="_blank" rel="noopener">índice de calor del NWS</a> (calculado a la sombra; al sol es mayor), lluvia con las <a href="https://www.divulgameteo.es/uploads/L%C3%A9xico-glosario-AEMET.pdf" target="_blank" rel="noopener">categorías de AEMET</a> y tormentas con la <a href="https://www.weather.gov/safety/lightning-sports" target="_blank" rel="noopener">pauta de esperar 30 minutos tras el último trueno</a>. Cuánto tolera cada deporte es un criterio propio de esta app; se detalla en «Ver criterios». Golf, caminar y bicicleta se evalúan solo con luz de día; fútbol y pádel, de 7 a 23 h.</p>
   <p><b>UV.</b> Categorías del <a href="https://www.comunidad.madrid/sites/default/files/doc/sanidad/epid/iuv_solar_mundial_oms.pdf" target="_blank" rel="noopener">Índice UV solar mundial de la OMS</a>: bajo (0 a 2), moderado (3 a 5), alto (6 y 7), muy alto (8 a 10) y extremo (11 o más). Se sugiere protección solar desde el valor 3. El pronóstico de UV llega a 16 días.</p>
 </footer>
@@ -578,22 +579,49 @@ function favLeer(){try{const j=JSON.parse(localStorage.getItem('clima30.fav'));i
 function favGuardar(){try{localStorage.setItem('clima30.fav',JSON.stringify(FV))}catch(e){}limpiar()}
 const PIN='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8a3.6 3.6 0 0 0-3.6 3.6C2.4 7 6 11.2 6 11.2S9.6 7 9.6 4.4A3.6 3.6 0 0 0 6 .8zm0 5a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8z"/></svg>';
 const NOMBRES='https://api.bigdatacloud.net/data/reverse-geocode-client';
-let ubic=null;
+let ubic=null,ubicT=0;
+const GEOREF='https://apis.datos.gob.ar/georef/api', OSM='https://nominatim.openstreetmap.org/search';
+const sinAcento=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9ñ ]+/g,' ').replace(/\s+/g,' ').trim();
+const kmEntre=(a,b)=>{const dy=(a.lat-b.lat)*111.2,dx=(a.lon-b.lon)*111.2*Math.cos((a.lat+b.lat)/2*Math.PI/180);return Math.sqrt(dx*dx+dy*dy)};
+const json=(u,ms)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),ms||9000);return fetch(u,{signal:c.signal}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).finally(()=>clearTimeout(t))};
+/* Nombre del lugar: primero la base oficial argentina (Georef); si no es la Argentina o no hay municipio, BigDataCloud.
+   A esos servicios se les manda la posición redondeada a dos decimales (alrededor de 1 km). */
+function nombrar(lat,lon){
+  const la=lat.toFixed(2),lo=lon.toFixed(2);
+  const bdc=()=>json(NOMBRES+'?latitude='+la+'&longitude='+lo+'&localityLanguage=es').then(j=>{
+    const n=(j.locality&&!/^pedan/i.test(j.locality)?j.locality:null)||(j.city&&!/^departamento/i.test(j.city)?j.city:null);
+    if(!n&&!j.principalSubdivision)throw new Error('sin nombre');
+    return{name:n||'',sub:[!n&&j.city?j.city:null,j.principalSubdivision,j.countryName].filter(Boolean).join(', ')}});
+  return json(GEOREF+'/ubicacion?lat='+la+'&lon='+lo).then(j=>{
+      const u=j.ubicacion||{},m=u.municipio&&u.municipio.nombre,d=u.departamento&&u.departamento.nombre,pr=u.provincia&&u.provincia.nombre;
+      if(!pr)throw new Error('fuera de la Argentina');
+      if(m)return{name:m,sub:pr+', Argentina'};
+      return bdc().catch(()=>({name:''})).then(x=>x.name?x:{name:d?'Depto. '+d:'',sub:pr+', Argentina'})})
+    .catch(bdc).catch(()=>({name:'',sub:la+', '+lo})).then(x=>({name:x.name||'Ubicación actual',sub:x.sub||''}))}
 /* La ubicación se usa solo en este dispositivo: para pedir el pronóstico y el nombre del lugar. No se guarda en ningún servidor propio. */
 function ubicar(manual){
   const aviso=t=>{if(manual)$('#resu').textContent=t};
   if(!navigator.geolocation){aviso('Este navegador no informa la ubicación.');return}
   aviso('Buscando su ubicación…');
+  const falla=e=>aviso(e&&e.code===1?'El permiso de ubicación está bloqueado para esta app. Toque el candado junto a la dirección de la página, entre en Permisos y permita Ubicación. También puede buscar la localidad por nombre.'
+    :e&&e.code===3?'La ubicación tardó demasiado. Pruebe de nuevo, mejor al aire libre, o busque la localidad por nombre.'
+    :'El dispositivo no pudo determinar la ubicación. Revise que la ubicación del teléfono esté activada o busque la localidad por nombre.');
+  const usar=pos=>{
+    const prec=pos.coords.accuracy||0,aqui={lat:+pos.coords.latitude.toFixed(2),lon:+pos.coords.longitude.toFixed(2)};
+    if(!manual&&prec>20000)return; /* al abrir sola, una ubicación con más de 20 km de margen no cambia el lugar */
+    const listo=p=>{ubic=p;ubicT=Date.now();if(igual(p,st.place))favPintar();else ir(p);
+      aviso(prec>5000?'Ubicación aproximada: el dispositivo la informó con un margen de unos '+Math.round(prec/1000)+' km. Si no es la correcta, busque la localidad por nombre.':'')};
+    const cerca=FV.lista.map(p=>({p,km:kmEntre(p,aqui)})).sort((x,y)=>x.km-y.km)[0];
+    if(cerca&&cerca.km<1.5){listo(cerca.p);return}
+    /* una favorita solo se usa si la localidad detectada es la misma: estar cerca no alcanza (Salsipuedes está a 4 km de Río Ceballos) */
+    nombrar(aqui.lat,aqui.lon).then(n=>{const f=FV.lista.find(p=>sinAcento(p.name)===sinAcento(n.name)&&kmEntre(p,aqui)<15);listo(f||{name:n.name,sub:n.sub,lat:aqui.lat,lon:aqui.lon})})};
   navigator.geolocation.getCurrentPosition(pos=>{
-    const lat=+pos.coords.latitude.toFixed(3),lon=+pos.coords.longitude.toFixed(3);
-    const listo=p=>{ubic=p;aviso('');if(igual(p,st.place))favPintar();else ir(p)};
-    const fav=FV.lista.find(p=>Math.abs(p.lat-lat)<.04&&Math.abs(p.lon-lon)<.045);
-    if(fav){listo(fav);return}
-    fetch(NOMBRES+'?latitude='+lat+'&longitude='+lon+'&localityLanguage=es').then(r=>r.json())
-      .then(j=>({name:j.locality||j.city||'Ubicación actual',sub:[j.principalSubdivision,j.countryName].filter(Boolean).join(', ')}))
-      .catch(()=>({name:'Ubicación actual',sub:lat.toFixed(2)+', '+lon.toFixed(2)}))
-      .then(n=>listo({name:n.name,sub:n.sub,lat:lat,lon:lon}))
-  },()=>aviso('No se pudo obtener la ubicación. Revise el permiso de ubicación del navegador o busque la ciudad por nombre.'),{timeout:10000,maximumAge:5*60*1000})}
+    if((pos.coords.accuracy||0)<=2000){usar(pos);return}
+    /* si la primera lectura es gruesa, se pide una más precisa y se usa la mejor de las dos */
+    navigator.geolocation.getCurrentPosition(p2=>usar((p2.coords.accuracy||1e9)<(pos.coords.accuracy||1e9)?p2:pos),()=>usar(pos),{enableHighAccuracy:true,timeout:12000,maximumAge:0})
+  },falla,{timeout:10000,maximumAge:2*60*1000})}
+/* al volver a la app después de 10 minutos, si se estaba viendo la ubicación actual, se vuelve a ubicar */
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ubic&&igual(ubic,st.place)&&Date.now()-ubicT>10*60*1000)ubicar(false)});
 const CASA='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.2L.8 5.6h1.5v5h2.7V7.4h2v3.2h2.7v-5h1.5z"/></svg>';
 function favPintar(){
   const box=$('#favs');box.textContent='';
@@ -1092,12 +1120,49 @@ $('#b-fav').addEventListener('click',()=>{const i=FV.lista.findIndex(p=>igual(p,
   else{FV.lista.push({name:st.place.name,sub:st.place.sub||'',lat:st.place.lat,lon:st.place.lon});if(!FV.principal)FV.principal=clave(st.place)}
   favGuardar();favPintar()});
 function ir(p){st.place=p;st.days=[];st.h=[];st.hoyH=[];st.uvd=[];st.cur=null;st.raw=null;st.stamp=0;st.sel=0;st.animar=true;$('#f-busca').classList.add('oculto');$('#favadm').classList.add('oculto');$('#resu').textContent='';$('#lugar').textContent=p.name;$('#lugar-sub').textContent=p.sub||'';try{localStorage.setItem('clima30.ult',JSON.stringify(p))}catch(e){}favPintar();cargar(false)}
-$('#f-busca').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').value.trim(),box=$('#resu');if(q.length<2)return;box.textContent='Buscando…';
-  pedir(GEO+'?name='+encodeURIComponent(q)+'&count=6&language=es').then(j=>{box.textContent='';
-    if(!j.results||!j.results.length){box.textContent='No se encontró ninguna localidad con ese nombre.';return}
-    j.results.forEach(r=>{const sub=[r.admin1,r.country].filter(Boolean).join(', '),b=E('button','','',box);b.type='button';
-      b.appendChild(document.createTextNode(r.name));E('small','',sub,b);b.addEventListener('click',()=>ir({name:r.name,sub,lat:r.latitude,lon:r.longitude}))})
-  }).catch(()=>{box.textContent='No se pudo consultar el buscador de ciudades. Revise la conexión.'})});
+/* ---------- búsqueda de localidades: base oficial argentina + Open-Meteo (mundo) + OpenStreetMap (barrios y parajes, solo al tocar Buscar) ---------- */
+const limpio=t=>String(t||'').replace(/^(Provincia|Departamento|Partido|Municipio|Estado|Comunidad Aut[oó]noma) (de la |del |de los |de las |de )?/i,'').trim();
+function deGeoref(q){
+  return json(GEOREF+'/asentamientos?nombre='+encodeURIComponent(q)+'&max=15&campos=nombre,provincia.nombre,departamento.nombre,centroide.lat,centroide.lon,categoria').then(j=>(j.asentamientos||[]).filter(x=>x.centroide&&x.centroide.lat!=null).map(x=>({
+    name:x.nombre,sub:[x.departamento&&x.departamento.nombre?'Depto. '+x.departamento.nombre:null,x.provincia&&x.provincia.nombre,'Argentina'].filter(Boolean).join(', '),
+    lat:x.centroide.lat,lon:x.centroide.lon,tipo:/paraje/i.test(x.categoria||'')?'paraje':'',fuente:0,pob:0})))}
+function deOpenMeteo(q){
+  return json(GEO+'?name='+encodeURIComponent(q)+'&count=10&language=es').then(j=>(j.results||[]).filter(r=>!r.feature_code||/^(PPL|ADM)/.test(r.feature_code)).map(r=>({
+    name:r.name,sub:[r.country_code==='AR'&&r.admin2?'Depto. '+limpio(r.admin2):null,limpio(r.admin1),r.country].filter(Boolean).join(', '),lat:r.latitude,lon:r.longitude,tipo:'',fuente:1,pob:r.population||0})))}
+function deOsm(q){
+  return json(OSM+'?format=jsonv2&addressdetails=1&limit=10&accept-language=es&countrycodes=ar&q='+encodeURIComponent(q)).then(j=>(Array.isArray(j)?j:[]).filter(x=>(x.category==='place'||x.category==='boundary')&&x.name&&!/^(municipio|departamento|pedan|provincia)/i.test(x.name)&&!/^(state|county|state_district|country|province|region|municipality)$/.test(x.addresstype||'')).map(x=>{
+    const a=x.address||{},ciudad=limpio(a.city||a.town||a.village||a.municipality||''),barrio=/^(suburb|neighbourhood|quarter|city_district)$/.test(x.addresstype||''),paraje=/^(hamlet|isolated_dwelling|locality)$/.test(x.addresstype||'');
+    return{name:x.name,sub:[barrio&&ciudad&&sinAcento(ciudad)!==sinAcento(x.name)?ciudad:(a.state_district?'Depto. '+limpio(a.state_district):null),a.state,'Argentina'].filter(Boolean).join(', '),
+      lat:+x.lat,lon:+x.lon,tipo:barrio?'barrio':paraje?'paraje':'',fuente:2,pob:0}}))}
+/* orden: pesa la cercanía, corregida por la coincidencia del nombre y por la población (una ciudad grande cuenta como si estuviera más cerca) */
+function ordenarLugares(q,items,ref){
+  const k=sinAcento(q);
+  items.forEach(x=>{const n=sinAcento(x.name);x.c=n===k?0:n.indexOf(k)===0?1:(' '+n).indexOf(' '+k)>=0?2:n.indexOf(k)>=0?3:4;x.km=ref?kmEntre(ref,x):null;x.g=x.c<4?0:1; /* grupo 1: solo se parece */
+    x.peso=(x.km==null?1:x.km/(1+Math.sqrt(x.pob||0)/10))*[1,1.6,2.2,4,1][x.c]});
+  items.sort((a,b)=>a.g-b.g||a.peso-b.peso||a.fuente-b.fuente);
+  const out=[];
+  items.forEach(x=>{const i=out.findIndex(y=>sinAcento(y.name)===sinAcento(x.name)&&kmEntre(x,y)<6);
+    if(i<0)out.push(x);else if(x.fuente<out[i].fuente)out[i]=x});
+  const buenos=out.filter(x=>x.c<4);return(buenos.length?buenos:out).slice(0,8)}
+let busq=0,escribe;
+function buscar(completa){
+  const q=$('#q').value.trim(),box=$('#resu'),turno=++busq;
+  if(q.length<(completa?2:3)){if(completa)box.textContent='Escriba al menos dos letras.';return}
+  if(completa||!box.children.length)box.textContent='Buscando…';
+  const fuentes=[deGeoref(q),deOpenMeteo(q)].concat(completa?[deOsm(q)]:[]),ref=ubic||st.place;
+  Promise.all(fuentes.map(f=>f.then(v=>({v}),()=>({v:null})))).then(r=>{
+    if(turno!==busq)return; /* llegó una respuesta vieja */
+    box.textContent='';
+    if(r.every(x=>x.v===null)){box.textContent='No se pudo consultar el buscador. Revise la conexión.';return}
+    const lista=ordenarLugares(q,[].concat.apply([],r.map(x=>x.v||[])),ref);
+    lista.forEach(x=>{const b=E('button','','',box);b.type='button';b.appendChild(document.createTextNode(x.name));
+      E('small','',(x.tipo?x.tipo+' · ':'')+x.sub+(x.km!=null&&x.km>=1?' · a '+(x.km<100?Math.round(x.km):Math.round(x.km/10)*10)+' km':''),b);
+      b.addEventListener('click',()=>ir({name:x.name,sub:(x.tipo==='barrio'?x.sub:x.sub.replace(/^Depto\. [^,]+, /,'')),lat:+(+x.lat).toFixed(4),lon:+(+x.lon).toFixed(4)}))});
+    if(!lista.length)E('span','',completa?'No se encontró ninguna localidad con ese nombre. Pruebe con otra forma de escribirlo o con una localidad vecina.':'Sin resultados todavía. Toque «Buscar» para incluir barrios y parajes.',box);
+    else if(!completa)E('span','nota','¿No aparece? Toque «Buscar» para incluir barrios y parajes.',box);
+    if(r.some(x=>x.v===null)&&lista.length)E('span','nota','Una de las fuentes no respondió; la lista puede estar incompleta.',box)})}
+$('#f-busca').addEventListener('submit',e=>{e.preventDefault();clearTimeout(escribe);buscar(true)});
+$('#q').addEventListener('input',()=>{clearTimeout(escribe);escribe=setTimeout(()=>buscar(false),450)});
 $('#b-geo').addEventListener('click',()=>ubicar(true));
 let tr,ancho=window.innerWidth;window.addEventListener('resize',()=>{clearTimeout(tr);tr=setTimeout(()=>{cielo.medir();if(window.innerWidth===ancho)return;ancho=window.innerWidth;if(st.days.length)graficos();uv()},160)});
 
