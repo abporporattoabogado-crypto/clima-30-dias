@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T00:09:50.160Z",
+ "actualizado": "2026-12-16T01:21:36.202Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -52,7 +52,7 @@
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
-  "medido": "ok",
+  "medido": "sin datos",
   "avisosPropios": {
    "Río Ceballos": [],
    "Córdoba": []
