@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T17:48:28.940Z",
+ "actualizado": "2026-12-17T18:19:23.397Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -95,10 +95,14 @@
   "pronostico": "ok",
   "medido": "ok",
   "avisosPropios": {
-   "Río Ceballos": [],
-   "Córdoba": []
+   "Río Ceballos": [
+    "tormenta-2026-12-18"
+   ],
+   "Córdoba": [
+    "tormenta-2026-12-18"
+   ]
   },
-  "envios": 0,
+  "envios": 2,
   "erroresEnvio": []
  }
 }
