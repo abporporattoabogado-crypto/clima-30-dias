@@ -1,10 +1,23 @@
 {
- "actualizado": "2026-12-16T23:29:45.279Z",
+ "actualizado": "2026-12-17T00:00:10.523Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.16.23.41.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-16T23:41:00.000Z",
+   "vence": "2026-12-17T00:41:00.000Z",
+   "areas": "MENDOZA: LA PAZ - SAN RAFAEL. SAN LUIS: JUAN M. DE PUEYRREDON.",
+   "poligonos": [
+    "-34.49,-67.52 -34.46,-66.11 -33.55,-66.18 -33.65,-66.88 -33.92,-67.10 -34.22,-67.04 -34.49,-67.52"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.16.23.06.00",
    "tipo": "aviso",
@@ -29,6 +42,19 @@
    "areas": "MENDOZA: LA PAZ - SAN RAFAEL - SANTA ROSA.",
    "poligonos": [
     "-34.12,-67.83 -33.53,-68.02 -33.46,-67.71 -33.63,-67.20 -33.99,-67.17 -34.29,-67.14 -34.27,-67.84 -34.12,-67.83"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.16.23.41.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-16T23:41:00.000Z",
+   "vence": "2026-12-17T00:41:00.000Z",
+   "areas": "MENDOZA: LA PAZ - SAN RAFAEL. SAN LUIS: JUAN M. DE PUEYRREDON.",
+   "poligonos": [
+    "-34.49,-67.52 -34.46,-66.11 -33.55,-66.18 -33.65,-66.88 -33.92,-67.10 -34.22,-67.04 -34.49,-67.52"
    ]
   },
   {
