@@ -1,11 +1,24 @@
 {
- "actualizado": "2026-12-18T00:58:49.335Z",
+ "actualizado": "2026-12-18T01:49:11.896Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.01.06.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-18T01:06:00.000Z",
+   "vence": "2026-12-18T03:06:00.000Z",
+   "areas": "SANTA FE: BELGRANO - CASEROS - CONSTITUCION - GRAL LOPEZ - IRIONDO - SAN LORENZO.",
+   "poligonos": [
+    "-33.11,-61.87 -33.72,-62.22 -34.29,-62.05 -34.36,-61.75 -33.54,-60.91 -32.93,-61.20 -32.75,-61.35 -33.11,-61.87"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.18.00.42.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -32,32 +45,6 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.17.23.10.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-17T23:10:00.000Z",
-   "vence": "2026-12-18T01:10:00.000Z",
-   "areas": "SANTA FE: CASEROS - CONSTITUCION - GRAL LOPEZ - ROSARIO - SAN LORENZO. CORDOBA: MARCOS JUAREZ. BUENOS AIRES: COLON - GRAL ARENALES - PERGAMINO - ROJAS - SAN NICOLAS.",
-   "poligonos": [
-    "-33.03,-61.10 -33.06,-61.24 -33.12,-62.11 -33.51,-62.62 -33.87,-62.54 -34.31,-61.28 -33.55,-60.26 -33.03,-61.10"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.00.36.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T00:36:00.000Z",
-   "vence": "2026-12-18T02:36:00.000Z",
-   "areas": "SANTA FE: IRIONDO - ROSARIO - SAN JERONIMO - SAN LORENZO. ENTRE RIOS: DIAMANTE - VICTORIA.",
-   "poligonos": [
-    "-32.93,-61.16 -33.08,-60.98 -33.04,-60.13 -32.62,-60.03 -32.20,-60.26 -32.53,-61.28 -32.93,-61.16"
-   ]
-  },
-  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.18.00.42.00",
    "tipo": "alerta",
    "nivel": 2,
@@ -71,16 +58,29 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.17.23.10.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.01.06.00",
    "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-17T23:10:00.000Z",
-   "vence": "2026-12-18T01:10:00.000Z",
-   "areas": "SANTA FE: CASEROS - CONSTITUCION - GRAL LOPEZ - ROSARIO - SAN LORENZO. CORDOBA: MARCOS JUAREZ. BUENOS AIRES: COLON - GRAL ARENALES - PERGAMINO - ROJAS - SAN NICOLAS.",
+   "emitido": "2026-12-18T01:06:00.000Z",
+   "vence": "2026-12-18T03:06:00.000Z",
+   "areas": "SANTA FE: BELGRANO - CASEROS - CONSTITUCION - GRAL LOPEZ - IRIONDO - SAN LORENZO.",
    "poligonos": [
-    "-33.03,-61.10 -33.06,-61.24 -33.12,-62.11 -33.51,-62.62 -33.87,-62.54 -34.31,-61.28 -33.55,-60.26 -33.03,-61.10"
+    "-33.11,-61.87 -33.72,-62.22 -34.29,-62.05 -34.36,-61.75 -33.54,-60.91 -32.93,-61.20 -32.75,-61.35 -33.11,-61.87"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.00.36.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-18T00:36:00.000Z",
+   "vence": "2026-12-18T02:36:00.000Z",
+   "areas": "SANTA FE: IRIONDO - ROSARIO - SAN JERONIMO - SAN LORENZO. ENTRE RIOS: DIAMANTE - VICTORIA.",
+   "poligonos": [
+    "-32.93,-61.16 -33.08,-60.98 -33.04,-60.13 -32.62,-60.03 -32.20,-60.26 -32.53,-61.28 -32.93,-61.16"
    ]
   },
   {
@@ -875,7 +875,7 @@
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
-  "medido": "ok",
+  "medido": "sin datos",
   "avisosPropios": {
    "Río Ceballos": [
     "tormenta-2026-12-18"
