@@ -1,10 +1,36 @@
 {
- "actualizado": "2026-12-18T02:30:00.153Z",
+ "actualizado": "2026-12-18T03:17:10.611Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.02.44.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-18T02:44:00.000Z",
+   "vence": "2026-12-18T04:44:00.000Z",
+   "areas": "SANTA FE: CASEROS - CONSTITUCION - GRAL LOPEZ - ROSARIO - SAN LORENZO.",
+   "poligonos": [
+    "-33.74,-62.35 -34.00,-62.26 -34.04,-61.52 -33.18,-60.53 -32.91,-60.67 -32.76,-60.80 -33.20,-61.69 -33.74,-62.35"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.02.24.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-18T02:24:00.000Z",
+   "vence": "2026-12-18T04:24:00.000Z",
+   "areas": "LA RIOJA: CHAMICAL - GRAL A. V. PENALOZA - GRAL BELGRANO - LA RIOJA.",
+   "poligonos": [
+    "-29.97,-65.96 -30.19,-66.76 -30.58,-66.52 -30.75,-65.78 -30.10,-65.49 -29.97,-65.96"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.18.02.15.00",
    "tipo": "aviso",
@@ -30,45 +56,6 @@
    "poligonos": [
     "-33.65,-60.89 -33.97,-61.19 -34.29,-60.83 -33.79,-60.20 -33.66,-60.41 -33.65,-60.89"
    ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.01.06.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T01:06:00.000Z",
-   "vence": "2026-12-18T03:06:00.000Z",
-   "areas": "SANTA FE: BELGRANO - CASEROS - CONSTITUCION - GRAL LOPEZ - IRIONDO - SAN LORENZO.",
-   "poligonos": [
-    "-33.11,-61.87 -33.72,-62.22 -34.29,-62.05 -34.36,-61.75 -33.54,-60.91 -32.93,-61.20 -32.75,-61.35 -33.11,-61.87"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.00.42.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T00:42:00.000Z",
-   "vence": "2026-12-18T02:42:00.000Z",
-   "areas": "LA RIOJA: CHAMICAL - GRAL A. V. PENALOZA - GRAL BELGRANO - GRAL JUAN F. QUIROGA - GRAL OCAMPO.",
-   "poligonos": [
-    "-30.78,-67.01 -31.03,-66.97 -31.08,-66.56 -31.15,-65.80 -30.52,-65.71 -30.20,-65.92 -30.49,-66.84 -30.78,-67.01"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.00.36.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T00:36:00.000Z",
-   "vence": "2026-12-18T02:36:00.000Z",
-   "areas": "SANTA FE: IRIONDO - ROSARIO - SAN JERONIMO - SAN LORENZO. ENTRE RIOS: DIAMANTE - VICTORIA.",
-   "poligonos": [
-    "-32.93,-61.16 -33.08,-60.98 -33.04,-60.13 -32.62,-60.03 -32.20,-60.26 -32.53,-61.28 -32.93,-61.16"
-   ]
   }
  ],
  "smnOk": true,
@@ -81,29 +68,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-17T21:00:00.000Z",
-   "estado": "Algo nublado",
+   "hora": "2026-12-18T02:00:00.000Z",
+   "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 32.4,
+   "temp": 24.4,
    "sensacion": null,
-   "humedad": 37,
-   "viento": 20,
-   "direccion": "Norte",
-   "presion": 944.2
+   "humedad": 74,
+   "viento": 3,
+   "direccion": "Sudoeste",
+   "presion": 948.6
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-17T21:00:00.000Z",
-   "estado": "Algo nublado",
+   "hora": "2026-12-18T02:00:00.000Z",
+   "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 34.8,
-   "sensacion": null,
-   "humedad": 33,
-   "viento": 16,
-   "direccion": "Noreste",
-   "presion": 951.8
+   "temp": 27.8,
+   "sensacion": 29.4,
+   "humedad": 62,
+   "viento": 3,
+   "direccion": "Este",
+   "presion": 956.1
   }
  ],
  "notificaciones": {
@@ -119,7 +106,7 @@
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
-  "medido": "sin datos",
+  "medido": "ok",
   "avisosPropios": {
    "Río Ceballos": [
     "tormenta-2026-12-18"
