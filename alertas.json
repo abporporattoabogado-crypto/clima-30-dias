@@ -1,11 +1,37 @@
 {
- "actualizado": "2026-12-18T14:30:35.558Z",
+ "actualizado": "2026-12-18T15:16:14.031Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.15.01.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-18T15:01:00.000Z",
+   "vence": "2026-12-18T17:01:00.000Z",
+   "areas": "SANTA FE: GRAL OBLIGADO. CORRIENTES: BELLA VISTA - CONCEPCION - CURUZU CUATIA - ESQUINA - GOYA - ITUZAINGO - LAVALLE - MBURUCUYA - MERCEDES - MONTE CASEROS - PASO DE LOS LIBRES - SALADAS - SAN MARTIN - SAN MIGUEL - SAN ROQUE - SAUCE. ENTRE RIOS: FEDERACION - S. J. DE FELICIANO.",
+   "poligonos": [
+    "-30.67,-57.90 -29.30,-59.24 -28.56,-59.09 -28.01,-58.54 -28.48,-57.41 -29.37,-56.72 -29.96,-57.37 -30.67,-57.90"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.15.13.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-18T15:13:00.000Z",
+   "vence": "2026-12-18T16:13:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: MITRE - QUEBRACHOS - RIVADAVIA. CORDOBA: RIO SECO - TULUMBA.",
+   "poligonos": [
+    "-30.12,-62.32 -30.36,-63.37 -29.95,-63.72 -29.67,-62.61 -30.12,-62.32"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.18.13.24.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -19,16 +45,16 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.14.07.00",
-   "tipo": "aviso",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.15.01.00",
+   "tipo": "alerta",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T14:07:00.000Z",
-   "vence": "2026-12-18T15:07:00.000Z",
-   "areas": "CORDOBA: RIO PRIMERO - TOTORAL - TULUMBA.",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-18T15:01:00.000Z",
+   "vence": "2026-12-18T17:01:00.000Z",
+   "areas": "SANTA FE: GRAL OBLIGADO. CORRIENTES: BELLA VISTA - CONCEPCION - CURUZU CUATIA - ESQUINA - GOYA - ITUZAINGO - LAVALLE - MBURUCUYA - MERCEDES - MONTE CASEROS - PASO DE LOS LIBRES - SALADAS - SAN MARTIN - SAN MIGUEL - SAN ROQUE - SAUCE. ENTRE RIOS: FEDERACION - S. J. DE FELICIANO.",
    "poligonos": [
-    "-30.52,-63.38 -30.71,-64.10 -30.48,-64.14 -30.28,-63.43 -30.52,-63.38"
+    "-30.67,-57.90 -29.30,-59.24 -28.56,-59.09 -28.01,-58.54 -28.48,-57.41 -29.37,-56.72 -29.96,-57.37 -30.67,-57.90"
    ]
   },
   {
@@ -42,19 +68,6 @@
    "areas": "SANTA FE: GRAL OBLIGADO - SAN JAVIER - VERA. CORRIENTES: CURUZU CUATIA - ESQUINA - GOYA - LAVALLE - MERCEDES - MONTE CASEROS - SAUCE. ENTRE RIOS: CONCORDIA - FEDERACION - FEDERAL - LA PAZ - S. J. DE FELICIANO.",
    "poligonos": [
     "-30.84,-58.81 -30.11,-59.59 -29.39,-60.64 -28.83,-59.13 -29.09,-58.63 -29.79,-57.73 -30.31,-57.66 -30.93,-58.20 -30.84,-58.81"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.14.07.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T14:07:00.000Z",
-   "vence": "2026-12-18T15:07:00.000Z",
-   "areas": "CORDOBA: RIO PRIMERO - TOTORAL - TULUMBA.",
-   "poligonos": [
-    "-30.52,-63.38 -30.71,-64.10 -30.48,-64.14 -30.28,-63.43 -30.52,-63.38"
    ]
   },
   {
