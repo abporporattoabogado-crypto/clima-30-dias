@@ -1,10 +1,49 @@
 {
- "actualizado": "2026-12-19T01:17:35.752Z",
+ "actualizado": "2026-12-19T02:03:17.138Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.01.31.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-19T01:31:00.000Z",
+   "vence": "2026-12-19T03:31:00.000Z",
+   "areas": "FORMOSA: FORMOSA - LAISHI - PIRANE.",
+   "poligonos": [
+    "-26.29,-58.19 -26.20,-59.19 -25.61,-58.57 -25.88,-57.81 -26.29,-58.19"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.01.28.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-19T01:28:00.000Z",
+   "vence": "2026-12-19T03:28:00.000Z",
+   "areas": "FORMOSA: FORMOSA - PILAGAS - PILCOMAYO - PIRANE.",
+   "poligonos": [
+    "-25.85,-57.91 -25.36,-59.15 -24.93,-58.32 -25.33,-57.50 -25.85,-57.91"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.01.11.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-19T01:11:00.000Z",
+   "vence": "2026-12-19T03:11:00.000Z",
+   "areas": "SALTA: ANTA - METAN - R. DE LA FRONTERA. SANTIAGO DEL ESTERO: COPO - PELLEGRINI.",
+   "poligonos": [
+    "-26.04,-64.70 -26.27,-64.42 -26.30,-63.96 -26.03,-63.56 -25.50,-63.66 -25.32,-64.56 -26.04,-64.70"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.19.01.07.00",
    "tipo": "aviso",
@@ -29,6 +68,19 @@
    "areas": "SANTIAGO DEL ESTERO: ATAMISQUI - AVELLANEDA - OJO DE AGUA - QUEBRACHOS - SALAVINA.",
    "poligonos": [
     "-28.64,-64.04 -29.32,-63.77 -28.76,-62.93 -28.33,-63.39 -28.47,-63.76 -28.64,-64.04"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.01.40.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-19T01:40:00.000Z",
+   "vence": "2026-12-19T02:40:00.000Z",
+   "areas": "MISIONES: GRAL MANUEL BELGRANO - SAN PEDRO.",
+   "poligonos": [
+    "-26.39,-54.17 -25.82,-54.14 -25.88,-53.80 -26.27,-53.65 -26.49,-53.70 -26.39,-54.17"
    ]
   },
   {
@@ -84,68 +136,16 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.23.36.00",
-   "tipo": "aviso",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.00.41.00",
+   "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T23:36:00.000Z",
-   "vence": "2026-12-19T01:36:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: BANDA - JIMENEZ - PELLEGRINI - RIO HONDO. TUCUMAN: BURRUYACU - CRUZ ALTA - FAMAILLA - LEALES - LULES - S. M. DE TUCUMAN - TAFI VIEJO - TRANCAS - YERBA BUENA.",
+   "emitido": "2026-12-19T00:41:00.000Z",
+   "vence": "2026-12-19T02:41:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: ATAMISQUI - AVELLANEDA - OJO DE AGUA - QUEBRACHOS - SALAVINA.",
    "poligonos": [
-    "-26.43,-65.33 -27.08,-65.42 -27.62,-64.84 -27.49,-64.05 -26.71,-64.03 -26.32,-63.99 -26.28,-64.79 -26.43,-65.33"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.23.29.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T23:29:00.000Z",
-   "vence": "2026-12-19T01:29:00.000Z",
-   "areas": "MENDOZA: MALARGUE. LA PAMPA: CHICAL CO - PUELEN.",
-   "poligonos": [
-    "-36.49,-68.62 -37.13,-68.55 -37.19,-67.70 -37.16,-67.18 -36.05,-67.21 -36.06,-68.66 -36.49,-68.62"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.23.24.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T23:24:00.000Z",
-   "vence": "2026-12-19T01:24:00.000Z",
-   "areas": "RIO NEGRO: SAN ANTONIO - VALCHETA. CHUBUT: BIEDMA - TELSEN.",
-   "poligonos": [
-    "-41.74,-66.50 -42.34,-66.57 -42.46,-65.30 -41.72,-65.25 -41.74,-66.50"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.00.19.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-19T00:19:00.000Z",
-   "vence": "2026-12-19T02:19:00.000Z",
-   "areas": "CORRIENTES: CONCEPCION - GRAL ALVEAR - ITUZAINGO - MERCEDES - PASO DE LOS LIBRES - SAN MARTIN - SAN MIGUEL.",
-   "poligonos": [
-    "-29.40,-57.13 -28.50,-58.29 -28.10,-57.63 -28.88,-56.54 -29.40,-57.13"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.00.21.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-19T00:21:00.000Z",
-   "vence": "2026-12-19T02:21:00.000Z",
-   "areas": "MISIONES: EL DORADO - GUARANI - MONTECARLO - SAN PEDRO.",
-   "poligonos": [
-    "-26.70,-54.82 -26.29,-54.67 -26.51,-53.71 -26.88,-53.66 -27.21,-54.00 -26.70,-54.82"
+    "-28.64,-64.04 -29.32,-63.77 -28.76,-62.93 -28.33,-63.39 -28.47,-63.76 -28.64,-64.04"
    ]
   },
   {
@@ -159,6 +159,45 @@
    "areas": "MENDOZA: GRAL ALVEAR - SAN RAFAEL. SAN LUIS: GDOR DUPUY. LA PAMPA: CHALILEO - CHICAL CO.",
    "poligonos": [
     "-36.01,-67.94 -36.49,-67.83 -36.69,-67.13 -36.70,-66.18 -36.19,-66.13 -35.68,-66.30 -35.47,-66.72 -35.46,-67.61 -36.01,-67.94"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.01.28.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-19T01:28:00.000Z",
+   "vence": "2026-12-19T03:28:00.000Z",
+   "areas": "FORMOSA: FORMOSA - PILAGAS - PILCOMAYO - PIRANE.",
+   "poligonos": [
+    "-25.85,-57.91 -25.36,-59.15 -24.93,-58.32 -25.33,-57.50 -25.85,-57.91"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.01.31.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-19T01:31:00.000Z",
+   "vence": "2026-12-19T03:31:00.000Z",
+   "areas": "FORMOSA: FORMOSA - LAISHI - PIRANE.",
+   "poligonos": [
+    "-26.29,-58.19 -26.20,-59.19 -25.61,-58.57 -25.88,-57.81 -26.29,-58.19"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.01.40.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-19T01:40:00.000Z",
+   "vence": "2026-12-19T02:40:00.000Z",
+   "areas": "MISIONES: GRAL MANUEL BELGRANO - SAN PEDRO.",
+   "poligonos": [
+    "-26.39,-54.17 -25.82,-54.14 -25.88,-53.80 -26.27,-53.65 -26.49,-53.70 -26.39,-54.17"
    ]
   },
   {
@@ -175,29 +214,16 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.00.14.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.00.21.00",
    "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-19T00:14:00.000Z",
-   "vence": "2026-12-19T02:14:00.000Z",
-   "areas": "FORMOSA: FORMOSA - LAISHI - PIRANE. CHACO: 1 DE MAYO - BERMEJO - LDOR GRAL S. MARTIN.",
+   "emitido": "2026-12-19T00:21:00.000Z",
+   "vence": "2026-12-19T02:21:00.000Z",
+   "areas": "MISIONES: EL DORADO - GUARANI - MONTECARLO - SAN PEDRO.",
    "poligonos": [
-    "-27.18,-58.67 -26.41,-59.72 -26.18,-59.57 -26.30,-58.17 -26.67,-58.18 -27.18,-58.67"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.00.41.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-19T00:41:00.000Z",
-   "vence": "2026-12-19T02:41:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: ATAMISQUI - AVELLANEDA - OJO DE AGUA - QUEBRACHOS - SALAVINA.",
-   "poligonos": [
-    "-28.64,-64.04 -29.32,-63.77 -28.76,-62.93 -28.33,-63.39 -28.47,-63.76 -28.64,-64.04"
+    "-26.70,-54.82 -26.29,-54.67 -26.51,-53.71 -26.88,-53.66 -27.21,-54.00 -26.70,-54.82"
    ]
   },
   {
@@ -214,42 +240,29 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.23.24.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.00.14.00",
    "tipo": "alerta",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-19T00:14:00.000Z",
+   "vence": "2026-12-19T02:14:00.000Z",
+   "areas": "FORMOSA: FORMOSA - LAISHI - PIRANE. CHACO: 1 DE MAYO - BERMEJO - LDOR GRAL S. MARTIN.",
+   "poligonos": [
+    "-27.18,-58.67 -26.41,-59.72 -26.18,-59.57 -26.30,-58.17 -26.67,-58.18 -27.18,-58.67"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.19.00.19.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
    "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T23:24:00.000Z",
-   "vence": "2026-12-19T01:24:00.000Z",
-   "areas": "RIO NEGRO: SAN ANTONIO - VALCHETA. CHUBUT: BIEDMA - TELSEN.",
+   "emitido": "2026-12-19T00:19:00.000Z",
+   "vence": "2026-12-19T02:19:00.000Z",
+   "areas": "CORRIENTES: CONCEPCION - GRAL ALVEAR - ITUZAINGO - MERCEDES - PASO DE LOS LIBRES - SAN MARTIN - SAN MIGUEL.",
    "poligonos": [
-    "-41.74,-66.50 -42.34,-66.57 -42.46,-65.30 -41.72,-65.25 -41.74,-66.50"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.23.29.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T23:29:00.000Z",
-   "vence": "2026-12-19T01:29:00.000Z",
-   "areas": "MENDOZA: MALARGUE. LA PAMPA: CHICAL CO - PUELEN.",
-   "poligonos": [
-    "-36.49,-68.62 -37.13,-68.55 -37.19,-67.70 -37.16,-67.18 -36.05,-67.21 -36.06,-68.66 -36.49,-68.62"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.18.23.36.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-18T23:36:00.000Z",
-   "vence": "2026-12-19T01:36:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: BANDA - JIMENEZ - PELLEGRINI - RIO HONDO. TUCUMAN: BURRUYACU - CRUZ ALTA - FAMAILLA - LEALES - LULES - S. M. DE TUCUMAN - TAFI VIEJO - TRANCAS - YERBA BUENA.",
-   "poligonos": [
-    "-26.43,-65.33 -27.08,-65.42 -27.62,-64.84 -27.49,-64.05 -26.71,-64.03 -26.32,-63.99 -26.28,-64.79 -26.43,-65.33"
+    "-29.40,-57.13 -28.50,-58.29 -28.10,-57.63 -28.88,-56.54 -29.40,-57.13"
    ]
   },
   {
