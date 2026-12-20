@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T07:22:05.885Z",
+ "actualizado": "2026-12-20T08:04:46.498Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -19,29 +19,29 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.05.48.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.07.52.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
    "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T05:48:00.000Z",
-   "vence": "2026-12-20T07:48:00.000Z",
-   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - GRAL ALVARADO - GRAL PUEYRREDON - LOBERIA - TANDIL.",
+   "emitido": "2026-12-20T07:52:00.000Z",
+   "vence": "2026-12-20T08:52:00.000Z",
+   "areas": "BUENOS AIRES: AYACUCHO - GRAL BELGRANO - LAS FLORES - PILA - RAUCH.",
    "poligonos": [
-    "-37.21,-58.62 -37.32,-59.06 -38.55,-58.54 -38.07,-57.54 -37.58,-58.08 -37.16,-58.19 -37.21,-58.62"
+    "-35.64,-59.10 -36.25,-59.44 -36.73,-58.35 -35.95,-58.12 -35.64,-59.10"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.05.34.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.07.28.00",
    "tipo": "aviso",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T05:34:00.000Z",
-   "vence": "2026-12-20T07:34:00.000Z",
-   "areas": "CORDOBA: GRAL ROCA - JUAREZ CELMAN - PRES ROQUE S. PENA - RIO CUARTO.",
+   "emitido": "2026-12-20T07:28:00.000Z",
+   "vence": "2026-12-20T08:28:00.000Z",
+   "areas": "BUENOS AIRES: CAMPANA - ESCOBAR - EXALTACION DE LA CRUZ - JOSE C. PAZ - MALVINAS ARGENTINA - PILAR - SAN FERNANDO - TIGRE - ZARATE.",
    "poligonos": [
-    "-33.59,-64.69 -34.06,-64.74 -34.37,-64.16 -34.56,-63.84 -34.35,-63.60 -33.76,-63.58 -33.42,-63.91 -33.36,-64.55 -33.59,-64.69"
+    "-34.02,-58.93 -33.88,-59.18 -34.13,-59.24 -34.56,-58.76 -34.09,-58.41 -34.03,-58.90 -34.02,-58.93"
    ]
   },
   {
@@ -58,29 +58,29 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.05.48.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.07.52.00",
    "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
    "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T05:48:00.000Z",
-   "vence": "2026-12-20T07:48:00.000Z",
-   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - GRAL ALVARADO - GRAL PUEYRREDON - LOBERIA - TANDIL.",
+   "emitido": "2026-12-20T07:52:00.000Z",
+   "vence": "2026-12-20T08:52:00.000Z",
+   "areas": "BUENOS AIRES: AYACUCHO - GRAL BELGRANO - LAS FLORES - PILA - RAUCH.",
    "poligonos": [
-    "-37.21,-58.62 -37.32,-59.06 -38.55,-58.54 -38.07,-57.54 -37.58,-58.08 -37.16,-58.19 -37.21,-58.62"
+    "-35.64,-59.10 -36.25,-59.44 -36.73,-58.35 -35.95,-58.12 -35.64,-59.10"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.05.34.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.07.28.00",
    "tipo": "alerta",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T05:34:00.000Z",
-   "vence": "2026-12-20T07:34:00.000Z",
-   "areas": "CORDOBA: GRAL ROCA - JUAREZ CELMAN - PRES ROQUE S. PENA - RIO CUARTO.",
+   "emitido": "2026-12-20T07:28:00.000Z",
+   "vence": "2026-12-20T08:28:00.000Z",
+   "areas": "BUENOS AIRES: CAMPANA - ESCOBAR - EXALTACION DE LA CRUZ - JOSE C. PAZ - MALVINAS ARGENTINA - PILAR - SAN FERNANDO - TIGRE - ZARATE.",
    "poligonos": [
-    "-33.59,-64.69 -34.06,-64.74 -34.37,-64.16 -34.56,-63.84 -34.35,-63.60 -33.76,-63.58 -33.42,-63.91 -33.36,-64.55 -33.59,-64.69"
+    "-34.02,-58.93 -33.88,-59.18 -34.13,-59.24 -34.56,-58.76 -34.09,-58.41 -34.03,-58.90 -34.02,-58.93"
    ]
   },
   {
