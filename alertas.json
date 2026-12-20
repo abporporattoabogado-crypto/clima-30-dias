@@ -1,10 +1,36 @@
 {
- "actualizado": "2026-12-20T21:14:26.453Z",
+ "actualizado": "2026-12-20T21:58:06.227Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.21.39.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-20T21:39:00.000Z",
+   "vence": "2026-12-20T22:39:00.000Z",
+   "areas": "SAN LUIS: GRAL PEDERNERA.",
+   "poligonos": [
+    "-34.01,-66.14 -33.83,-66.28 -33.52,-65.33 -33.77,-65.16 -34.01,-66.14"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.21.09.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-20T21:09:00.000Z",
+   "vence": "2026-12-20T22:09:00.000Z",
+   "areas": "BUENOS AIRES: BALCARCE - GRAL ALVARADO - GRAL PUEYRREDON - LOBERIA.",
+   "poligonos": [
+    "-38.28,-58.48 -38.13,-58.54 -37.85,-57.81 -38.14,-57.71 -38.28,-58.48"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.20.21.03.00",
    "tipo": "aviso",
