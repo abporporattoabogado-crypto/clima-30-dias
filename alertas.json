@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T19:08:35.247Z",
+ "actualizado": "2026-12-20T19:43:12.420Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -870,7 +870,7 @@
     "calor-2026-12-21"
    ]
   },
-  "envios": 1,
+  "envios": 0,
   "erroresEnvio": []
  }
 }
