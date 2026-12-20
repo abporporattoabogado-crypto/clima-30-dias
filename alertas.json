@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-20T16:49:49.887Z",
+ "actualizado": "2026-12-20T17:37:26.617Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.15.59.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.17.08.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T15:59:00.000Z",
-   "vence": "2026-12-20T16:59:00.000Z",
-   "areas": "ENTRE RIOS: SAN SALVADOR - VILLAGUAY.",
+   "emitido": "2026-12-20T17:08:00.000Z",
+   "vence": "2026-12-20T18:08:00.000Z",
+   "areas": "ENTRE RIOS: CONCORDIA - SAN SALVADOR - VILLAGUAY.",
    "poligonos": [
-    "-31.80,-58.76 -31.61,-58.85 -31.48,-58.55 -31.76,-58.44 -31.80,-58.76"
+    "-31.49,-58.52 -31.38,-58.60 -31.22,-58.35 -31.37,-58.24 -31.49,-58.25 -31.49,-58.52"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.15.54.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.17.05.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T15:54:00.000Z",
-   "vence": "2026-12-20T16:54:00.000Z",
-   "areas": "BUENOS AIRES: CHASCOMUS - PUNTA INDIO. RIO DE LA PLATA: RIO DE LA PLATA EXTERIOR - RIO DE LA PLATA INTERIOR.",
+   "emitido": "2026-12-20T17:05:00.000Z",
+   "vence": "2026-12-20T18:05:00.000Z",
+   "areas": "BUENOS AIRES: MAGDALENA - PUNTA INDIO. RIO DE LA PLATA: RIO DE LA PLATA INTERIOR.",
    "poligonos": [
-    "-35.71,-58.00 -35.58,-58.09 -35.24,-57.21 -35.44,-57.07 -35.65,-57.26 -35.71,-58.00"
+    "-35.48,-57.59 -35.36,-57.71 -35.14,-57.31 -35.33,-57.13 -35.48,-57.59"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.15.59.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.17.08.00",
    "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T15:59:00.000Z",
-   "vence": "2026-12-20T16:59:00.000Z",
-   "areas": "ENTRE RIOS: SAN SALVADOR - VILLAGUAY.",
+   "emitido": "2026-12-20T17:08:00.000Z",
+   "vence": "2026-12-20T18:08:00.000Z",
+   "areas": "ENTRE RIOS: CONCORDIA - SAN SALVADOR - VILLAGUAY.",
    "poligonos": [
-    "-31.80,-58.76 -31.61,-58.85 -31.48,-58.55 -31.76,-58.44 -31.80,-58.76"
+    "-31.49,-58.52 -31.38,-58.60 -31.22,-58.35 -31.37,-58.24 -31.49,-58.25 -31.49,-58.52"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.15.54.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.17.05.00",
    "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T15:54:00.000Z",
-   "vence": "2026-12-20T16:54:00.000Z",
-   "areas": "BUENOS AIRES: CHASCOMUS - PUNTA INDIO. RIO DE LA PLATA: RIO DE LA PLATA EXTERIOR - RIO DE LA PLATA INTERIOR.",
+   "emitido": "2026-12-20T17:05:00.000Z",
+   "vence": "2026-12-20T18:05:00.000Z",
+   "areas": "BUENOS AIRES: MAGDALENA - PUNTA INDIO. RIO DE LA PLATA: RIO DE LA PLATA INTERIOR.",
    "poligonos": [
-    "-35.71,-58.00 -35.58,-58.09 -35.24,-57.21 -35.44,-57.07 -35.65,-57.26 -35.71,-58.00"
+    "-35.48,-57.59 -35.36,-57.71 -35.14,-57.31 -35.33,-57.13 -35.48,-57.59"
    ]
   },
   {
