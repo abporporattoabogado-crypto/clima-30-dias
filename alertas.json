@@ -1,60 +1,34 @@
 {
- "actualizado": "2026-12-20T19:43:12.420Z",
+ "actualizado": "2026-12-20T20:19:26.462Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.18.19.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.19.48.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T18:19:00.000Z",
-   "vence": "2026-12-20T20:19:00.000Z",
-   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - GRAL GUIDO - MAIPU - MAR CHIQUITA.",
+   "emitido": "2026-12-20T19:48:00.000Z",
+   "vence": "2026-12-20T20:48:00.000Z",
+   "areas": "CORDOBA: RIO CUARTO. SAN LUIS: GRAL PEDERNERA.",
    "poligonos": [
-    "-37.71,-58.50 -37.34,-58.50 -36.96,-58.51 -36.68,-57.89 -36.98,-57.83 -37.38,-57.87 -37.65,-57.89 -37.71,-58.50"
+    "-33.61,-65.50 -33.26,-65.50 -33.22,-64.28 -33.65,-64.33 -33.61,-65.50"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.18.47.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T18:47:00.000Z",
-   "vence": "2026-12-20T19:47:00.000Z",
-   "areas": "ENTRE RIOS: FEDERAL - LA PAZ - S. J. DE FELICIANO.",
-   "poligonos": [
-    "-31.19,-59.10 -31.07,-59.35 -30.53,-58.96 -30.67,-58.50 -31.19,-59.10"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.18.19.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.19.48.00",
    "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T18:19:00.000Z",
-   "vence": "2026-12-20T20:19:00.000Z",
-   "areas": "BUENOS AIRES: AYACUCHO - BALCARCE - GRAL GUIDO - MAIPU - MAR CHIQUITA.",
+   "emitido": "2026-12-20T19:48:00.000Z",
+   "vence": "2026-12-20T20:48:00.000Z",
+   "areas": "CORDOBA: RIO CUARTO. SAN LUIS: GRAL PEDERNERA.",
    "poligonos": [
-    "-37.71,-58.50 -37.34,-58.50 -36.96,-58.51 -36.68,-57.89 -36.98,-57.83 -37.38,-57.87 -37.65,-57.89 -37.71,-58.50"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.18.47.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-20T18:47:00.000Z",
-   "vence": "2026-12-20T19:47:00.000Z",
-   "areas": "ENTRE RIOS: FEDERAL - LA PAZ - S. J. DE FELICIANO.",
-   "poligonos": [
-    "-31.19,-59.10 -31.07,-59.35 -30.53,-58.96 -30.67,-58.50 -31.19,-59.10"
+    "-33.61,-65.50 -33.26,-65.50 -33.22,-64.28 -33.65,-64.33 -33.61,-65.50"
    ]
   },
   {
