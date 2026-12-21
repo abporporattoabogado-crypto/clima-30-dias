@@ -1,60 +1,34 @@
 {
- "actualizado": "2026-12-21T06:44:36.906Z",
+ "actualizado": "2026-12-21T08:05:21.660Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.06.01.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.07.44.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T07:44:00.000Z",
+   "vence": "2026-12-21T09:44:00.000Z",
+   "areas": "MENDOZA: GRAL ALVEAR. SAN LUIS: GDOR DUPUY.",
+   "poligonos": [
+    "-34.65,-67.67 -34.70,-66.37 -35.20,-66.32 -35.08,-67.72 -34.65,-67.67"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.07.31.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T06:01:00.000Z",
-   "vence": "2026-12-21T08:01:00.000Z",
-   "areas": "SANTA FE: GRAL LOPEZ. BUENOS AIRES: COLON - GRAL ARENALES - L. N. ALEM - ROJAS.",
+   "emitido": "2026-12-21T07:31:00.000Z",
+   "vence": "2026-12-21T09:31:00.000Z",
+   "areas": "BUENOS AIRES: ARRECIFES - CAP SARMIENTO - CARMEN DE ARECO - CHACABUCO - CHIVILCOY - COLON - MERCEDES - PERGAMINO - ROJAS - S. A. DE GILES - SALTO - SAN A. ARECO - SUIPACHA.",
    "poligonos": [
-    "-33.96,-61.43 -34.26,-61.75 -34.50,-61.57 -34.09,-60.90 -33.86,-61.01 -33.85,-61.34 -33.96,-61.43"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.04.49.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T04:49:00.000Z",
-   "vence": "2026-12-21T06:49:00.000Z",
-   "areas": "SANTA FE: GRAL LOPEZ. BUENOS AIRES: FLORENTINO AMEGHINO - GRAL PINTO - GRAL VILLEGAS - L. N. ALEM.",
-   "poligonos": [
-    "-35.06,-62.84 -34.96,-62.38 -34.92,-62.06 -34.51,-61.61 -34.25,-61.76 -34.16,-62.12 -34.85,-62.97 -35.06,-62.84"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.04.49.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T04:49:00.000Z",
-   "vence": "2026-12-21T06:49:00.000Z",
-   "areas": "SANTA FE: GRAL LOPEZ. BUENOS AIRES: FLORENTINO AMEGHINO - GRAL PINTO - GRAL VILLEGAS - L. N. ALEM.",
-   "poligonos": [
-    "-35.06,-62.84 -34.96,-62.38 -34.92,-62.06 -34.51,-61.61 -34.25,-61.76 -34.16,-62.12 -34.85,-62.97 -35.06,-62.84"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.06.01.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T06:01:00.000Z",
-   "vence": "2026-12-21T08:01:00.000Z",
-   "areas": "SANTA FE: GRAL LOPEZ. BUENOS AIRES: COLON - GRAL ARENALES - L. N. ALEM - ROJAS.",
-   "poligonos": [
-    "-33.96,-61.43 -34.26,-61.75 -34.50,-61.57 -34.09,-60.90 -33.86,-61.01 -33.85,-61.34 -33.96,-61.43"
+    "-33.79,-61.03 -34.09,-60.88 -35.01,-59.75 -34.72,-59.31 -33.94,-60.00 -33.56,-60.82 -33.79,-61.03"
    ]
   }
  ],
@@ -68,29 +42,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-21T06:00:00.000Z",
+   "hora": "2026-12-21T07:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 21.9,
+   "temp": 22.3,
    "sensacion": null,
-   "humedad": 81,
-   "viento": 11,
+   "humedad": 79,
+   "viento": 9,
    "direccion": "Norte",
-   "presion": 953.2
+   "presion": 952.2
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-21T06:00:00.000Z",
+   "hora": "2026-12-21T07:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 25,
+   "temp": 24.6,
    "sensacion": null,
    "humedad": 78,
-   "viento": 3,
+   "viento": 5,
    "direccion": "Norte",
-   "presion": 960.8
+   "presion": 960
   }
  ],
  "notificaciones": {
