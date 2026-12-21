@@ -1,10 +1,23 @@
 {
- "actualizado": "2026-12-21T08:05:21.660Z",
+ "actualizado": "2026-12-21T09:00:39.301Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.08.48.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T08:48:00.000Z",
+   "vence": "2026-12-21T10:48:00.000Z",
+   "areas": "BUENOS AIRES: ARRECIFES - BARADERO - CAMPANA - CAP SARMIENTO - EXALTACION DE LA CRUZ - PERGAMINO - RAMALLO - S. A. DE GILES - SAN A. ARECO - SAN NICOLAS - SAN PEDRO - ZARATE.",
+   "poligonos": [
+    "-34.18,-59.73 -34.37,-59.64 -34.57,-59.67 -34.30,-58.95 -34.13,-58.88 -33.33,-60.27 -33.64,-60.45 -34.18,-59.73"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.21.07.44.00",
    "tipo": "aviso",
