@@ -1,11 +1,24 @@
 {
- "actualizado": "2026-12-21T03:03:25.817Z",
+ "actualizado": "2026-12-21T03:56:13.284Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.03.08.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T03:08:00.000Z",
+   "vence": "2026-12-21T05:08:00.000Z",
+   "areas": "BUENOS AIRES: CARLOS TEJEDOR - FLORENTINO AMEGHINO - GRAL VILLEGAS - RIVADAVIA. LA PAMPA: CHAPALEUFU - MARACO - PARERA - REALICO - TRENEL.",
+   "poligonos": [
+    "-35.73,-64.80 -35.80,-63.23 -34.97,-62.25 -34.46,-62.71 -34.50,-63.26 -35.04,-63.34 -35.10,-64.48 -35.73,-64.80"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.21.02.00.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -19,42 +32,16 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.02.25.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T02:25:00.000Z",
-   "vence": "2026-12-21T03:25:00.000Z",
-   "areas": "BUENOS AIRES: GRAL VILLEGAS - RIVADAVIA. LA PAMPA: CHAPALEUFU - MARACO - REALICO.",
-   "poligonos": [
-    "-35.02,-64.41 -35.00,-63.02 -35.57,-62.85 -35.81,-63.64 -35.51,-63.47 -35.28,-63.92 -35.02,-64.41"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.01.18.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T01:18:00.000Z",
-   "vence": "2026-12-21T03:18:00.000Z",
-   "areas": "SAN LUIS: GDOR DUPUY. LA PAMPA: CHAPALEUFU - CONHELO - LOVENTUE - MARACO - PARERA - QUEMU QUEMU - REALICO - SANTA ROSA - TOAY - TRENEL.",
-   "poligonos": [
-    "-36.50,-65.96 -36.70,-64.28 -36.34,-64.06 -35.54,-63.47 -35.05,-64.44 -36.08,-65.96 -36.50,-65.96"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.02.25.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.03.08.00",
    "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
    "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T02:25:00.000Z",
-   "vence": "2026-12-21T03:25:00.000Z",
-   "areas": "BUENOS AIRES: GRAL VILLEGAS - RIVADAVIA. LA PAMPA: CHAPALEUFU - MARACO - REALICO.",
+   "emitido": "2026-12-21T03:08:00.000Z",
+   "vence": "2026-12-21T05:08:00.000Z",
+   "areas": "BUENOS AIRES: CARLOS TEJEDOR - FLORENTINO AMEGHINO - GRAL VILLEGAS - RIVADAVIA. LA PAMPA: CHAPALEUFU - MARACO - PARERA - REALICO - TRENEL.",
    "poligonos": [
-    "-35.02,-64.41 -35.00,-63.02 -35.57,-62.85 -35.81,-63.64 -35.51,-63.47 -35.28,-63.92 -35.02,-64.41"
+    "-35.73,-64.80 -35.80,-63.23 -34.97,-62.25 -34.46,-62.71 -34.50,-63.26 -35.04,-63.34 -35.10,-64.48 -35.73,-64.80"
    ]
   },
   {
@@ -68,19 +55,6 @@
    "areas": "CORDOBA: JUAREZ CELMAN - RIO CUARTO - TERCERO ARRIBA.",
    "poligonos": [
     "-33.16,-64.40 -33.14,-63.51 -32.38,-63.63 -32.43,-64.43 -33.16,-64.40"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.01.18.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T01:18:00.000Z",
-   "vence": "2026-12-21T03:18:00.000Z",
-   "areas": "SAN LUIS: GDOR DUPUY. LA PAMPA: CHAPALEUFU - CONHELO - LOVENTUE - MARACO - PARERA - QUEMU QUEMU - REALICO - SANTA ROSA - TOAY - TRENEL.",
-   "poligonos": [
-    "-36.50,-65.96 -36.70,-64.28 -36.34,-64.06 -35.54,-63.47 -35.05,-64.44 -36.08,-65.96 -36.50,-65.96"
    ]
   },
   {
@@ -344,7 +318,7 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.22.55.19.74",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.22.55.19.73",
    "tipo": "alerta",
    "nivel": 1,
    "titular": "Tormentas",
@@ -353,7 +327,7 @@
    "vence": "2026-12-21T17:59:59.000Z",
    "areas": "",
    "poligonos": [
-    "-37.54,-57.18 -37.62,-57.26 -37.7,-57.36 -37.78,-57.46 -37.84,-57.5 -37.96,-57.54 -38.02,-57.54 -38.02,-57.52 -38.04,-57.54 -38.1,-57.54 -38.12,-57.6 -38.16,-57.62 -38.22,-57.7 -38.26,-57.82 -38.3,-57.84 -38.34,-57.96 -38.38,-58.06 -38.42,-58.16 -38.44,-58.24 -38.38,-58.28 -38.36,-58.28 -38.3,-58.3 -38.26,-58.34 -38.08,-58.34 -38.14,-58.26 -37.96,-58.06 -38.02,-57.96 -38,-57.9 -37.76,-57.82 -37.7,-57.74 -37.68,-57.78 -37.36,-57.44 -37.42,-57.36 -37.54,-57.18"
+    "-36.84,-57.04 -37.02,-57.18 -37.16,-57.26 -37.32,-57.4 -37.36,-57.44 -37.68,-57.78 -37.7,-57.74 -37.76,-57.82 -38,-57.9 -38.02,-57.96 -37.96,-58.06 -38.14,-58.26 -38.08,-58.34 -38.06,-58.34 -37.98,-58.46 -37.88,-58.6 -37.82,-58.5 -37.74,-58.62 -37.58,-58.82 -37.54,-58.76 -37.4,-58.62 -37.12,-58.98 -37.14,-58.98 -37.06,-59.1 -37.04,-59.06 -37.02,-59.04 -37,-59.04 -36.94,-59 -36.94,-58.94 -36.9,-58.94 -36.88,-58.92 -36.86,-58.88 -36.84,-58.88 -36.84,-58.84 -36.8,-58.8 -36.76,-58.7 -36.74,-58.7 -36.74,-58.66 -36.7,-58.72 -36.46,-58.44 -36.62,-58.22 -36.52,-58.1 -36.5,-58.14 -36.46,-58.2 -36.34,-58.06 -36.28,-58 -36.3,-57.96 -36.44,-57.78 -36.46,-57.82 -36.5,-57.78 -36.56,-57.84 -36.64,-57.76 -36.64,-57.78 -36.7,-57.68 -36.72,-57.64 -36.58,-57.5 -36.58,-57.46 -36.66,-57.34 -36.74,-57.24 -36.74,-57.22 -36.84,-57.12 -36.84,-57.04"
    ]
   },
   {
@@ -513,6 +487,19 @@
    ]
   },
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.22.55.19.74",
+   "tipo": "alerta",
+   "nivel": 1,
+   "titular": "Tormentas",
+   "instruccion": "1- Evit&#xE1; salir. 2- No saques la basura y limpi&#xE1; desag&#xFC;es y sumideros. 3- Desconect&#xE1; los electrodom&#xE9;sticos y cort&#xE1; el suministro el&#xE9;ctrico si ingresa agua 4- Cerr&#xE1; y alejate de puertas y ventanas. 5- Retir&#xE1; o asegur&#xE1; objetos que puedan ser arrastrados por el viento. 6- Si est&#xE1;s al aire libre, busc&#xE1; refugio inmediato en un edificio, casa o veh&#xED;culo cerrado.",
+   "emitido": "2026-12-21T01:55:19.000Z",
+   "vence": "2026-12-21T17:59:59.000Z",
+   "areas": "",
+   "poligonos": [
+    "-37.54,-57.18 -37.62,-57.26 -37.7,-57.36 -37.78,-57.46 -37.84,-57.5 -37.96,-57.54 -38.02,-57.54 -38.02,-57.52 -38.04,-57.54 -38.1,-57.54 -38.12,-57.6 -38.16,-57.62 -38.22,-57.7 -38.26,-57.82 -38.3,-57.84 -38.34,-57.96 -38.38,-58.06 -38.42,-58.16 -38.44,-58.24 -38.38,-58.28 -38.36,-58.28 -38.3,-58.3 -38.26,-58.34 -38.08,-58.34 -38.14,-58.26 -37.96,-58.06 -38.02,-57.96 -38,-57.9 -37.76,-57.82 -37.7,-57.74 -37.68,-57.78 -37.36,-57.44 -37.42,-57.36 -37.54,-57.18"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.20.22.55.19.51",
    "tipo": "alerta",
    "nivel": 1,
@@ -523,19 +510,6 @@
    "areas": "",
    "poligonos": [
     "-37.54,-57.18 -37.62,-57.26 -37.7,-57.36 -37.78,-57.46 -37.84,-57.5 -37.96,-57.54 -38.02,-57.54 -38.02,-57.52 -38.04,-57.54 -38.1,-57.54 -38.12,-57.6 -38.16,-57.62 -38.22,-57.7 -38.26,-57.82 -38.3,-57.84 -38.34,-57.96 -38.38,-58.06 -38.42,-58.16 -38.44,-58.24 -38.38,-58.28 -38.36,-58.28 -38.3,-58.3 -38.26,-58.34 -38.08,-58.34 -38.14,-58.26 -37.96,-58.06 -38.02,-57.96 -38,-57.9 -37.76,-57.82 -37.7,-57.74 -37.68,-57.78 -37.36,-57.44 -37.42,-57.36 -37.54,-57.18"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.22.55.19.73",
-   "tipo": "alerta",
-   "nivel": 1,
-   "titular": "Tormentas",
-   "instruccion": "1- Evit&#xE1; salir. 2- No saques la basura y limpi&#xE1; desag&#xFC;es y sumideros. 3- Desconect&#xE1; los electrodom&#xE9;sticos y cort&#xE1; el suministro el&#xE9;ctrico si ingresa agua 4- Cerr&#xE1; y alejate de puertas y ventanas. 5- Retir&#xE1; o asegur&#xE1; objetos que puedan ser arrastrados por el viento. 6- Si est&#xE1;s al aire libre, busc&#xE1; refugio inmediato en un edificio, casa o veh&#xED;culo cerrado.",
-   "emitido": "2026-12-21T01:55:19.000Z",
-   "vence": "2026-12-21T17:59:59.000Z",
-   "areas": "",
-   "poligonos": [
-    "-36.84,-57.04 -37.02,-57.18 -37.16,-57.26 -37.32,-57.4 -37.36,-57.44 -37.68,-57.78 -37.7,-57.74 -37.76,-57.82 -38,-57.9 -38.02,-57.96 -37.96,-58.06 -38.14,-58.26 -38.08,-58.34 -38.06,-58.34 -37.98,-58.46 -37.88,-58.6 -37.82,-58.5 -37.74,-58.62 -37.58,-58.82 -37.54,-58.76 -37.4,-58.62 -37.12,-58.98 -37.14,-58.98 -37.06,-59.1 -37.04,-59.06 -37.02,-59.04 -37,-59.04 -36.94,-59 -36.94,-58.94 -36.9,-58.94 -36.88,-58.92 -36.86,-58.88 -36.84,-58.88 -36.84,-58.84 -36.8,-58.8 -36.76,-58.7 -36.74,-58.7 -36.74,-58.66 -36.7,-58.72 -36.46,-58.44 -36.62,-58.22 -36.52,-58.1 -36.5,-58.14 -36.46,-58.2 -36.34,-58.06 -36.28,-58 -36.3,-57.96 -36.44,-57.78 -36.46,-57.82 -36.5,-57.78 -36.56,-57.84 -36.64,-57.76 -36.64,-57.78 -36.7,-57.68 -36.72,-57.64 -36.58,-57.5 -36.58,-57.46 -36.66,-57.34 -36.74,-57.24 -36.74,-57.22 -36.84,-57.12 -36.84,-57.04"
    ]
   },
   {
@@ -823,6 +797,19 @@
    "poligonos": [
     "-30.98,-64.68 -31.02,-64.68 -31.02,-64.64 -31.04,-64.66 -31.06,-64.66 -31.06,-64.68 -31.14,-64.68 -31.18,-64.72 -31.24,-64.7 -31.34,-64.74 -31.36,-64.76 -31.42,-64.76 -31.42,-64.8 -31.46,-64.8 -31.52,-64.78 -31.52,-64.76 -31.56,-64.78 -31.68,-64.74 -31.68,-64.72 -31.74,-64.74 -31.74,-64.76 -31.82,-64.78 -31.82,-64.86 -31.88,-64.9 -31.9,-64.92 -31.92,-64.94 -32.08,-64.94 -32.14,-64.96 -32.26,-64.96 -32.32,-64.94 -32.32,-65.06 -32.3,-65.06 -32.1,-65.08 -31.98,-65.08 -31.82,-65.14 -31.76,-65.18 -31.6,-65.32 -31.52,-65.36 -31.42,-65.42 -31.28,-65.4 -31.04,-65.38 -30.9,-65.36 -30.96,-65.26 -31.1,-65.2 -31.14,-65.1 -31.08,-65.06 -31.04,-65.02 -30.98,-64.9 -30.9,-64.86 -30.94,-64.82 -30.98,-64.68"
    ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.20.22.55.19.15",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "Tormentas",
+   "instruccion": "1- Segu&#xED; las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. 2- Sal&#xED; solo si es necesario. 3- Permanec&#xE9; en construcciones cerradas como casas, escuelas, edificios p&#xFA;blicos. 4- Desconect&#xE1; los electrodom&#xE9;sticos y cort&#xE1; el suministro el&#xE9;ctrico si ingresa agua. 5- Cerr&#xE1; y al&#xE9;jate de puertas y ventanas. 6- Alejate de zonas inundables y no ingreses en calles anegadas. 7- Retir&#xE1; o asegur&#xE1; objetos que puedan ser volados por el viento. 8- Prepar&#xE1; un kit de emergencia con agua potable, alimentos, botiqu&#xED;n de primeros auxilios, radio a pilas y linterna. Carg&#xE1; los celulares con anticipaci&#xF3;n. 9- Agend&#xE1; los n&#xFA;meros locales de Protecci&#xF3;n Civil, Bomberos y Polic&#xED;a.",
+   "emitido": "2026-12-21T01:55:19.000Z",
+   "vence": "2026-12-22T05:59:59.000Z",
+   "areas": "",
+   "poligonos": [
+    "-32.82,-63.56 -32.82,-63.52 -32.88,-63.52 -32.9,-63.42 -32.84,-63.4 -32.86,-63.34 -32.96,-63.36 -33.04,-63.4 -33.04,-63.46 -33.12,-63.48 -33.14,-63.38 -33.14,-63.32 -33.1,-63.3 -33.1,-63.2 -33.2,-63.22 -33.24,-63.22 -33.26,-63.12 -33.28,-63.08 -33.34,-63.1 -33.52,-63.14 -33.66,-63.18 -33.82,-63.22 -33.84,-63.24 -33.84,-64.04 -34.18,-64.04 -34.18,-64.08 -34.2,-64.1 -34.22,-64.16 -34.24,-64.2 -34.24,-64.26 -34.22,-64.28 -34.22,-64.46 -34.2,-64.5 -34.2,-64.56 -34.18,-64.56 -34.18,-64.62 -34.14,-64.66 -34.14,-64.72 -34.12,-64.72 -34.08,-64.76 -34.08,-64.82 -34.06,-64.82 -34.08,-64.86 -34.06,-64.9 -34.04,-64.9 -34.04,-65 -34,-65.02 -34,-65.08 -33.94,-65.12 -33.26,-65.14 -33.2,-65.14 -33.18,-65.16 -33.16,-65.1 -33.18,-65.06 -33.18,-65 -33.1,-64.9 -33.04,-64.88 -32.94,-64.84 -32.74,-64.78 -32.7,-64.72 -32.64,-64.66 -32.62,-64.64 -32.62,-64.6 -32.64,-64.58 -32.62,-64.54 -32.56,-64.52 -32.54,-64.5 -32.48,-64.48 -32.48,-64.44 -32.38,-64.44 -32.4,-64.32 -32.38,-64.32 -32.38,-64.28 -32.34,-64.26 -32.36,-64.24 -32.3,-64.24 -32.3,-64.08 -32.34,-64.04 -32.34,-63.98 -32.36,-64 -32.38,-63.92 -32.44,-63.94 -32.46,-63.94 -32.48,-63.98 -32.56,-64 -32.62,-64.02 -32.76,-64.04 -32.72,-63.98 -32.74,-63.98 -32.7,-63.92 -32.7,-63.82 -32.72,-63.7 -32.8,-63.72 -32.8,-63.66 -32.82,-63.6 -32.82,-63.56"
+   ]
   }
  ],
  "smnOk": true,
@@ -835,29 +822,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-21T02:00:00.000Z",
+   "hora": "2026-12-21T03:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 22.6,
+   "temp": 22.3,
    "sensacion": null,
-   "humedad": 87,
-   "viento": 3,
+   "humedad": 89,
+   "viento": 5,
    "direccion": "Noroeste",
-   "presion": 956.1
+   "presion": 955.8
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-21T02:00:00.000Z",
+   "hora": "2026-12-21T03:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 27,
-   "sensacion": 28.5,
-   "humedad": 65,
-   "viento": 3,
+   "temp": 25.8,
+   "sensacion": null,
+   "humedad": 68,
+   "viento": 5,
    "direccion": "Norte",
-   "presion": 963.8
+   "presion": 963.4
   }
  ],
  "notificaciones": {
