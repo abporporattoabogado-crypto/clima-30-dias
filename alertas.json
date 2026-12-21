@@ -1,11 +1,50 @@
 {
- "actualizado": "2026-12-21T22:02:11.151Z",
+ "actualizado": "2026-12-21T22:39:52.592Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.22.21.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T22:21:00.000Z",
+   "vence": "2026-12-22T00:21:00.000Z",
+   "areas": "LA RIOJA: GRAL SAN MARTIN - ROSARIO V. PENALOZA. CORDOBA: POCHO - SAN ALBERTO - SAN JAVIER. SAN LUIS: AYACUCHO - BELGRANO - JUNIN - LDOR GRAL SAN MARTIN.",
+   "poligonos": [
+    "-31.65,-66.28 -31.72,-66.82 -31.94,-66.69 -32.75,-66.88 -32.59,-65.64 -31.64,-65.52 -31.65,-66.28"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.22.07.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T22:07:00.000Z",
+   "vence": "2026-12-22T00:07:00.000Z",
+   "areas": "BUENOS AIRES: 25 DE MAYO - 9 DE JULIO - ALBERTI - BRAGADO - GRAL VIAMONTE - LINCOLN.",
+   "poligonos": [
+    "-35.55,-60.77 -35.09,-62.04 -34.78,-61.62 -34.84,-60.70 -35.11,-60.25 -35.30,-59.89 -35.60,-60.08 -35.55,-60.77"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.22.29.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T22:29:00.000Z",
+   "vence": "2026-12-21T23:29:00.000Z",
+   "areas": "BUENOS AIRES: NECOCHEA - SAN CAYETANO - TRES ARROYOS.",
+   "poligonos": [
+    "-38.54,-60.27 -38.82,-60.09 -38.80,-59.71 -38.60,-58.89 -38.56,-58.76 -38.26,-58.95 -38.54,-60.27"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -45,42 +84,94 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.20.39.00",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.51.00",
    "tipo": "aviso",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
    "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T20:39:00.000Z",
-   "vence": "2026-12-21T22:39:00.000Z",
-   "areas": "SANTA FE: CONSTITUCION - GRAL LOPEZ. BUENOS AIRES: COLON - FLORENTINO AMEGHINO - GRAL ARENALES - GRAL PINTO - GRAL VILLEGAS - JUNIN - L. N. ALEM - LINCOLN - ROJAS.",
+   "emitido": "2026-12-21T21:51:00.000Z",
+   "vence": "2026-12-21T22:51:00.000Z",
+   "areas": "CORDOBA: GRAL SAN MARTIN - MARCOS JUAREZ - UNION.",
    "poligonos": [
-    "-34.43,-62.69 -33.83,-62.09 -33.61,-61.04 -34.60,-61.02 -34.76,-61.44 -34.76,-62.05 -34.43,-62.69"
+    "-33.30,-63.04 -32.91,-63.44 -32.36,-62.46 -32.66,-61.98 -33.03,-61.90 -33.39,-62.77 -33.30,-63.04"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.20.26.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T20:26:00.000Z",
-   "vence": "2026-12-21T22:26:00.000Z",
-   "areas": "BUENOS AIRES: BAHIA BLANCA - CNEL DORREGO - CORONEL ROSALES - CREL PRINGLES - MONTE HERMOSO - TORNQUIST.",
-   "poligonos": [
-    "-38.91,-62.07 -38.47,-62.31 -38.36,-61.99 -38.37,-60.92 -38.92,-60.55 -39.01,-61.15 -38.98,-61.42 -39.01,-61.61 -38.91,-62.07"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.16.00",
-   "tipo": "aviso",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.00",
+   "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T21:16:00.000Z",
-   "vence": "2026-12-21T22:16:00.000Z",
-   "areas": "BUENOS AIRES: ADOLFO ALSINA - CNEL SUAREZ - PUAN - SAAVEDRA - TORNQUIST. LA PAMPA: GUATRACHE - HUCAL.",
+   "emitido": "2026-12-21T21:09:00.000Z",
+   "vence": "2026-12-21T23:09:00.000Z",
+   "areas": "SANTA FE: BELGRANO - CASEROS - CONSTITUCION - GRAL LOPEZ - IRIONDO - SAN JERONIMO - SAN LORENZO - SAN MARTIN. CORDOBA: GRAL SAN MARTIN - MARCOS JUAREZ - UNION.",
    "poligonos": [
-    "-38.14,-62.91 -37.82,-63.86 -37.63,-63.83 -37.56,-63.33 -37.62,-61.75 -38.04,-61.92 -38.14,-62.91"
+    "-33.79,-62.09 -33.27,-62.33 -33.28,-63.04 -32.94,-63.39 -32.23,-62.43 -32.39,-61.26 -33.61,-61.05 -33.79,-62.09"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.22.29.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T22:29:00.000Z",
+   "vence": "2026-12-21T23:29:00.000Z",
+   "areas": "BUENOS AIRES: NECOCHEA - SAN CAYETANO - TRES ARROYOS.",
+   "poligonos": [
+    "-38.54,-60.27 -38.82,-60.09 -38.80,-59.71 -38.60,-58.89 -38.56,-58.76 -38.26,-58.95 -38.54,-60.27"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.22.21.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T22:21:00.000Z",
+   "vence": "2026-12-22T00:21:00.000Z",
+   "areas": "LA RIOJA: GRAL SAN MARTIN - ROSARIO V. PENALOZA. CORDOBA: POCHO - SAN ALBERTO - SAN JAVIER. SAN LUIS: AYACUCHO - BELGRANO - JUNIN - LDOR GRAL SAN MARTIN.",
+   "poligonos": [
+    "-31.65,-66.28 -31.72,-66.82 -31.94,-66.69 -32.75,-66.88 -32.59,-65.64 -31.64,-65.52 -31.65,-66.28"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T21:09:00.000Z",
+   "vence": "2026-12-21T23:09:00.000Z",
+   "areas": "SANTA FE: BELGRANO - CASEROS - CONSTITUCION - GRAL LOPEZ - IRIONDO - SAN JERONIMO - SAN LORENZO - SAN MARTIN. CORDOBA: GRAL SAN MARTIN - MARCOS JUAREZ - UNION.",
+   "poligonos": [
+    "-33.79,-62.09 -33.27,-62.33 -33.28,-63.04 -32.94,-63.39 -32.23,-62.43 -32.39,-61.26 -33.61,-61.05 -33.79,-62.09"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.22.07.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T22:07:00.000Z",
+   "vence": "2026-12-22T00:07:00.000Z",
+   "areas": "BUENOS AIRES: 25 DE MAYO - 9 DE JULIO - ALBERTI - BRAGADO - GRAL VIAMONTE - LINCOLN.",
+   "poligonos": [
+    "-35.55,-60.77 -35.09,-62.04 -34.78,-61.62 -34.84,-60.70 -35.11,-60.25 -35.30,-59.89 -35.60,-60.08 -35.55,-60.77"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.51.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-21T21:51:00.000Z",
+   "vence": "2026-12-21T22:51:00.000Z",
+   "areas": "CORDOBA: GRAL SAN MARTIN - MARCOS JUAREZ - UNION.",
+   "poligonos": [
+    "-33.30,-63.04 -32.91,-63.44 -32.36,-62.46 -32.66,-61.98 -33.03,-61.90 -33.39,-62.77 -33.30,-63.04"
    ]
   },
   {
@@ -94,71 +185,6 @@
    "areas": "SANTA FE: CASEROS - CONSTITUCION - GRAL LOPEZ - SAN LORENZO. ENTRE RIOS: GUALEGUAY - ISLAS DEL IBICUY. BUENOS AIRES: ARRECIFES - BARADERO - CAP SARMIENTO - CARMEN DE ARECO - CHACABUCO - COLON - GRAL ARENALES - JUNIN - L. N. ALEM - PERGAMINO - RAMALLO - ROJAS - SALTO - SAN NICOLAS - SAN PEDRO - ZARATE.",
    "poligonos": [
     "-34.66,-60.58 -34.33,-62.09 -33.71,-61.78 -33.40,-61.23 -33.35,-59.94 -33.82,-59.00 -34.66,-60.58"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T21:09:00.000Z",
-   "vence": "2026-12-21T23:09:00.000Z",
-   "areas": "SANTA FE: BELGRANO - CASEROS - CONSTITUCION - GRAL LOPEZ - IRIONDO - SAN JERONIMO - SAN LORENZO - SAN MARTIN. CORDOBA: GRAL SAN MARTIN - MARCOS JUAREZ - UNION.",
-   "poligonos": [
-    "-33.79,-62.09 -33.27,-62.33 -33.28,-63.04 -32.94,-63.39 -32.23,-62.43 -32.39,-61.26 -33.61,-61.05 -33.79,-62.09"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T21:09:00.000Z",
-   "vence": "2026-12-21T23:09:00.000Z",
-   "areas": "SANTA FE: BELGRANO - CASEROS - CONSTITUCION - GRAL LOPEZ - IRIONDO - SAN JERONIMO - SAN LORENZO - SAN MARTIN. CORDOBA: GRAL SAN MARTIN - MARCOS JUAREZ - UNION.",
-   "poligonos": [
-    "-33.79,-62.09 -33.27,-62.33 -33.28,-63.04 -32.94,-63.39 -32.23,-62.43 -32.39,-61.26 -33.61,-61.05 -33.79,-62.09"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.16.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T21:16:00.000Z",
-   "vence": "2026-12-21T22:16:00.000Z",
-   "areas": "BUENOS AIRES: ADOLFO ALSINA - CNEL SUAREZ - PUAN - SAAVEDRA - TORNQUIST. LA PAMPA: GUATRACHE - HUCAL.",
-   "poligonos": [
-    "-38.14,-62.91 -37.82,-63.86 -37.63,-63.83 -37.56,-63.33 -37.62,-61.75 -38.04,-61.92 -38.14,-62.91"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.20.26.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T20:26:00.000Z",
-   "vence": "2026-12-21T22:26:00.000Z",
-   "areas": "BUENOS AIRES: BAHIA BLANCA - CNEL DORREGO - CORONEL ROSALES - CREL PRINGLES - MONTE HERMOSO - TORNQUIST.",
-   "poligonos": [
-    "-38.91,-62.07 -38.47,-62.31 -38.36,-61.99 -38.37,-60.92 -38.92,-60.55 -39.01,-61.15 -38.98,-61.42 -39.01,-61.61 -38.91,-62.07"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.20.39.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-21T20:39:00.000Z",
-   "vence": "2026-12-21T22:39:00.000Z",
-   "areas": "SANTA FE: CONSTITUCION - GRAL LOPEZ. BUENOS AIRES: COLON - FLORENTINO AMEGHINO - GRAL ARENALES - GRAL PINTO - GRAL VILLEGAS - JUNIN - L. N. ALEM - LINCOLN - ROJAS.",
-   "poligonos": [
-    "-34.43,-62.69 -33.83,-62.09 -33.61,-61.04 -34.60,-61.02 -34.76,-61.44 -34.76,-62.05 -34.43,-62.69"
    ]
   },
   {
@@ -565,7 +591,7 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.34.61",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.34.60",
    "tipo": "alerta",
    "nivel": 1,
    "titular": "Tormentas",
@@ -574,7 +600,7 @@
    "vence": "2026-12-22T09:59:59.000Z",
    "areas": "",
    "poligonos": [
-    "-37.04,-56.8 -37,-56.9 -37,-56.94 -36.98,-56.94 -36.94,-56.98 -36.9,-56.98 -36.9,-57 -36.86,-57 -36.84,-57.04 -36.8,-57.02 -36.62,-57.02 -36.56,-57.22 -36.52,-57.16 -36.52,-57.18 -36.44,-57.1 -36.46,-57.08 -36.44,-57.04 -36.38,-57.08 -36.36,-57.02 -36.32,-57.02 -36.34,-56.98 -36.34,-56.92 -36.32,-56.88 -36.34,-56.8 -36.32,-56.78 -36.3,-56.78 -36.32,-56.74 -36.42,-56.7 -36.7,-56.68 -36.84,-56.68 -36.88,-56.66 -36.98,-56.76 -37.04,-56.8"
+    "-36.14,-58.84 -36.22,-58.76 -36.22,-58.78 -36.3,-58.68 -36.36,-58.6 -36.36,-58.58 -36.46,-58.44 -36.7,-58.72 -36.74,-58.66 -36.74,-58.7 -36.76,-58.7 -36.8,-58.8 -36.84,-58.84 -36.84,-58.88 -36.86,-58.88 -36.88,-58.92 -36.9,-58.94 -36.94,-58.94 -36.94,-59 -37,-59.04 -37.02,-59.04 -37.04,-59.06 -37.06,-59.1 -37.14,-58.98 -37.12,-58.98 -37.4,-58.62 -37.54,-58.76 -37.58,-58.82 -37.5,-58.9 -37.44,-58.9 -37.36,-58.92 -37.3,-58.94 -37.24,-58.98 -37.2,-59.06 -37.18,-59.22 -37.2,-59.34 -37.4,-59.56 -37.62,-59.58 -37.74,-59.34 -37.74,-59.36 -37.82,-59.46 -38,-59.68 -37.98,-59.68 -37.94,-59.74 -37.9,-59.76 -37.88,-59.84 -37.84,-59.86 -37.8,-59.94 -37.88,-60.02 -37.82,-60.06 -37.84,-60.1 -37.82,-60.14 -37.82,-60.16 -37.74,-60.26 -37.78,-60.32 -37.7,-60.42 -37.68,-60.38 -37.6,-60.46 -37.5,-60.36 -37.38,-60.5 -37.34,-60.48 -37.38,-60.44 -37.26,-60.28 -37.18,-60.2 -37.1,-60.12 -37.08,-60.16 -37.04,-60.12 -37.02,-60.1 -36.98,-60.12 -36.94,-60.06 -36.88,-60.02 -36.88,-60.04 -36.84,-60 -36.78,-60.1 -36.72,-60.16 -36.64,-60.28 -36.66,-60.32 -36.54,-60.48 -36.5,-60.44 -36.4,-60.58 -36.36,-60.66 -36.4,-60.74 -36.38,-60.76 -36.46,-60.88 -36.46,-60.9 -36.42,-60.92 -36.38,-60.86 -36.36,-60.9 -36.32,-60.86 -36.26,-60.82 -36.26,-60.8 -36.22,-60.82 -36.16,-60.78 -36.14,-60.74 -36.14,-60.7 -36.24,-60.56 -36.22,-60.52 -36.28,-60.44 -36.32,-60.36 -36.28,-60.3 -36.3,-60.24 -36.16,-60.1 -36.24,-59.96 -36.22,-59.96 -36.12,-59.84 -36.1,-59.86 -36.04,-59.8 -36.1,-59.72 -36.08,-59.68 -36.02,-59.62 -36.04,-59.6 -36.02,-59.56 -36.14,-59.38 -36.22,-59.5 -36.38,-59.3 -36.36,-59.24 -36.32,-59.22 -36.3,-59.18 -36.3,-59.16 -36.28,-59.12 -36.24,-59.1 -36.22,-59.08 -36.22,-59.02 -36.18,-58.94 -36.16,-58.9 -36.14,-58.84"
    ]
   },
   {
@@ -812,19 +838,6 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.34.60",
-   "tipo": "alerta",
-   "nivel": 1,
-   "titular": "Tormentas",
-   "instruccion": "1- Evit&#xE1; salir. 2- No saques la basura y limpi&#xE1; desag&#xFC;es y sumideros. 3- Desconect&#xE1; los electrodom&#xE9;sticos y cort&#xE1; el suministro el&#xE9;ctrico si ingresa agua 4- Cerr&#xE1; y alejate de puertas y ventanas. 5- Retir&#xE1; o asegur&#xE1; objetos que puedan ser arrastrados por el viento. 6- Si est&#xE1;s al aire libre, busc&#xE1; refugio inmediato en un edificio, casa o veh&#xED;culo cerrado.",
-   "emitido": "2026-12-21T22:09:34.000Z",
-   "vence": "2026-12-22T09:59:59.000Z",
-   "areas": "",
-   "poligonos": [
-    "-36.14,-58.84 -36.22,-58.76 -36.22,-58.78 -36.3,-58.68 -36.36,-58.6 -36.36,-58.58 -36.46,-58.44 -36.7,-58.72 -36.74,-58.66 -36.74,-58.7 -36.76,-58.7 -36.8,-58.8 -36.84,-58.84 -36.84,-58.88 -36.86,-58.88 -36.88,-58.92 -36.9,-58.94 -36.94,-58.94 -36.94,-59 -37,-59.04 -37.02,-59.04 -37.04,-59.06 -37.06,-59.1 -37.14,-58.98 -37.12,-58.98 -37.4,-58.62 -37.54,-58.76 -37.58,-58.82 -37.5,-58.9 -37.44,-58.9 -37.36,-58.92 -37.3,-58.94 -37.24,-58.98 -37.2,-59.06 -37.18,-59.22 -37.2,-59.34 -37.4,-59.56 -37.62,-59.58 -37.74,-59.34 -37.74,-59.36 -37.82,-59.46 -38,-59.68 -37.98,-59.68 -37.94,-59.74 -37.9,-59.76 -37.88,-59.84 -37.84,-59.86 -37.8,-59.94 -37.88,-60.02 -37.82,-60.06 -37.84,-60.1 -37.82,-60.14 -37.82,-60.16 -37.74,-60.26 -37.78,-60.32 -37.7,-60.42 -37.68,-60.38 -37.6,-60.46 -37.5,-60.36 -37.38,-60.5 -37.34,-60.48 -37.38,-60.44 -37.26,-60.28 -37.18,-60.2 -37.1,-60.12 -37.08,-60.16 -37.04,-60.12 -37.02,-60.1 -36.98,-60.12 -36.94,-60.06 -36.88,-60.02 -36.88,-60.04 -36.84,-60 -36.78,-60.1 -36.72,-60.16 -36.64,-60.28 -36.66,-60.32 -36.54,-60.48 -36.5,-60.44 -36.4,-60.58 -36.36,-60.66 -36.4,-60.74 -36.38,-60.76 -36.46,-60.88 -36.46,-60.9 -36.42,-60.92 -36.38,-60.86 -36.36,-60.9 -36.32,-60.86 -36.26,-60.82 -36.26,-60.8 -36.22,-60.82 -36.16,-60.78 -36.14,-60.74 -36.14,-60.7 -36.24,-60.56 -36.22,-60.52 -36.28,-60.44 -36.32,-60.36 -36.28,-60.3 -36.3,-60.24 -36.16,-60.1 -36.24,-59.96 -36.22,-59.96 -36.12,-59.84 -36.1,-59.86 -36.04,-59.8 -36.1,-59.72 -36.08,-59.68 -36.02,-59.62 -36.04,-59.6 -36.02,-59.56 -36.14,-59.38 -36.22,-59.5 -36.38,-59.3 -36.36,-59.24 -36.32,-59.22 -36.3,-59.18 -36.3,-59.16 -36.28,-59.12 -36.24,-59.1 -36.22,-59.08 -36.22,-59.02 -36.18,-58.94 -36.16,-58.9 -36.14,-58.84"
-   ]
-  },
-  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.34.96",
    "tipo": "alerta",
    "nivel": 1,
@@ -838,7 +851,7 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.34.63",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.21.21.09.34.61",
    "tipo": "alerta",
    "nivel": 1,
    "titular": "Tormentas",
@@ -847,7 +860,7 @@
    "vence": "2026-12-22T09:59:59.000Z",
    "areas": "",
    "poligonos": [
-    "-29.78,-63.26 -29.78,-63.16 -29.82,-62.8 -29.84,-62.8 -29.84,-62.82 -29.86,-62.84 -29.9,-62.82 -29.92,-62.8 -29.96,-62.8 -29.96,-62.76 -29.98,-62.74 -30,-62.66 -30.02,-62.68 -30.06,-62.66 -30.06,-62.56 -30.12,-62.56 -30.14,-62.58 -30.16,-62.6 -30.26,-62.6 -30.34,-62.52 -30.34,-62.32 -30.52,-62.32 -30.58,-62.34 -30.56,-62.42 -30.56,-62.56 -30.52,-62.56 -30.54,-62.64 -30.52,-62.66 -30.54,-62.7 -30.56,-62.68 -30.6,-62.7 -30.6,-62.78 -30.62,-62.82 -30.64,-62.88 -30.66,-62.88 -30.64,-62.92 -30.68,-62.96 -30.68,-63 -30.7,-63.02 -30.7,-63.04 -30.68,-63.14 -30.66,-63.22 -30.64,-63.2 -30.6,-63.36 -30.58,-63.36 -30.54,-63.5 -30.54,-63.56 -30.52,-63.6 -30.58,-63.62 -30.56,-63.66 -30.56,-63.8 -30.5,-63.8 -30.5,-63.84 -30.42,-63.84 -30.42,-63.98 -30.46,-63.98 -30.48,-64 -30.46,-64.08 -30.46,-64.3 -30.52,-64.24 -30.6,-64.2 -30.66,-64.18 -30.68,-64.16 -30.74,-64.12 -30.8,-64.1 -30.78,-64.14 -30.8,-64.18 -30.8,-64.24 -30.82,-64.24 -30.82,-64.3 -30.8,-64.3 -30.68,-64.28 -30.66,-64.32 -30.62,-64.36 -30.6,-64.46 -30.64,-64.52 -30.64,-64.6 -30.68,-64.58 -30.68,-64.72 -30.64,-64.72 -30.64,-64.86 -30.62,-64.88 -30.6,-64.9 -30.52,-65 -30.42,-65.06 -30.42,-65 -29.88,-65 -29.84,-64.94 -29.64,-64.96 -29.6,-64.96 -29.58,-64.82 -29.54,-64.66 -29.54,-64.56 -29.52,-64.46 -29.5,-64.34 -29.66,-63.48 -29.78,-63.26"
+    "-37.04,-56.8 -37,-56.9 -37,-56.94 -36.98,-56.94 -36.94,-56.98 -36.9,-56.98 -36.9,-57 -36.86,-57 -36.84,-57.04 -36.8,-57.02 -36.62,-57.02 -36.56,-57.22 -36.52,-57.16 -36.52,-57.18 -36.44,-57.1 -36.46,-57.08 -36.44,-57.04 -36.38,-57.08 -36.36,-57.02 -36.32,-57.02 -36.34,-56.98 -36.34,-56.92 -36.32,-56.88 -36.34,-56.8 -36.32,-56.78 -36.3,-56.78 -36.32,-56.74 -36.42,-56.7 -36.7,-56.68 -36.84,-56.68 -36.88,-56.66 -36.98,-56.76 -37.04,-56.8"
    ]
   }
  ],
@@ -865,29 +878,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-21T18:00:00.000Z",
-   "estado": "Nublado",
+   "hora": "2026-12-21T22:00:00.000Z",
+   "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 34.6,
-   "sensacion": 39.7,
-   "humedad": 50,
-   "viento": 31,
+   "temp": 34,
+   "sensacion": 40.8,
+   "humedad": 56,
+   "viento": 20,
    "direccion": "Norte",
-   "presion": 947.4
+   "presion": 945
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-21T18:00:00.000Z",
-   "estado": "Parcialmente nublado",
+   "hora": "2026-12-21T22:00:00.000Z",
+   "estado": "Algo nublado",
    "visibilidad": "10 km",
-   "temp": 37.2,
-   "sensacion": 43.5,
-   "humedad": 44,
-   "viento": 13,
+   "temp": 36,
+   "sensacion": 42.6,
+   "humedad": 48,
+   "viento": 11,
    "direccion": "Norte",
-   "presion": 955
+   "presion": 952.4
   }
  ],
  "notificaciones": {
@@ -909,7 +922,7 @@
     "tormenta-2026-12-22"
    ]
   },
-  "envios": 2,
+  "envios": 0,
   "erroresEnvio": []
  }
 }
