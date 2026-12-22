@@ -1,11 +1,24 @@
 {
- "actualizado": "2026-12-22T08:32:54.359Z",
+ "actualizado": "2026-12-22T09:21:27.498Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.22.09.13.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-22T09:13:00.000Z",
+   "vence": "2026-12-22T11:13:00.000Z",
+   "areas": "CORDOBA: CALAMUCHITA - SAN ALBERTO - SAN JAVIER - SANTA MARIA - TERCERO ARRIBA.",
+   "poligonos": [
+    "-31.79,-65.06 -32.27,-64.87 -32.24,-64.04 -31.76,-64.09 -31.75,-64.76 -31.79,-65.06"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.22.07.46.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -45,16 +58,16 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.22.08.08.00",
-   "tipo": "aviso",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.22.07.46.00",
+   "tipo": "alerta",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
    "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-22T08:08:00.000Z",
-   "vence": "2026-12-22T09:08:00.000Z",
-   "areas": "CORDOBA: COLON - RIO PRIMERO - TOTORAL.",
+   "emitido": "2026-12-22T07:46:00.000Z",
+   "vence": "2026-12-22T10:46:00.000Z",
+   "areas": "CORDOBA: RIO PRIMERO - RIO SECO - SAN JUSTO - TULUMBA.",
    "poligonos": [
-    "-30.82,-64.08 -31.33,-63.97 -31.30,-63.31 -31.10,-63.21 -31.10,-63.23 -30.82,-64.08"
+    "-30.95,-63.14 -31.10,-63.19 -31.15,-62.66 -30.73,-61.89 -30.32,-62.32 -30.32,-62.76 -30.59,-63.56 -30.99,-63.53 -30.95,-63.14"
    ]
   },
   {
@@ -71,6 +84,19 @@
    ]
   },
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.22.09.13.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-22T09:13:00.000Z",
+   "vence": "2026-12-22T11:13:00.000Z",
+   "areas": "CORDOBA: CALAMUCHITA - SAN ALBERTO - SAN JAVIER - SANTA MARIA - TERCERO ARRIBA.",
+   "poligonos": [
+    "-31.79,-65.06 -32.27,-64.87 -32.24,-64.04 -31.76,-64.09 -31.75,-64.76 -31.79,-65.06"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.22.07.27.00",
    "tipo": "alerta",
    "nivel": 2,
@@ -81,32 +107,6 @@
    "areas": "SANTA FE: GRAL OBLIGADO. CORRIENTES: BELLA VISTA - CONCEPCION - EMPEDRADO - GRAL ALVEAR - ITUZAINGO - LAVALLE - MBURUCUYA - MERCEDES - PASO DE LOS LIBRES - SALADAS - SAN LUIS DEL PALMAR - SAN MARTIN - SAN MIGUEL - SAN ROQUE - SANTO TOME.",
    "poligonos": [
     "-29.70,-57.04 -28.80,-59.28 -27.80,-58.64 -28.57,-56.07 -29.70,-57.04"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.22.07.46.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-22T07:46:00.000Z",
-   "vence": "2026-12-22T10:46:00.000Z",
-   "areas": "CORDOBA: RIO PRIMERO - RIO SECO - SAN JUSTO - TULUMBA.",
-   "poligonos": [
-    "-30.95,-63.14 -31.10,-63.19 -31.15,-62.66 -30.73,-61.89 -30.32,-62.32 -30.32,-62.76 -30.59,-63.56 -30.99,-63.53 -30.95,-63.14"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.22.08.08.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-22T08:08:00.000Z",
-   "vence": "2026-12-22T09:08:00.000Z",
-   "areas": "CORDOBA: COLON - RIO PRIMERO - TOTORAL.",
-   "poligonos": [
-    "-30.82,-64.08 -31.33,-63.97 -31.30,-63.31 -31.10,-63.21 -31.10,-63.23 -30.82,-64.08"
    ]
   },
   {
@@ -759,29 +759,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-22T08:00:00.000Z",
-   "estado": "Algo nublado con tormenta en la hora anterior",
+   "hora": "2026-12-22T09:00:00.000Z",
+   "estado": "Parcialmente nublado con relámpagos sin truenos",
    "visibilidad": "10 km",
-   "temp": 20,
+   "temp": 20.5,
    "sensacion": null,
-   "humedad": 93,
+   "humedad": 91,
    "viento": 11,
    "direccion": "Noroeste",
-   "presion": 949.3
+   "presion": 948.9
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-22T08:00:00.000Z",
-   "estado": "Parcialmente nublado con tormenta en la hora anterior",
+   "hora": "2026-12-22T09:00:00.000Z",
+   "estado": "Algo nublado",
    "visibilidad": "10 km",
-   "temp": 22.6,
+   "temp": 22,
    "sensacion": null,
-   "humedad": 91,
-   "viento": 5,
+   "humedad": 92,
+   "viento": 3,
    "direccion": "Oeste",
-   "presion": 956.8
+   "presion": 956.5
   }
  ],
  "notificaciones": {
