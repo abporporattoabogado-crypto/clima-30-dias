@@ -1,10 +1,37 @@
 {
- "actualizado": "2026-12-23T16:01:56.099Z",
+ "actualizado": "2026-12-23T16:48:33.637Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
- "oficiales": [],
+ "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.23.16.05.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-23T16:05:00.000Z",
+   "vence": "2026-12-23T18:05:00.000Z",
+   "areas": "ENTRE RIOS: CONCEPCION DEL URURGUAY - GUALEGUAY - GUALEGUAYCHU - ISLAS DEL IBICUY. BUENOS AIRES: BARADERO - RAMALLO - SAN PEDRO - ZARATE.",
+   "poligonos": [
+    "-33.68,-60.07 -33.48,-59.86 -33.20,-59.03 -32.97,-58.98 -32.76,-58.14 -33.08,-58.12 -33.12,-58.34 -33.63,-58.46 -33.87,-59.16 -33.68,-60.07"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.23.16.05.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-23T16:05:00.000Z",
+   "vence": "2026-12-23T18:05:00.000Z",
+   "areas": "ENTRE RIOS: CONCEPCION DEL URURGUAY - GUALEGUAY - GUALEGUAYCHU - ISLAS DEL IBICUY. BUENOS AIRES: BARADERO - RAMALLO - SAN PEDRO - ZARATE.",
+   "poligonos": [
+    "-33.68,-60.07 -33.48,-59.86 -33.20,-59.03 -32.97,-58.98 -32.76,-58.14 -33.08,-58.12 -33.12,-58.34 -33.63,-58.46 -33.87,-59.16 -33.68,-60.07"
+   ]
+  }
+ ],
  "smnOk": true,
  "enLugares": {
   "Río Ceballos": [],
@@ -48,6 +75,7 @@
   ]
  },
  "diagnostico": {
+  "desfaseHorasSMN": 3,
   "smnAvisos": "ok",
   "smnAlertas": "ok",
   "pronostico": "ok",
