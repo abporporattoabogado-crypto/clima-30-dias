@@ -1,10 +1,23 @@
 {
- "actualizado": "2026-12-24T17:11:30.327Z",
+ "actualizado": "2026-12-24T17:49:38.426Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.24.17.25.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-24T17:25:00.000Z",
+   "vence": "2026-12-24T19:25:00.000Z",
+   "areas": "SANTA FE: GARAY. ENTRE RIOS: FEDERAL - LA PAZ - PARANA - VILLAGUAY.",
+   "poligonos": [
+    "-31.34,-60.36 -30.80,-60.06 -30.99,-58.59 -31.75,-58.85 -31.53,-59.98 -31.34,-60.36"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.24.17.00.00",
    "tipo": "aviso",
@@ -29,6 +42,19 @@
    "areas": "SANTA FE: LA CAPITAL. ENTRE RIOS: DIAMANTE - NOGOYA - PARANA - TALA - VILLAGUAY.",
    "poligonos": [
     "-31.53,-60.62 -31.76,-59.00 -32.36,-59.29 -32.11,-60.46 -31.85,-60.76 -31.53,-60.62"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.24.17.25.00",
+   "tipo": "alerta",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-24T17:25:00.000Z",
+   "vence": "2026-12-24T19:25:00.000Z",
+   "areas": "SANTA FE: GARAY. ENTRE RIOS: FEDERAL - LA PAZ - PARANA - VILLAGUAY.",
+   "poligonos": [
+    "-31.34,-60.36 -30.80,-60.06 -30.99,-58.59 -31.75,-58.85 -31.53,-59.98 -31.34,-60.36"
    ]
   }
  ],
