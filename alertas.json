@@ -1,11 +1,24 @@
 {
- "actualizado": "2026-12-25T23:15:52.606Z",
+ "actualizado": "2026-12-25T23:48:04.283Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.23.40.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-25T23:40:00.000Z",
+   "vence": "2026-12-26T01:40:00.000Z",
+   "areas": "CORDOBA: CALAMUCHITA - COLON - CORDOBA - PUNILLA - RIO PRIMERO - RIO SEGUNDO - SAN ALBERTO - SANTA MARIA - TERCERO ARRIBA.",
+   "poligonos": [
+    "-31.32,-64.63 -31.70,-65.32 -31.87,-64.85 -32.04,-64.49 -32.15,-63.50 -31.32,-63.32 -31.32,-64.63"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.25.23.04.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -71,58 +84,6 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.21.48.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T21:48:00.000Z",
-   "vence": "2026-12-25T23:48:00.000Z",
-   "areas": "ENTRE RIOS: GUALEGUAY - GUALEGUAYCHU - ISLAS DEL IBICUY - VICTORIA. BUENOS AIRES: RAMALLO.",
-   "poligonos": [
-    "-33.51,-60.16 -33.08,-60.24 -33.25,-58.34 -33.54,-58.41 -33.83,-58.39 -33.51,-60.16"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.22.47.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T22:47:00.000Z",
-   "vence": "2026-12-25T23:47:00.000Z",
-   "areas": "CORDOBA: CALAMUCHITA - PUNILLA - SAN ALBERTO - SANTA MARIA.",
-   "poligonos": [
-    "-31.42,-64.95 -31.75,-65.26 -31.82,-64.86 -32.03,-64.74 -31.97,-64.17 -31.60,-64.06 -31.42,-64.95"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.21.46.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T21:46:00.000Z",
-   "vence": "2026-12-25T23:46:00.000Z",
-   "areas": "LA RIOJA: GRAL SAN MARTIN - ROSARIO V. PENALOZA. CORDOBA: CALAMUCHITA - POCHO - SAN ALBERTO - SAN JAVIER. SAN LUIS: AYACUCHO - JUNIN - LDOR GRAL SAN MARTIN.",
-   "poligonos": [
-    "-32.14,-65.27 -32.44,-65.97 -31.82,-66.47 -31.59,-65.86 -31.84,-64.90 -31.99,-64.78 -32.14,-65.27"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.22.41.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T22:41:00.000Z",
-   "vence": "2026-12-25T23:41:00.000Z",
-   "areas": "LA RIOJA: GRAL SAN MARTIN - ROSARIO V. PENALOZA.",
-   "poligonos": [
-    "-31.55,-66.56 -31.75,-66.42 -31.57,-65.82 -31.36,-65.85 -31.35,-66.66 -31.55,-66.56"
-   ]
-  },
-  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.25.21.52.00",
    "tipo": "alerta",
    "nivel": 2,
@@ -185,58 +146,6 @@
    "areas": "BUENOS AIRES: CARLOS CASARES - CARLOS TEJEDOR - DAIREAUX - FLORENTINO AMEGHINO - GRAL VILLEGAS - HIPOLITO YRIGOYEN - LINCOLN - PEHUAJO - PELLEGRINI - RIVADAVIA - TRENQUE LAUQUEN - TRES LOMAS.",
    "poligonos": [
     "-36.50,-63.27 -35.07,-63.08 -34.95,-61.68 -36.08,-61.21 -36.50,-63.27"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.22.41.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T22:41:00.000Z",
-   "vence": "2026-12-25T23:41:00.000Z",
-   "areas": "LA RIOJA: GRAL SAN MARTIN - ROSARIO V. PENALOZA.",
-   "poligonos": [
-    "-31.55,-66.56 -31.75,-66.42 -31.57,-65.82 -31.36,-65.85 -31.35,-66.66 -31.55,-66.56"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.21.48.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T21:48:00.000Z",
-   "vence": "2026-12-25T23:48:00.000Z",
-   "areas": "ENTRE RIOS: GUALEGUAY - GUALEGUAYCHU - ISLAS DEL IBICUY - VICTORIA. BUENOS AIRES: RAMALLO.",
-   "poligonos": [
-    "-33.51,-60.16 -33.08,-60.24 -33.25,-58.34 -33.54,-58.41 -33.83,-58.39 -33.51,-60.16"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.21.46.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T21:46:00.000Z",
-   "vence": "2026-12-25T23:46:00.000Z",
-   "areas": "LA RIOJA: GRAL SAN MARTIN - ROSARIO V. PENALOZA. CORDOBA: CALAMUCHITA - POCHO - SAN ALBERTO - SAN JAVIER. SAN LUIS: AYACUCHO - JUNIN - LDOR GRAL SAN MARTIN.",
-   "poligonos": [
-    "-32.14,-65.27 -32.44,-65.97 -31.82,-66.47 -31.59,-65.86 -31.84,-64.90 -31.99,-64.78 -32.14,-65.27"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.22.47.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T22:47:00.000Z",
-   "vence": "2026-12-25T23:47:00.000Z",
-   "areas": "CORDOBA: CALAMUCHITA - PUNILLA - SAN ALBERTO - SANTA MARIA.",
-   "poligonos": [
-    "-31.42,-64.95 -31.75,-65.26 -31.82,-64.86 -32.03,-64.74 -31.97,-64.17 -31.60,-64.06 -31.42,-64.95"
    ]
   },
   {
@@ -909,6 +818,7 @@
    "urn:oid:2.49.0.1.32.0.2026.12.25.22.52.13.7"
   ],
   "Córdoba": [
+   "urn:oid:2.49.0.1.32.0.2026.12.25.23.40.00",
    "urn:oid:2.49.0.1.32.0.2026.12.25.22.52.13.6"
   ]
  },
@@ -917,29 +827,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-25T17:00:00.000Z",
-   "estado": "Parcialmente nublado",
+   "hora": "2026-12-25T23:00:00.000Z",
+   "estado": "Cubierto",
    "visibilidad": "12 km",
-   "temp": 29.1,
-   "sensacion": 32.8,
-   "humedad": 70,
-   "viento": 14,
-   "direccion": "Noreste",
-   "presion": 943.4
+   "temp": 27,
+   "sensacion": 28.9,
+   "humedad": 80,
+   "viento": 16,
+   "direccion": "Sudeste",
+   "presion": 944.1
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-25T17:00:00.000Z",
-   "estado": "Parcialmente nublado",
+   "hora": "2026-12-25T23:00:00.000Z",
+   "estado": "Cubierto",
    "visibilidad": "10 km",
-   "temp": 30.5,
-   "sensacion": 34.9,
-   "humedad": 64,
-   "viento": 7,
-   "direccion": "Este",
-   "presion": 951.2
+   "temp": 28.7,
+   "sensacion": 32.4,
+   "humedad": 73,
+   "viento": 13,
+   "direccion": "Sur",
+   "presion": 950.9
   }
  ],
  "notificaciones": {
@@ -961,7 +871,7 @@
     "tormenta-2026-12-25"
    ]
   },
-  "envios": 2,
+  "envios": 1,
   "erroresEnvio": []
  }
 }
