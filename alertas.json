@@ -1,11 +1,24 @@
 {
- "actualizado": "2026-12-25T05:33:17.582Z",
+ "actualizado": "2026-12-25T06:25:33.491Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.05.34.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-25T05:34:00.000Z",
+   "vence": "2026-12-25T07:34:00.000Z",
+   "areas": "SANTA FE: GARAY - LA CAPITAL - SAN JAVIER - SAN JUSTO. ENTRE RIOS: COLON - CONCEPCION DEL URURGUAY - CONCORDIA - FEDERAL - LA PAZ - PARANA - SAN SALVADOR - TALA - VILLAGUAY.",
+   "poligonos": [
+    "-30.67,-60.58 -30.69,-59.59 -31.46,-58.11 -32.24,-58.18 -31.53,-60.77 -30.67,-60.58"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.25.04.14.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -19,16 +32,16 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.03.41.00",
-   "tipo": "aviso",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.05.34.00",
+   "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T03:41:00.000Z",
-   "vence": "2026-12-25T05:41:00.000Z",
-   "areas": "SANTA FE: CASTELLANOS - LA CAPITAL - LAS COLONIAS - SAN JERONIMO - SAN LORENZO - SAN MARTIN. ENTRE RIOS: COLON - CONCEPCION DEL URURGUAY - DIAMANTE - GUALEGUAY - GUALEGUAYCHU - NOGOYA - PARANA - SAN SALVADOR - TALA - VICTORIA - VILLAGUAY.",
+   "emitido": "2026-12-25T05:34:00.000Z",
+   "vence": "2026-12-25T07:34:00.000Z",
+   "areas": "SANTA FE: GARAY - LA CAPITAL - SAN JAVIER - SAN JUSTO. ENTRE RIOS: COLON - CONCEPCION DEL URURGUAY - CONCORDIA - FEDERAL - LA PAZ - PARANA - SAN SALVADOR - TALA - VILLAGUAY.",
    "poligonos": [
-    "-31.04,-61.84 -31.57,-60.30 -31.97,-58.16 -32.89,-58.18 -32.24,-61.98 -31.04,-61.84"
+    "-30.67,-60.58 -30.69,-59.59 -31.46,-58.11 -32.24,-58.18 -31.53,-60.77 -30.67,-60.58"
    ]
   },
   {
@@ -42,19 +55,6 @@
    "areas": "SALTA: ANTA - CAFAYATE - GRAL GUEMES - GUACHIPAS - LA CANDELARIA - LA VINIA - METAN - R. DE LA FRONTERA - SALTA.",
    "poligonos": [
     "-25.13,-64.51 -24.93,-64.69 -24.92,-65.12 -25.25,-65.30 -25.45,-65.45 -25.59,-65.70 -25.96,-65.70 -26.02,-65.71 -26.00,-65.34 -26.00,-65.01 -25.95,-64.56 -25.92,-64.44 -25.38,-64.29 -25.13,-64.51"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.03.41.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T03:41:00.000Z",
-   "vence": "2026-12-25T05:41:00.000Z",
-   "areas": "SANTA FE: CASTELLANOS - LA CAPITAL - LAS COLONIAS - SAN JERONIMO - SAN LORENZO - SAN MARTIN. ENTRE RIOS: COLON - CONCEPCION DEL URURGUAY - DIAMANTE - GUALEGUAY - GUALEGUAYCHU - NOGOYA - PARANA - SAN SALVADOR - TALA - VICTORIA - VILLAGUAY.",
-   "poligonos": [
-    "-31.04,-61.84 -31.57,-60.30 -31.97,-58.16 -32.89,-58.18 -32.24,-61.98 -31.04,-61.84"
    ]
   }
  ],
