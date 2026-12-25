@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T04:40:10.886Z",
+ "actualizado": "2026-12-25T05:33:17.582Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -32,16 +32,16 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.03.23.00",
-   "tipo": "aviso",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.04.14.00",
+   "tipo": "alerta",
    "nivel": 2,
    "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
    "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T03:23:00.000Z",
-   "vence": "2026-12-25T05:23:00.000Z",
-   "areas": "SALTA: LA CANDELARIA - METAN - R. DE LA FRONTERA. SANTIAGO DEL ESTERO: PELLEGRINI. TUCUMAN: BURRUYACU.",
+   "emitido": "2026-12-25T04:14:00.000Z",
+   "vence": "2026-12-25T07:14:00.000Z",
+   "areas": "SALTA: ANTA - CAFAYATE - GRAL GUEMES - GUACHIPAS - LA CANDELARIA - LA VINIA - METAN - R. DE LA FRONTERA - SALTA.",
    "poligonos": [
-    "-25.66,-64.95 -26.14,-65.12 -26.30,-64.70 -26.40,-64.14 -25.93,-63.97 -25.57,-64.09 -25.66,-64.95"
+    "-25.13,-64.51 -24.93,-64.69 -24.92,-65.12 -25.25,-65.30 -25.45,-65.45 -25.59,-65.70 -25.96,-65.70 -26.02,-65.71 -26.00,-65.34 -26.00,-65.01 -25.95,-64.56 -25.92,-64.44 -25.38,-64.29 -25.13,-64.51"
    ]
   },
   {
@@ -56,32 +56,6 @@
    "poligonos": [
     "-31.04,-61.84 -31.57,-60.30 -31.97,-58.16 -32.89,-58.18 -32.24,-61.98 -31.04,-61.84"
    ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.04.14.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T04:14:00.000Z",
-   "vence": "2026-12-25T07:14:00.000Z",
-   "areas": "SALTA: ANTA - CAFAYATE - GRAL GUEMES - GUACHIPAS - LA CANDELARIA - LA VINIA - METAN - R. DE LA FRONTERA - SALTA.",
-   "poligonos": [
-    "-25.13,-64.51 -24.93,-64.69 -24.92,-65.12 -25.25,-65.30 -25.45,-65.45 -25.59,-65.70 -25.96,-65.70 -26.02,-65.71 -26.00,-65.34 -26.00,-65.01 -25.95,-64.56 -25.92,-64.44 -25.38,-64.29 -25.13,-64.51"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.25.03.23.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-25T03:23:00.000Z",
-   "vence": "2026-12-25T05:23:00.000Z",
-   "areas": "SALTA: LA CANDELARIA - METAN - R. DE LA FRONTERA. SANTIAGO DEL ESTERO: PELLEGRINI. TUCUMAN: BURRUYACU.",
-   "poligonos": [
-    "-25.66,-64.95 -26.14,-65.12 -26.30,-64.70 -26.40,-64.14 -25.93,-63.97 -25.57,-64.09 -25.66,-64.95"
-   ]
   }
  ],
  "smnOk": true,
@@ -94,29 +68,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-25T03:00:00.000Z",
-   "estado": "Nublado",
-   "visibilidad": "15 km",
-   "temp": 22.6,
+   "hora": "2026-12-25T05:00:00.000Z",
+   "estado": "Nublado con neblina",
+   "visibilidad": "8 km",
+   "temp": 23.1,
    "sensacion": null,
-   "humedad": 89,
-   "viento": 7,
-   "direccion": "Oeste",
-   "presion": 952.6
+   "humedad": 90,
+   "viento": 0,
+   "direccion": "Calma",
+   "presion": 950.6
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-25T03:00:00.000Z",
+   "hora": "2026-12-25T05:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 25.5,
+   "temp": 24.7,
    "sensacion": null,
-   "humedad": 80,
-   "viento": 5,
-   "direccion": "Sur",
-   "presion": 960.2
+   "humedad": 81,
+   "viento": 3,
+   "direccion": "Sudoeste",
+   "presion": 958.4
   }
  ],
  "notificaciones": {
