@@ -1,36 +1,10 @@
 {
- "actualizado": "2026-12-26T22:41:54.268Z",
+ "actualizado": "2026-12-26T23:11:56.227Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.20.08.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T20:08:00.000Z",
-   "vence": "2026-12-26T23:08:00.000Z",
-   "areas": "FORMOSA: BERMEJO - PATINO - PILAGAS - PIRANE.",
-   "poligonos": [
-    "-23.76,-60.87 -24.33,-59.47 -24.90,-58.38 -25.49,-58.67 -24.84,-60.95 -24.04,-61.15 -23.76,-60.87"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.20.08.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T20:08:00.000Z",
-   "vence": "2026-12-26T23:08:00.000Z",
-   "areas": "FORMOSA: BERMEJO - PATINO - PILAGAS - PIRANE.",
-   "poligonos": [
-    "-23.76,-60.87 -24.33,-59.47 -24.90,-58.38 -25.49,-58.67 -24.84,-60.95 -24.04,-61.15 -23.76,-60.87"
-   ]
-  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.26.13.31.34.20",
    "tipo": "alerta",
