@@ -1,11 +1,24 @@
 {
- "actualizado": "2026-12-26T05:48:04.286Z",
+ "actualizado": "2026-12-26T06:23:39.922Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.05.52.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-26T05:52:00.000Z",
+   "vence": "2026-12-26T07:52:00.000Z",
+   "areas": "SANTIAGO DEL ESTERO: ATAMISQUI - CHOYA - LORETO - OJO DE AGUA - QUEBRACHOS.",
+   "poligonos": [
+    "-28.33,-64.36 -29.05,-64.71 -29.44,-64.00 -29.08,-63.69 -28.94,-63.92 -28.58,-63.70 -28.33,-64.36"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.26.05.14.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -32,6 +45,19 @@
    ]
   },
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.06.00.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-26T06:00:00.000Z",
+   "vence": "2026-12-26T07:00:00.000Z",
+   "areas": "SANTA FE: GARAY - SAN JAVIER - SAN JUSTO - VERA. CORRIENTES: ESQUINA - GOYA - SAUCE. ENTRE RIOS: FEDERAL - LA PAZ - S. J. DE FELICIANO.",
+   "poligonos": [
+    "-30.97,-59.20 -30.36,-60.47 -29.71,-59.77 -30.21,-58.98 -30.97,-59.20"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.26.04.52.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -55,110 +81,6 @@
    "areas": "CORDOBA: COLON - ISCHILIN - PUNILLA - RIO PRIMERO - TOTORAL - TULUMBA.",
    "poligonos": [
     "-30.48,-64.42 -30.96,-64.52 -31.05,-64.04 -31.19,-63.16 -30.50,-62.98 -30.48,-64.42"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.03.57.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T03:57:00.000Z",
-   "vence": "2026-12-26T05:57:00.000Z",
-   "areas": "SANTA FE: 9 DE JULIO - CASTELLANOS - GARAY - LA CAPITAL - LAS COLONIAS - SAN CRISTOBAL - SAN JAVIER - SAN JUSTO - VERA. CORRIENTES: ESQUINA - GOYA - SAUCE. ENTRE RIOS: FEDERAL - LA PAZ - PARANA - S. J. DE FELICIANO - VILLAGUAY.",
-   "poligonos": [
-    "-31.32,-59.90 -30.91,-61.34 -30.09,-61.87 -29.35,-61.60 -29.13,-60.58 -30.24,-58.95 -31.47,-59.30 -31.32,-59.90"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.03.55.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T03:55:00.000Z",
-   "vence": "2026-12-26T05:55:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: CHOYA - LORETO - MITRE - OJO DE AGUA - QUEBRACHOS. CORDOBA: RIO SECO.",
-   "poligonos": [
-    "-28.63,-64.54 -29.22,-64.80 -29.49,-64.26 -29.57,-63.66 -29.67,-63.42 -29.76,-63.29 -29.99,-62.87 -29.99,-62.49 -29.73,-62.50 -28.63,-64.54"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.04.52.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T04:52:00.000Z",
-   "vence": "2026-12-26T06:52:00.000Z",
-   "areas": "CORRIENTES: MONTE CASEROS. ENTRE RIOS: COLON - CONCEPCION DEL URURGUAY - CONCORDIA - FEDERACION - FEDERAL - LA PAZ - NOGOYA - PARANA - S. J. DE FELICIANO - SAN SALVADOR - TALA - VILLAGUAY.",
-   "poligonos": [
-    "-32.55,-58.17 -31.74,-59.96 -31.35,-59.74 -31.47,-59.27 -30.24,-58.92 -30.72,-57.78 -32.55,-58.17"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.05.14.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T05:14:00.000Z",
-   "vence": "2026-12-26T07:14:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: AGUIRRE - ATAMISQUI - AVELLANEDA - BELGRANO - MITRE - OJO DE AGUA - QUEBRACHOS - RIVADAVIA - SALAVINA. SANTA FE: 9 DE JULIO - SAN CRISTOBAL.",
-   "poligonos": [
-    "-28.61,-63.69 -28.94,-63.90 -29.71,-62.47 -29.98,-62.46 -30.08,-61.86 -29.34,-61.63 -28.61,-63.69"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.04.45.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T04:45:00.000Z",
-   "vence": "2026-12-26T06:45:00.000Z",
-   "areas": "CORDOBA: COLON - ISCHILIN - PUNILLA - RIO PRIMERO - TOTORAL - TULUMBA.",
-   "poligonos": [
-    "-30.48,-64.42 -30.96,-64.52 -31.05,-64.04 -31.19,-63.16 -30.50,-62.98 -30.48,-64.42"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.05.11.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T05:11:00.000Z",
-   "vence": "2026-12-26T07:11:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: CHOYA. CATAMARCA: LA PAZ.",
-   "poligonos": [
-    "-28.42,-65.02 -28.63,-65.13 -28.63,-65.25 -28.96,-65.32 -29.21,-64.79 -28.62,-64.56 -28.42,-65.02"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.03.57.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T03:57:00.000Z",
-   "vence": "2026-12-26T05:57:00.000Z",
-   "areas": "SANTA FE: 9 DE JULIO - CASTELLANOS - GARAY - LA CAPITAL - LAS COLONIAS - SAN CRISTOBAL - SAN JAVIER - SAN JUSTO - VERA. CORRIENTES: ESQUINA - GOYA - SAUCE. ENTRE RIOS: FEDERAL - LA PAZ - PARANA - S. J. DE FELICIANO - VILLAGUAY.",
-   "poligonos": [
-    "-31.32,-59.90 -30.91,-61.34 -30.09,-61.87 -29.35,-61.60 -29.13,-60.58 -30.24,-58.95 -31.47,-59.30 -31.32,-59.90"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.03.55.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T03:55:00.000Z",
-   "vence": "2026-12-26T05:55:00.000Z",
-   "areas": "SANTIAGO DEL ESTERO: CHOYA - LORETO - MITRE - OJO DE AGUA - QUEBRACHOS. CORDOBA: RIO SECO.",
-   "poligonos": [
-    "-28.63,-64.54 -29.22,-64.80 -29.49,-64.26 -29.57,-63.66 -29.67,-63.42 -29.76,-63.29 -29.99,-62.87 -29.99,-62.49 -29.73,-62.50 -28.63,-64.54"
    ]
   }
  ],
