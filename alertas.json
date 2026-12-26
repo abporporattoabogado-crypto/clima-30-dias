@@ -1,10 +1,23 @@
 {
- "actualizado": "2026-12-26T14:08:20.881Z",
+ "actualizado": "2026-12-26T14:39:35.445Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.14.23.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-26T14:23:00.000Z",
+   "vence": "2026-12-26T16:23:00.000Z",
+   "areas": "JUJUY: LEDESMA - SAN PEDRO - SANTA BARBARA - VALLE GRANDE. SALTA: ANTA - ORAN - RIVADAVIA.",
+   "poligonos": [
+    "-25.60,-63.03 -24.32,-64.87 -23.51,-64.96 -23.41,-64.31 -23.49,-63.83 -24.07,-62.50 -25.60,-63.03"
+   ]
+  },
   {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.26.14.01.00",
    "tipo": "aviso",
@@ -16,32 +29,6 @@
    "areas": "CORRIENTES: ITUZAINGO - SANTO TOME. MISIONES: APOSTOLES - CANDELARIA - CONCEPCION - LEANDRO N. ALEM - POSADAS - SAN JAVIER.",
    "poligonos": [
     "-28.65,-56.13 -28.17,-56.62 -27.72,-57.09 -27.47,-56.83 -27.54,-56.45 -27.30,-56.09 -27.44,-55.73 -27.33,-55.61 -27.80,-55.01 -28.29,-55.78 -28.65,-56.13"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.12.38.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T12:38:00.000Z",
-   "vence": "2026-12-26T14:38:00.000Z",
-   "areas": "JUJUY: SANTA BARBARA. SALTA: ANTA - METAN - ORAN - RIVADAVIA.",
-   "poligonos": [
-    "-24.71,-64.39 -25.21,-64.48 -25.67,-63.79 -25.67,-63.44 -24.37,-62.58 -23.69,-64.47 -24.71,-64.39"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.26.12.32.00",
-   "tipo": "aviso",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-26T12:32:00.000Z",
-   "vence": "2026-12-26T14:32:00.000Z",
-   "areas": "CHACO: 12 DE OCTUBRE - 9 DE JULIO - ALMIRANTE BROWN - CHACABUCO - GRAL BELGRANO. SANTIAGO DEL ESTERO: ALBERDI - COPO - MORENO.",
-   "poligonos": [
-    "-25.25,-63.01 -25.30,-62.58 -25.88,-61.72 -26.80,-61.11 -27.51,-61.92 -26.68,-62.76 -25.87,-63.50 -25.25,-63.01"
    ]
   }
  ],
