@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:37:36.618Z",
+ "actualizado": "2026-12-28T22:17:21.643Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -813,29 +813,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-28T18:00:00.000Z",
+   "hora": "2026-12-28T21:00:00.000Z",
    "estado": "Algo nublado",
    "visibilidad": "15 km",
-   "temp": 29.8,
-   "sensacion": 28.9,
+   "temp": 29.5,
+   "sensacion": 28.5,
    "humedad": 44,
-   "viento": 22,
-   "direccion": "Norte",
-   "presion": 951
+   "viento": 25,
+   "direccion": "Noreste",
+   "presion": 949.6
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-28T18:00:00.000Z",
+   "hora": "2026-12-28T21:00:00.000Z",
    "estado": "Algo nublado",
    "visibilidad": "10 km",
    "temp": 32,
-   "sensacion": 32.4,
-   "humedad": 40,
-   "viento": 16,
+   "sensacion": null,
+   "humedad": 39,
+   "viento": 14,
    "direccion": "Noreste",
-   "presion": 959.4
+   "presion": 956.9
   }
  ],
  "notificaciones": {
