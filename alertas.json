@@ -1,11 +1,37 @@
 {
- "actualizado": "2026-12-29T08:05:35.543Z",
+ "actualizado": "2026-12-29T08:57:43.942Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
  ],
  "oficiales": [
   {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.29.08.16.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-29T08:16:00.000Z",
+   "vence": "2026-12-29T10:16:00.000Z",
+   "areas": "FORMOSA: FORMOSA - LAISHI - PATINO - PILCOMAYO - PIRANE. CHACO: GRAL DONOVAN - 1 DE MAYO - BERMEJO - LDOR GRAL S. MARTIN - SARGENTO CABRAL.",
+   "poligonos": [
+    "-24.60,-59.56 -25.08,-60.23 -25.43,-60.01 -26.36,-59.79 -26.54,-59.80 -26.77,-59.59 -27.12,-58.80 -26.64,-58.28 -26.01,-58.06 -25.03,-59.26 -24.60,-59.56"
+   ]
+  },
+  {
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.29.08.42.00",
+   "tipo": "aviso",
+   "nivel": 2,
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-29T08:42:00.000Z",
+   "vence": "2026-12-29T09:42:00.000Z",
+   "areas": "FORMOSA: PATINO.",
+   "poligonos": [
+    "-24.59,-60.92 -24.79,-61.08 -25.27,-60.36 -25.12,-60.23 -24.59,-60.92"
+   ]
+  },
+  {
    "id": "urn:oid:2.49.0.1.32.0.2026.12.29.07.26.00",
    "tipo": "aviso",
    "nivel": 2,
@@ -19,29 +45,29 @@
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.29.06.23.00",
-   "tipo": "aviso",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.29.08.16.00",
+   "tipo": "alerta",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
    "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-29T06:23:00.000Z",
-   "vence": "2026-12-29T08:23:00.000Z",
-   "areas": "FORMOSA: FORMOSA - PATINO - PIRANE. CHACO: GRAL GUEMES - LDOR GRAL S. MARTIN.",
+   "emitido": "2026-12-29T08:16:00.000Z",
+   "vence": "2026-12-29T10:16:00.000Z",
+   "areas": "FORMOSA: FORMOSA - LAISHI - PATINO - PILCOMAYO - PIRANE. CHACO: GRAL DONOVAN - 1 DE MAYO - BERMEJO - LDOR GRAL S. MARTIN - SARGENTO CABRAL.",
    "poligonos": [
-    "-24.48,-59.38 -25.19,-60.45 -26.03,-60.18 -26.51,-59.45 -25.79,-58.48 -25.26,-58.99 -25.14,-59.26 -24.59,-59.22 -24.48,-59.38"
+    "-24.60,-59.56 -25.08,-60.23 -25.43,-60.01 -26.36,-59.79 -26.54,-59.80 -26.77,-59.59 -27.12,-58.80 -26.64,-58.28 -26.01,-58.06 -25.03,-59.26 -24.60,-59.56"
    ]
   },
   {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.29.07.20.00",
-   "tipo": "aviso",
+   "id": "urn:oid:2.49.0.1.32.0.2026.12.29.08.42.00",
+   "tipo": "alerta",
    "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-29T07:20:00.000Z",
-   "vence": "2026-12-29T08:20:00.000Z",
-   "areas": "FORMOSA: LAISHI - PIRANE. CHACO: BERMEJO - LDOR GRAL S. MARTIN.",
+   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "emitido": "2026-12-29T08:42:00.000Z",
+   "vence": "2026-12-29T09:42:00.000Z",
+   "areas": "FORMOSA: PATINO.",
    "poligonos": [
-    "-26.12,-58.81 -26.48,-59.37 -27.01,-58.65 -26.57,-58.27 -26.12,-58.81"
+    "-24.59,-60.92 -24.79,-61.08 -25.27,-60.36 -25.12,-60.23 -24.59,-60.92"
    ]
   },
   {
@@ -55,32 +81,6 @@
    "areas": "FORMOSA: PATINO.",
    "poligonos": [
     "-23.93,-60.91 -24.36,-61.19 -25.05,-60.30 -24.50,-59.45 -23.93,-60.91"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.29.06.23.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-29T06:23:00.000Z",
-   "vence": "2026-12-29T08:23:00.000Z",
-   "areas": "FORMOSA: FORMOSA - PATINO - PIRANE. CHACO: GRAL GUEMES - LDOR GRAL S. MARTIN.",
-   "poligonos": [
-    "-24.48,-59.38 -25.19,-60.45 -26.03,-60.18 -26.51,-59.45 -25.79,-58.48 -25.26,-58.99 -25.14,-59.26 -24.59,-59.22 -24.48,-59.38"
-   ]
-  },
-  {
-   "id": "urn:oid:2.49.0.1.32.0.2026.12.29.07.20.00",
-   "tipo": "alerta",
-   "nivel": 2,
-   "titular": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "emitido": "2026-12-29T07:20:00.000Z",
-   "vence": "2026-12-29T08:20:00.000Z",
-   "areas": "FORMOSA: LAISHI - PIRANE. CHACO: BERMEJO - LDOR GRAL S. MARTIN.",
-   "poligonos": [
-    "-26.12,-58.81 -26.48,-59.37 -27.01,-58.65 -26.57,-58.27 -26.12,-58.81"
    ]
   },
   {
@@ -709,29 +709,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2026-12-29T05:00:00.000Z",
+   "hora": "2026-12-29T08:00:00.000Z",
    "estado": "Despejado",
    "visibilidad": "15 km",
-   "temp": 21.2,
+   "temp": 20.7,
    "sensacion": null,
-   "humedad": 79,
+   "humedad": 83,
    "viento": 11,
    "direccion": "Norte",
-   "presion": 951
+   "presion": 949.6
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2026-12-29T05:00:00.000Z",
+   "hora": "2026-12-29T08:00:00.000Z",
    "estado": "Despejado",
    "visibilidad": "10 km",
-   "temp": 24.8,
+   "temp": 23.3,
    "sensacion": null,
-   "humedad": 67,
-   "viento": 9,
+   "humedad": 76,
+   "viento": 7,
    "direccion": "Norte",
-   "presion": 958.8
+   "presion": 957.3
   }
  ],
  "notificaciones": {
