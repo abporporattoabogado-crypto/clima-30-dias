@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T15:30:34.528Z",
+ "actualizado": "2026-12-29T16:21:13.355Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -843,7 +843,7 @@
     "viento-2026-12-30"
    ]
   },
-  "envios": 1,
+  "envios": 0,
   "erroresEnvio": []
  }
 }
