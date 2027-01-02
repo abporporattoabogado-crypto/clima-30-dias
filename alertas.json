@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T13:12:45.595Z",
+ "actualizado": "2027-01-02T13:53:35.688Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -839,7 +839,7 @@
    ],
    "Córdoba": []
   },
-  "envios": 1,
+  "envios": 0,
   "erroresEnvio": []
  }
 }
