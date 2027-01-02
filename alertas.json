@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T15:28:58.175Z",
+ "actualizado": "2027-01-02T16:00:05.829Z",
  "lugares": [
   "Río Ceballos",
   "Córdoba"
@@ -796,29 +796,29 @@
    "estacion": "Córdoba Aeropuerto",
    "lat": -31.32,
    "lon": -64.21,
-   "hora": "2027-01-02T11:00:00.000Z",
+   "hora": "2027-01-02T15:00:00.000Z",
    "estado": "Parcialmente nublado",
    "visibilidad": "15 km",
-   "temp": 21,
+   "temp": 24.5,
    "sensacion": null,
-   "humedad": 72,
-   "viento": 11,
-   "direccion": "Norte",
-   "presion": 961.4
+   "humedad": 59,
+   "viento": 18,
+   "direccion": "Noreste",
+   "presion": 959.8
   },
   {
    "estacion": "Córdoba Observatorio",
    "lat": -31.417,
    "lon": -64.183,
-   "hora": "2027-01-02T12:00:00.000Z",
-   "estado": "Nublado",
+   "hora": "2027-01-02T15:00:00.000Z",
+   "estado": "Parcialmente nublado",
    "visibilidad": "10 km",
-   "temp": 22.8,
+   "temp": 25.6,
    "sensacion": null,
-   "humedad": 60,
-   "viento": 7,
+   "humedad": 53,
+   "viento": 11,
    "direccion": "Noreste",
-   "presion": 969.6
+   "presion": 968.2
   }
  ],
  "notificaciones": {
@@ -831,12 +831,10 @@
  "diagnostico": {
   "smnAvisos": "ok",
   "smnAlertas": "ok",
-  "pronostico": "ok",
+  "pronostico": "error: HTTP 429",
   "medido": "ok",
   "avisosPropios": {
-   "Río Ceballos": [
-    "tormenta-2027-01-03"
-   ],
+   "Río Ceballos": [],
    "Córdoba": []
   },
   "envios": 0,
